@@ -1,0 +1,1346 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T18:40:05.858528+00:00",
+  "count": 30,
+  "papers": [
+    {
+      "title": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+      "authors": [
+        "Lulu Guo",
+        "Yang Wang",
+        "Zikai Xie",
+        "Jiaqi Cao",
+        "Zixu Sun",
+        "Jinpeng Li",
+        "Siyuan Zhao",
+        "Linjiang Chen",
+        "Xiaobo Li",
+        "Pieter E. S. Smith",
+        "Yan Huang",
+        "Jun Jiang",
+        "Daobin Liu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c16261",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/jacs.6c16261",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c16261/69331834/jacs.6c16261.pdf",
+      "code_url": null,
+      "abstract": "Abstract Prussian blue analogues (PBAs) are attractive cathodes for aqueous potassium-ion batteries (AKIBs), but simultaneously optimizing capacity, rate capability, and cycling stability requires coordinated control of composition, ion transport, and electrochemical activation. High-entropy tailoring can mitigate these trade-offs, yet its configurational complexity creates a vast design space that is inefficient to explore by conventional trial-and-error. Here, we combine AI-Chemist robotic experimentation, machine-learning-guided closed-loop optimization, and data- and knowledge-driven analysis to identify HE-PBA-Dmax as the lead composition and establish a high-voltage activation pathway. High-voltage activation reconstructs the selected precursor into an M–O(H)/PBA composite electrode while retaining a PBA-rich interior. The reconstructed M–O(H)/PBA composite electrode delivers discharge capacities of 340 mAh g–1 at 1.5 A g–1 and 141 mAh g–1 at 30 A g–1, and retains 101 mAh g–1 after 22,000 cycles (three-electrode configuration). Spectroscopic, microscopic, and kinetic analyses link this response to coupled framework redox and fast near-surface redox/pseudocapacitive storage. This work establishes a composition–kinetics relationship for HE-PBA precursors and demonstrates how subsequent electrochemical near-surface reconstruction can produce high-capacity, high-rate composite electrodes. More broadly, the workflow provides an explainable strategy for navigating high-dimensional composition spaces and coupling data-selected precursors with electrochemical activation.",
+      "tldr": "AI-guided closed-loop optimization identified a high-entropy Prussian blue analogue precursor whose high-voltage activation forms an M–O(H)/PBA composite cathode, enabling high capacity, fast rate, and long cycling in aqueous potassium-ion batteries.",
+      "affiliations": [
+        "University of Science and Technology of China , , , ,",
+        "Hefei JiShu Quantum Technology Co. Ltd. , ,"
+      ],
+      "score": 8.4864,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.836,
+        "cluster": 0.8855,
+        "recent": 0.8249
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c16261"
+    },
+    {
+      "title": "Coordination-Mediated Decoupling-Reconstruction Enables Semisolid Phase Regeneration of Spent Cathodes",
+      "authors": [
+        "Pengrong Zhang",
+        "Yan Wang",
+        "Tingzhou Yang",
+        "Yunjie Cui",
+        "Xia Sun",
+        "Xiaoyi Zhang",
+        "Haodi Dong",
+        "Chunyong Liang",
+        "Zhongwei Chen"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c04638",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c04638",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c04638",
+      "code_url": null,
+      "abstract": "Abstract Achieving sustainable recycling of lithium (Li)-ion batteries requires a paradigm shift from conventional elemental recovery toward chemistry-guided regeneration of functional electrode materials. Here, we establish a coordination-mediated semisolid regeneration paradigm that directly reconstructs spent LiFePO4 into high-performance LiMn0.6Fe0.4PO4. Within an oxalate-coordinated reaction field, proton-assisted lattice deconstruction is coupled with selective elemental decoupling, extracting Li while retaining Fe as a structurally defined ferrous oxalate intermediate. The recovered Li is converted into LiH2PO4, while the oxalate intermediate serves as a regulated precursor for olivine reconstruction. Subsequent thermal transformation promotes homogeneous cation redistribution, conformal carbon coating, and crystallographic re-equilibration, yielding a structurally ordered and electronically homogeneous cathode. The regenerated material delivers 156.5 mAh g–1 at 0.2 C and retains 91.2% of its initial capacity after 1000 cycles at 2 C. This work establishes semisolid regeneration as a chemistry-guided route for value-added upcycling of spent polyanionic cathodes.",
+      "tldr": "A coordination-mediated semisolid regeneration strategy directly upcycles spent LiFePO₄ into high-performance LiMn₀.₆Fe₀.₄PO₄ by using an oxalate-coordinated reaction field to decouple and reconstruct elements, yielding a carbon-coated cathode with 156.5 mAh g⁻¹ at 0.2 C and 91.2% capacity retention after 1000 cycles at 2 C.",
+      "affiliations": [
+        "Nantong University , , ,",
+        "Hebei University of Technology , , ,",
+        "Dalian Institute of Chemical Physics, Chinese Academy of Sciences , , ,"
+      ],
+      "score": 8.476,
+      "relevance_percentile": 98.08,
+      "score_components": {
+        "top_k": 0.8375,
+        "cluster": 0.8716,
+        "recent": 0.8368
+      },
+      "topics": [
+        "Battery",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c04638"
+    },
+    {
+      "title": "High-Entropy P2-Type Layered Oxide Cathodes for Fast and Durable Sodium-Ion Batteries",
+      "authors": [
+        "Jaemin Kim",
+        "Panya Thanwisai",
+        "Songge Yang",
+        "Guangchen Liu",
+        "Yu Zhong",
+        "Jiahui Hou",
+        "Zeyi Yao",
+        "Zexin Wang",
+        "Sizhan Liu",
+        "Yunju Choi",
+        "Jong-Seong Bae",
+        "Yan Wang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c18020",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c18020",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c18020",
+      "code_url": null,
+      "abstract": "Abstract Sodium-ion batteries (SIBs) are promising alternatives for large-scale energy storage, but P2-type layered cathodes suffer from structural instability and sluggish Na-ion transport during deep desodiation. Herein, an entropy-driven strategy is presented to stabilize Na-deficient P2-type cathodes by incorporating multiple transition metals into a high-entropy (HE) framework. The increased configurational entropy (1.54R) lowers the Gibbs free energy and stabilizes the layered framework while preserving long-range crystallographic ordering. The resulting compositional disorder modifies the local diffusion energy landscape, reduces Na-ion migration barriers, and enhances transport kinetics. Density functional theory calculations further reveal improved electronic delocalization and charge transfer. The HE cathode exhibits reduced polarization, superior rate capability up to 10 C, and 89.9% capacity retention after 100 cycles. In a full-cell configuration, ∼79% capacity retention is maintained after 400 cycles, whereas the pristine counterpart reaches a similar retention level after only 100 cycles. Structural and spectroscopic analyses further demonstrate suppressed phase transitions, improved oxygen stability and lattice reversibility, and preserved particle connectivity during prolonged cycling. These findings establish configurational entropy as an effective strategy for designing high-performance sodium-ion battery cathodes.",
+      "tldr": "An entropy-driven high-entropy P2-type layered oxide cathode stabilizes the structure and lowers Na-ion migration barriers, enabling fast-charging and durable sodium-ion batteries.",
+      "affiliations": [
+        "Worcester Polytechnic Institute , , , ,",
+        "Khon Kaen University , , ,",
+        "Brookhaven National Laboratory , , , ,",
+        "Korea Basic Science Institute (KBSI) , , ,"
+      ],
+      "score": 8.4288,
+      "relevance_percentile": 96.15,
+      "score_components": {
+        "top_k": 0.8329,
+        "cluster": 0.8656,
+        "recent": 0.8337
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c18020"
+    },
+    {
+      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
+      "authors": [
+        "Hongtao Sun"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79910-x",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1038/s41467-026-79910-x",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.4007,
+      "relevance_percentile": 94.23,
+      "score_components": {
+        "top_k": 0.8275,
+        "cluster": 0.8698,
+        "recent": 0.8269
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79910-x"
+    },
+    {
+      "title": "Unlocking the Potential of Electrolyte Additives via In Situ Chemical Activation for Stable High-Temperature Lithium Metal Batteries",
+      "authors": [
+        "Boxiang Xu",
+        "Renfei Zhao",
+        "Wenjie Yan",
+        "Haitao Liu",
+        "Zhenjie Chen",
+        "Wentao Zhou",
+        "Yuelin Li",
+        "Zhe Fang",
+        "Ning Zhang",
+        "Xi Li",
+        "Gen Chen"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c18053",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acsnano.6c18053",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c18053/69331289/acsnano.6c18053.pdf",
+      "code_url": null,
+      "abstract": "Abstract The practical application of lithium metal batteries (LMBs) is largely limited by the persistent degradation of electrode–electrolyte interphases, especially under high-voltage and high-temperature conditions. Although electrolyte additives provide an effective route for interphase engineering, many promising candidates suffer from intrinsic limitations, such as poor solubility, insufficient interfacial activity, and difficulty in preparation and storage. Herein, we report an in situ reaction activation of a coadditive strategy that transforms conventional additives into highly reactive metastable species, thereby unlocking their latent functionality. Through a designed reaction between 2-chlorophenyl dichlorophosphate and LiNO3, poorly soluble LiNO3 is converted into highly reactive 2-chlorophenyl nitrate, accompanied by the generation of LiPO2Cl2 with multifunctional activity. The activated species preferentially participate in interfacial reactions, forming an inorganic-rich Li3N/LiCl/Li3PO4-dominated solid electrolyte interphase on lithium and a thin Li3PO4/LiNxOy-rich cathode electrolyte interphase on NCM811. Meanwhile, LiPO2Cl2 efficiently scavenges trace H2O and suppresses HF generation from LiPF6 hydrolysis, mitigating transition-metal dissolution and cathode degradation. Consequently, the modified electrolyte enables the stable cycling of NCM811||Li batteries under elevated temperatures and extended voltage windows. This work establishes an additive activation paradigm, which provides a potential strategy to overcome intrinsic additive limitations and expand the chemical diversity of electrolyte designs.",
+      "tldr": "An in situ co-additive activation strategy converts LiNO₃ into highly reactive species that form inorganic-rich interphases and scavenge H₂O/HF, enabling stable high-voltage, high-temperature NCM811||Li lithium metal batteries.",
+      "affiliations": [
+        "Central South University , , ,",
+        "Changsha University of Science and Technology , , ,"
+      ],
+      "score": 8.3901,
+      "relevance_percentile": 92.31,
+      "score_components": {
+        "top_k": 0.8315,
+        "cluster": 0.8574,
+        "recent": 0.8301
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c18053"
+    },
+    {
+      "title": "Anion-Displacement Polar Order in Incommensurate Antiferroelectrics for Ultrahigh Efficiency Capacitive Storage",
+      "authors": [
+        "Yongbo Fan",
+        "Chao Xu",
+        "Zhihong Luo",
+        "Chaoliang Zhang",
+        "Xiyang Wang",
+        "Lu Li",
+        "Jingyang Xu",
+        "Jinbo Wang",
+        "Juping Xu",
+        "Molly Meng-Jung Li",
+        "Haijun Wu",
+        "Huiqing Fan",
+        "Xiangdong Ding",
+        "Laijun Liu",
+        "Ye Zhu",
+        "Shujun Zhang",
+        "Kui Yao",
+        "Haitao Huang"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c16599",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/jacs.6c16599",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c16599/69331146/jacs.6c16599.pdf",
+      "code_url": null,
+      "abstract": "Abstract Dielectric energy storage capacitors are crucial components in modern electrical and electronic systems. Simultaneously achieving high recoverable energy storage density (Wrec) and efficiency (η) remains challenging due to domain-switching and charge-transport losses. Here, we address this via a multilevel structural co-optimization strategy, establishing projected nanocolumn-like domains within an antiferroelectric host matrix. The resulting field-sensitive incommensurate ferroic order reduces the pulsed discharge time (t0.9 = 26 ns), enabling ultrafast discharge kinetics. Concurrently, subatomic engineering of local cation–anion environments enhances local dipole moments to sustain high polarization. Consequently, this synergistic electronic, atomic, and microstructural modulation delivers exceptional energy storage performance, featuring an η of 97.1% at 1600 kV cm–1 and a Wrec &amp;gt; 28 J cm–3 in a prototype multilayer ceramic capacitor (MLCC). This quantified (sub)atomic electron–ion distribution provides a fresh perspective for understanding high-performance electronic systems and outlines a clear path for next-generation energy storage materials.",
+      "tldr": "By engineering nanocolumn-like incommensurate antiferroelectric domains and local cation–anion environments, the authors achieve 97.1% efficiency and >28 J cm⁻³ recoverable energy density in a multilayer ceramic capacitor with ultrafast discharge.",
+      "affiliations": [
+        "The Hong Kong Polytechnic University , , 11 Yuk Choi Road , , ,",
+        "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR) , 2 Fusionopolis Way , ,",
+        "The Hong Kong Polytechnic University , , , ,",
+        "Guilin University of Technology , , ,",
+        "Xi’an Jiaotong University , , ,",
+        "China Spallation Neutron Source Science Center , ,",
+        "Guangdong Qili New Materials Technology Co., Ltd. , ,",
+        "Chinese Academy of Sciences , , ,",
+        "Northwestern Polytechnical University , , ,",
+        "City University of Hong Kong , , , ,"
+      ],
+      "score": 8.3617,
+      "relevance_percentile": 90.38,
+      "score_components": {
+        "top_k": 0.8228,
+        "cluster": 0.8731,
+        "recent": 0.8142
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c16599"
+    },
+    {
+      "title": "Dissolved-Oxygen-Initiated Three-Stage Oxidation of MXenes with Sigmoidal Kinetics and Oxygen Scavenging for Long-Term Chemical Stabilization",
+      "authors": [
+        "Xiaoqi Zhao",
+        "Wei Luo",
+        "Xiaojie Zhang",
+        "Jian Hao",
+        "Liying Wang",
+        "Baomin Fan",
+        "Ning Qiao",
+        "Razium Ali Soomro",
+        "Bin Xu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c22074",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/jacs.6c22074",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c22074/69331215/jacs.6c22074.pdf",
+      "code_url": null,
+      "abstract": "Abstract MXenes are readily processed in water, yet reported lifetimes of their aqueous dispersions differ by orders of magnitude. Dispersions from defect-rich MXenes oxidize within days, whereas those from high-quality MAX phases persist for months before undergoing rapid oxidation. Here we show that both behaviors belong to a single sigmoidal degradation time course in which an induction stage precedes accelerated degradation. For aqueous Ti3C2Tx, Ti2CTx, and Nb2CTx, a Boltzmann function separates the induction stage (L) from the half-time of the subsequent decay (t1/2). L denotes the period over which the dispersion remains usable, and t1/2 characterizes the overall degradation time scale. Ti K-edge X-ray absorption near-edge structure and Ti 2p X-ray photoelectron spectroscopy independently reproduce the same sigmoidal progression of Ti oxidation, confirming that the time course reflects chemical transformation of the flakes. Analysis of Ti3C2Tx identifies three stages with surface hydroxylation and termination exchange in stage I, accelerated oxidation of the Ti layer with lattice disruption in stage II, and TiO2 growth accompanied by carbon-containing products in stage III. Across this sequence, water participates in the early surface reactions, whereas dissolved oxygen governs the transition to rapid degradation. Accordingly, oxygen scavenging with Na2SO3 prolongs the shelf life of Ti2CTx to 91.2 days and increases t1/2 from 9.84 ± 1.61 to 2322.41 ± 19.65 h, while retaining the structure and electrochemical capacitive response after 35 days. This framework helps understand the oxidation mechanism and provides a common basis for reporting and extending the shelf life of aqueous MXene dispersions.",
+      "tldr": "Aqueous MXene dispersions degrade through a dissolved-oxygen-initiated three-stage sigmoidal oxidation process with an induction period before rapid decay, and oxygen scavenging substantially extends their shelf life while preserving structure and electrochemical performance.",
+      "affiliations": [
+        "Yan’an University , , ,",
+        "Beijing University of Chemical Technology , , ,"
+      ],
+      "score": 8.2738,
+      "relevance_percentile": 86.54,
+      "score_components": {
+        "top_k": 0.8129,
+        "cluster": 0.8515,
+        "recent": 0.8274
+      },
+      "topics": [
+        "Electrochemistry",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c22074"
+    },
+    {
+      "title": "Molecular-Reinforced Framework of FAPbI3 Quantum Dots for High-Performance Near-Infrared Light-Emitting Diodes",
+      "authors": [
+        "Po Lu",
+        "Qi Liu",
+        "Rui Li",
+        "Danpeng Gao",
+        "Zhe Wang",
+        "Wenli Xin",
+        "Shuxuan Liao",
+        "Xiao Wu",
+        "Xinhui Lu",
+        "Yu Zhang",
+        "Zonglong Zhu",
+        "Dongxin Ma",
+        "Andrey L. Rogach",
+        "Xue Bai",
+        "Xiao Cheng Zeng",
+        "Nan Li"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c16081",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acsnano.6c16081",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c16081",
+      "code_url": null,
+      "abstract": "Abstract FAPbI3 perovskite quantum dots (PQDs) exhibit great promise for next-generation optoelectronic devices owing to their excellent near-infrared (NIR) emission properties and low-cost solution processability. However, their soft lattice, characterized by dynamic [PbI6]4– octahedral vibrations, presents a fundamental barrier to efficient and stable NIR light-emitting diodes (LEDs). Here, we report a molecular lattice reinforcement strategy using 4-(trifluoromethyl)benzamidine hydrochloride (TFBH) as an in situ multifunctional surface modifier. Strong multisite interactions between TFBH and the PQD surface restrict dynamic fluctuations of the [PbI6]4– framework, while simultaneously passivating surface defects and suppressing ion migration. The synergistic effects of lattice reinforcement and surface passivation enable near-unity photoluminescence quantum yield, enhanced exciton binding energy, and improved electrical conductivity. Consequently, the rigid NIR PQD LEDs achieve a high external quantum efficiency (EQE) of 24.8% at 758 nm, along with a nearly 18-fold enhancement in operational lifetime. To further demonstrate the versatility of this strategy, we extend our approach to flexible devices, which achieve an EQE of 20.9%, the highest efficiency reported for flexible NIR perovskite LEDs.",
+      "tldr": "A molecular lattice-reinforcement strategy using TFBH in FAPbI3 quantum dots passivates defects and stabilizes the PbI6 framework, enabling near-unity PLQY and NIR LEDs with 24.8% EQE at 758 nm, ~18-fold longer lifetime, and 20.9% EQE in flexible devices.",
+      "affiliations": [
+        "City University of Hong Kong , , 83 Tat Chee Avenue , , ,",
+        "Jilin University , , ,",
+        "The Chinese University of Hong Kong , , , New Territories, ,",
+        "Tsinghua University , , ,"
+      ],
+      "score": 8.2318,
+      "relevance_percentile": 84.62,
+      "score_components": {
+        "top_k": 0.835,
+        "cluster": 0.8359,
+        "recent": 0.7746
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c16081"
+    },
+    {
+      "title": "Deciphering the Electron‐Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High‐Performance Aqueous Potassium‐Ion Batteries",
+      "authors": [
+        "Shuhua Zhang",
+        "Xunan Wang",
+        "Chongwei Gao",
+        "Ming Gao",
+        "Zhong Quan",
+        "JiaPing Fu",
+        "Guang Feng",
+        "Feiyu Kang",
+        "Dengyun Zhai"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75850",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75850",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75850",
+      "code_url": null,
+      "abstract": "ABSTRACT Aqueous potassium ion batteries (APIBs) are ideal grid‐scale energy storage candidates due to their safety and eco‐friendliness, but their application is limited by defective electrolyte stability. The cosolvent strategy is attractive but lacks fundamental insights into how solvent properties correlate with electrochemical performance, leaving electrolyte design largely experience‐dependent. Herein, we propose an electron‐donating ability‐guided cosolvent screening principle to tailor components' electrostatic interactions. Weakly electron‐donating cosolvents attenuate cation–solvent coordination, promoting an inorganic‐rich solid electrolyte interphase on the anode while suppressing transition metal dissolution at the cathode. Additionally, weakened hydrogen bonds of water–solvent effectively strengthen O─H bonds, thereby inhibiting water decomposition. These multiple optimizations yield a non‐flammable electrolyte with a low concentration of 3.9 mol kg −1 and a 3.9 V electrochemical stability window. This designed electrolyte enables the simultaneous compatibility of a high‐capacity Mn‐rich Prussian blue cathode and KTi 2 (PO 4 ) 3 anode for the first time. The assembled full cell delivers a high energy density of 124 Wh kg −1 , an average discharge voltage above 2 V, stable cycling for 65 000 cycles, and operation from −40°C to +60°C. A 2.3 mAh cm −2 pouch cell achieves 5000 stable cycles with 81.5% capacity retention at 3 C, paving a promising way for developing practical APIBs.",
+      "tldr": "An electron-donating-ability-guided cosolvent screening strategy tailors weak interactions to stabilize a nonflammable aqueous electrolyte, enabling high-energy, long-cycling, wide-temperature potassium-ion batteries.",
+      "affiliations": [
+        "Institute of Materials Research Tsinghua Shenzhen International Graduate School Tsinghua University Shenzhen China",
+        "Department of Chemical and Biological Engineering The Hong Kong University of Science and Technology Hong Kong China",
+        "State Key Laboratory of Coal Combustion School of Energy and Power Engineering Huazhong University of Science and Technology Wuhan China"
+      ],
+      "score": 8.2799,
+      "relevance_percentile": 88.46,
+      "score_components": {
+        "top_k": 0.8165,
+        "cluster": 0.8571,
+        "recent": 0.8131
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75850"
+    },
+    {
+      "title": "Synergistic Dipole and Steric Engineering of A-Site Cations in 2D Dion−Jacobson Perovskites for Efficient X-ray Detection",
+      "authors": [
+        "Hong Li",
+        "Xiaoqing Liu",
+        "Qin Yang",
+        "Jiale Sun",
+        "Zifeng Gong",
+        "Li Li"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c17641",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c17641",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c17641/69331242/am-2026-17641c.pdf",
+      "code_url": null,
+      "abstract": "Abstract Dion−Jacobson (DJ) two-dimensional perovskites are recognized as promising X-ray detection candidates owing to their inherently shorter interlayer spacing compared to Ruddlesden−Popper (RP) counterparts, which facilitates charge transport. However, the structure−property relationship linking the molecular configuration of A-site cations to the interlayer spacing of perovskites remains poorly understood. Herein, this issue is addressed by systematically comparing two structurally analogous cations, DMAPA2+ and DMABA2+, to elucidate the roles of molecular dipole moment and steric hindrance in modulating the perovskite lattice. It is demonstrated that DMAPA2+ possesses a larger dipole moment and smaller size than DMABA2+ and thus promotes a stronger N−H···Br hydrogen bonding with a higher H···Br interaction ratio and a reduced interlayer spacing. The rigidified structure effectively facilitates carrier transport. Consequently, DMAPAPbBr4 single crystals exhibit a high resistivity of 9.65 × 1010 Ω cm and a carrier mobility-lifetime product of 2.31 × 10−3 cm2 V−1. The detectors achieve a sensitivity of 366 μC Gyair−1 cm−2 at 250 V and an ultralow detection limit of 0.57 μGyair s−1, along with excellent operational stability. This work offers new insights into the structure−property relationship of 2D DJ lead-bromide perovskites.",
+      "tldr": "By comparing DMAPA²⁺ and DMABA²⁺ A-site cations, this work shows that larger dipole moment and smaller steric hindrance strengthen N–H···Br hydrogen bonding and reduce interlayer spacing in 2D Dion–Jacobson perovskites, enabling rigidized DMAPAPbBr₄ crystals with high resistivity and mobility–lifetime product for sensitive, stable X-ray detection.",
+      "affiliations": [
+        "Wuhan University of Technology , , , ,",
+        "Chongqing University of Posts and Telecommunications , , ,"
+      ],
+      "score": 8.2256,
+      "relevance_percentile": 82.69,
+      "score_components": {
+        "top_k": 0.833,
+        "cluster": 0.8272,
+        "recent": 0.7895
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c17641"
+    },
+    {
+      "title": "AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting",
+      "authors": [
+        "Jiwon Choi",
+        "Yuhyun Cha",
+        "Yoon‐Gu Kang",
+        "Ze‐Feng Gao",
+        "Zhong‐Yi Lu",
+        "Claudio Zeni",
+        "Myung Joon Han"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75804",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75804",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75804",
+      "code_url": null,
+      "abstract": "ABSTRACT Altermagnets combine zero net magnetization with momentum‐dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce. Herein, a high‐throughput discovery workflow is presented that integrates diffusion‐based crystal generation with targeted screening and first‐principles validation to identify new altermagnet candidates beyond existing databases. Starting from 51 200 generated structures, candidates are downselected using an artificial intelligence‐based classifier, composition filters, novelty and uniqueness checks, and a symmetry‐compatibility test. The altermagnetic ground state is then validated through density functional theory (DFT)+ total energy comparisons among competing magnetic configurations. This workflow yields eight new altermagnets and their spin splittings are quantified and benchmarked against 90 known altermagnets from MAGNDATA, identifying () and () as particularly strong candidates. Thermodynamic stability and tolerance‐robust novelty assessments suggest that the final candidates include (meta)stable and potentially synthesizable phases. Phonon and elastic‐stiffness calculations further support dynamical and mechanical stability for most of the candidates. These results demonstrate that integrating generative models with targeted screening and DFT validation enables efficient discovery of nontrivial altermagnets.",
+      "tldr": "An AI-driven workflow combining diffusion-based crystal generation, targeted screening, and DFT validation discovered eight new altermagnetic candidates beyond existing databases, including several with large spin splitting and predicted thermodynamic, dynamical, and mechanical stability.",
+      "affiliations": [
+        "Department of Physics Korea Advanced Institute of Science and Technology (KAIST) Daejeon South Korea",
+        "School of Physics Renmin University of China Beijing China",
+        "Microsoft Research AI for Science Cambridge UK",
+        "Department of AI Experience Korea Advanced Institute of Science and Technology (KAIST) Daejeon South Korea"
+      ],
+      "score": 8.1643,
+      "relevance_percentile": 75.0,
+      "score_components": {
+        "top_k": 0.8245,
+        "cluster": 0.8626,
+        "recent": 0.727
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75804"
+    },
+    {
+      "title": "Applications and Challenges of Polyoxometalate‐Based Functional Materials in Electrochemical Energy Storage and Conversion",
+      "authors": [
+        "Rongxin Gao",
+        "Peining Lin",
+        "Jie Lei",
+        "Yihai Song",
+        "Yong Yan",
+        "Yue Lu",
+        "Yan Xiao",
+        "Yanbin Ma",
+        "Bin Wang",
+        "Jiandong Lin",
+        "Mingquan Liu",
+        "Yinze Zuo",
+        "Wei Yan",
+        "Jiujun Zhang"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71872",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1002/aenm.71872",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71872",
+      "code_url": null,
+      "abstract": "ABSTRACT Electrochemical energy storage and conversion technologies are pivotal for the efficient utilization of intermittent and unpredictable renewable sources such as solar and wind, yet their development remains constrained by persistent bottlenecks, including sluggish charge‑transfer kinetics, insufficient electroactive sites, and poor redox reversibility. Polyoxometalates (POMs), with their unparalleled structural diversity, tunable composition, and multi‐electron redox chemistry, offer a versatile and powerful platform to tackle these challenges, holding great promise for electrochemical energy‐related fields. This review provides a systematic and critical overview of recent progress in POM‑based functional materials, with emphasis on their roles as active components or electrocatalysts in diverse energy storage devices, such as metal‑ion batteries, redox flow batteries, metal‐sulfur batteries, and metal‐oxygen batteries. By examining the intrinsic structural and electronic features of POMs, their working mechanisms and key challenges within electrochemical systems are outlined. Subsequently, state‑of‑the‑art optimization strategies and functionalization approaches are summarized and categorized, thereby establishing a coherent framework for understanding structure–property relationships and the underlying performance enhancement mechanisms in POM‑based composites. Current challenges and constructive perspectives on future research directions are also discussed, with the aim of inspiring continued innovation in POM–based materials for the energy storage field and beyond.",
+      "tldr": "This review summarizes recent advances, mechanisms, optimization strategies, and remaining challenges of polyoxometalate-based functional materials for electrochemical energy storage and conversion across batteries and related devices.",
+      "affiliations": [
+        "Institute For New Energy Materials and Engineering Fujian Engineering Research Center of High Energy Batteries and New Energy Equipment &amp; Systems College of Materials Science and Engineering Fuzhou University Fuzhou China"
+      ],
+      "score": 8.1725,
+      "relevance_percentile": 76.92,
+      "score_components": {
+        "top_k": 0.8103,
+        "cluster": 0.8422,
+        "recent": 0.7971
+      },
+      "topics": [
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/aenm.71872"
+    },
+    {
+      "title": "Structural and Photophysical Stabilization of Blue-Emitting CsPbBr3 Nanoplatelets Using Polysalt/Metal Bromide Complexes",
+      "authors": [
+        "Unaisah Vorajee",
+        "Selin Donmez",
+        "Jeffrey Procida",
+        "Sisi Wang",
+        "Hedi Mattoussi"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c01492",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c01492",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemmater.6c01492",
+      "code_url": null,
+      "abstract": "Abstract Blue-emitting CsPbBr3 nanoplatelets (NPLs) are promising materials for strongly quantum-confined optoelectronic systems. They, however, suffer from low photoluminescence quantum yields (PLQYs) and poor stability due to surface defects and ligand lability. Here, we apply a surface engineering strategy, based on electrostatic passivation using imidazolium-functionalized polymers complexed with metal salts including SnBr2, CoBr2, ZnBr2, and MnBr2, that can drastically reduce the stability problems encountered by these materials. We find that even though the polysalt alone can enhance the photoemission properties of the sample immediately after mixing, it simultaneously induces etching of surface cations, leading to nanocrystal degradation and eventually digestion of the NPLs. In contrast, when the polysalt molecules are premixed with a metal bromide salt, they generate polymer−salt complexes that regulate the availability of free bromide via the formation of higher-order coordination species. The latter suppress etching while imparting efficient defect passivation. This approach yields blue-emitting NPLs (∼460 nm) with up to an order-of-magnitude enhancement in photoluminescence intensity and a preserved crystal structure. The treated NPLs also exhibit markedly improved colloidal and photostability under ambient and UV irradiation conditions. These findings show that ligand−salt complexation can provide an effective strategy to balance surface passivation and structural integrity in strongly confined perovskite nanostructures.",
+      "tldr": "Premixing imidazolium-functionalized polysalts with metal bromide salts forms complexes that passivate surface defects and suppress etching, yielding blue-emitting CsPbBr₃ nanoplatelets with greatly enhanced photoluminescence and colloidal/photostability.",
+      "affiliations": [
+        "Florida State University , , , ,"
+      ],
+      "score": 8.1892,
+      "relevance_percentile": 78.85,
+      "score_components": {
+        "top_k": 0.8281,
+        "cluster": 0.8256,
+        "recent": 0.786
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c01492"
+    },
+    {
+      "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate",
+      "authors": [
+        "Yu Wen",
+        "Xue Chen",
+        "Yuwei Su",
+        "Wen-Min Zhong",
+        "Jiaxing Yang",
+        "Qi Liu",
+        "Yanyu Zhao",
+        "Xi Wang",
+        "Ziqi Jia",
+        "Amirthavarshini Muthuraman",
+        "Loganathan Veeramuthu",
+        "Su-Ting Han",
+        "Vellaisamy A L Roy",
+        "Chi-Ching Kuo",
+        "Ye Zhou"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c21258",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c21258",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c21258/69330416/am-2026-212583.pdf",
+      "code_url": null,
+      "abstract": "Abstract Biological visual attention fundamentally relies on the selective enhancement of salient features alongside the suppression of irrelevant background noise. While optoelectronic synapses offer a promising pathway for in-sensor neuromorphic computing, achieving efficient light-induced depression remains significantly more challenging than electrical potentiation. Here, we report a WSe2/h-BN/CsPbBr3 floating-gate synaptic transistor based on a two-dimensional (2D)/zero-dimensional (0D) van der Waals heterostructure where incorporating a monolayer of perovskite quantum dots for charge storage. The device exhibits complementary electrical potentiation and 445 nm optical depression, featuring widely tunable short- and long-term synaptic plasticity. Kelvin probe force microscopy (KPFM) and energy-band analysis support floating-gate-mediated channel modulation. We further incorporate complementary long-term potentiation (LTP) and long-term depression (LTD) into an attention-guided convolutional neural network (CNN) to selectively enhance informative features and suppress background responses. For eight animal classes from Animals-10, the network achieves 98.00% accuracy on clean images, retaining 97.42% and 96.95% under reduced and increased image brightness, respectively. It outperforms the CNN without an attention mechanism across all tested noise conditions. This work combines 2D/0D heterostructure engineering with complementary feature modulation, providing a route to selective visual recognition under variable illumination and noise.",
+      "tldr": "The authors demonstrate a WSe₂/h-BN/CsPbBr₃ quantum-dot floating-gate synaptic transistor with complementary electrical potentiation and 445 nm optical depression, and integrate its tunable plasticity into an attention-guided CNN for robust animal-image recognition under varying brightness and noise.",
+      "affiliations": [
+        "Institute for Advanced Study, Shenzhen University , ,",
+        "Changchun Normal University , , ,",
+        "Guilin University of Technology, Yanshan Campus , , ,",
+        "Shenzhen University , , ,",
+        "The Hong Kong University of Science and Technology , , ,",
+        "National Taipei University of Technology , , ,",
+        "National Taiwan University , , ,",
+        "The Hong Kong Polytechnic University , , ,",
+        "Hong Kong Metropolitan University , , ,"
+      ],
+      "score": 8.1548,
+      "relevance_percentile": 73.08,
+      "score_components": {
+        "top_k": 0.8131,
+        "cluster": 0.8499,
+        "recent": 0.7698
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c21258"
+    },
+    {
+      "title": "In Situ Mn–Fe Redox Coupling Enables Nanoscale Elemental Homogeneity and Crystal Reconstruction of Spent LiFePO4 into High-Performance LiMn x Fe1– x PO4",
+      "authors": [
+        "Minyu He",
+        "Jinping Shuai",
+        "Xinxi Duan",
+        "Weizao Liu",
+        "Dong Wang",
+        "Sohrab Rohani",
+        "Wenhao Yu",
+        "Qingcai Liu",
+        "Xuewei Lv"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c19436",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acsnano.6c19436",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c19436/69331299/acsnano.6c19436.pdf",
+      "code_url": null,
+      "abstract": "Abstract The impending surge of spent LiFePO4(S-LFP) batteries poses enormous resource waste and environmental pressure, yet conventional recycling routes suffer from low economic return and cannot overcome the intrinsic energy-density limitation of pristine LFP. Herein, we propose an innovative Mn–Fe redox coupling strategy using MnO2 as the oxidant and a supplementary Mn source to directly upcycle S-LFP into high-voltage LiMnxFe1–xPO4 (LMFP) cathode. The regulated redox leaching enables synchronous dissolution of Li, Fe, Mn, and P, while subsequent coprecipitation promotes nanoscale elemental homogeneity and the formation of a compositionally homogeneous Fe–Mn precursor. After subsequent coprecipitation and calcination, the regenerated LMFP exhibits well-defined Fe2+/Fe3+ and Mn2+/Mn3+ redox plateaus and delivers a high energy density of 432 Wh kg–1, which is 36% higher than that of S-LFP. Moreover, it maintains an ultrahigh capacity retention of 95.06% after 1000 cycles at 1C, far outperforming commercial LMFP. Theoretical density functional theory and thermodynamic E-pH analyses uncover the intrinsic redox mechanism and structural reconstruction pathway. Techno-economic evaluation reveals that this upcycling route achieves 330% revenue compared with conventional hydrometallurgy. This work establishes a redox-assisted compositional and structural reconstruction strategy for value-added upcycling of S-LFP, providing a scalable and sustainable pathway for next-generation high-voltage cathode regeneration.",
+      "tldr": "Using MnO₂ as both oxidant and Mn source, an in situ Mn–Fe redox coupling strategy directly upcycles spent LiFePO₄ into nanoscale-homogeneous LiMnₓFe₁₋ₓPO₄ cathodes delivering 432 Wh kg⁻¹, 95.06% capacity retention after 1000 cycles, and 330% revenue versus conventional hydrometallurgy.",
+      "affiliations": [
+        "Chongqing University , , ,",
+        "University of Toronto , , ,",
+        "Western University , , , ,"
+      ],
+      "score": 8.1953,
+      "relevance_percentile": 80.77,
+      "score_components": {
+        "top_k": 0.8102,
+        "cluster": 0.8412,
+        "recent": 0.8105
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c19436"
+    },
+    {
+      "title": "Creating Biomimetic Ionic Channels in COF‐Based Electrolytes for Large‐Deformation Electrochemical Actuation Under Ultralow Voltage",
+      "authors": [
+        "Yifan Li",
+        "Suqian Ma",
+        "Zirui Liu",
+        "Shuai Xu",
+        "Hao Zhang",
+        "Hui Xu",
+        "Hongpeng Liu",
+        "Geng Sun",
+        "Tonghui Wang",
+        "Ziqing Zhang",
+        "Cailing Chen",
+        "Lei Ren",
+        "Yunhong Liang",
+        "Luquan Ren"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75871",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75871",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75871",
+      "code_url": null,
+      "abstract": "ABSTRACT Electrochemical actuators for real‐world applications impose high requirements on the ion transport efficiency of the electrolyte membranes. Covalent organic frameworks (COFs), with their long‐range ordered structures and customizable functional groups, hold great promise as the next‐generation ion‐transport units. Inspired by the ion channels in biological membranes, we propose a novel solid‑state electrolyte membrane featuring stable COF‐based ionic channels. COF materials possess the precise hexagonal nanostructure (diameter 2.5–3.3 nm) capable of accommodating large‑sized cations, which endows the electrochemical actuator with high capacitance (88.9 mF cm −2 ) and ionic conductivity (5.4 mS cm −1 ). Based on its favorable mechanical stability, the actuator exhibits a high peak displacement of 24.9 mm at 0.1 Hz, up to 0.89% bending strain, a broad frequency range (0.05–35 Hz), and excellent durability (&lt;1% degradation over 100 000 cycles). Molecular dynamics simulations elucidate the mechanism of spatially separated ion transport and enhanced ion mobility within COF‐SO 3 H. Furthermore, leveraging the ultralow‑voltage actuation characteristic, various integrated actuation units with high spatial degrees of freedom are developed by incorporating Bluetooth wireless control modules. This study offers a theoretical basis and a case reference for developing COF‐based high‐performance actuators, providing insights for the future design of soft actuators with functional materials.",
+      "tldr": "A COF-based solid-state electrolyte with biomimetic ionic channels enables ultralow-voltage electrochemical actuators to achieve large, durable, high-frequency bending for wireless soft actuation applications.",
+      "affiliations": [
+        "The Key Laboratory of Bionic Engineering Ministry of Education Jilin University Changchun P. R. China",
+        "Institute of Structured and Architected Materials Liaoning Academy of Materials Shenyang P. R. China",
+        "Key Laboratory of Functional Inorganic Materials Chemistry Ministry of Education School of Chemistry and Materials Science Heilongjiang University Harbin P. R. China",
+        "College of Computer Science and Technology Jilin University Changchun P. R. China",
+        "Key Laboratory of Automobile Materials Ministry of Education School of Materials Science and Engineering Jilin University Changchun P. R. China",
+        "College of Chemistry International Center of Future Science Jilin University Changchun P. R. China"
+      ],
+      "score": 8.0942,
+      "relevance_percentile": 71.15,
+      "score_components": {
+        "top_k": 0.7979,
+        "cluster": 0.8392,
+        "recent": 0.7934
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75871"
+    },
+    {
+      "title": "Exchange Coupling and Domain Refinement Boost Broadband Microwave Absorption in FeCoAl Alloys",
+      "authors": [
+        "Ruxing Gong",
+        "Gangtao Luo",
+        "Yingli Zhu",
+        "Jiang Wu",
+        "Mengke Qiao",
+        "Fu Chen",
+        "Pingan Chen",
+        "Xiangcheng Li"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c18210",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c18210",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c18210/69330755/am-2026-18210w.pdf",
+      "code_url": null,
+      "abstract": "Abstract The electromagnetic attenuation performance of magnetic alloys is severely constrained by their intrinsically deficient magnetic loss and suboptimal high-frequency characteristics. Herein, flake-like FeCoAl polycrystalline alloys are synthesized via vacuum induction melting and subsequent plasma ball milling. First-principles calculations reveal that Al substitution augments the interfacial charge transfer by 30% and elevates the Co magnetic moment by 5%. Al doping induces a transition from single-crystalline to polycrystalline state that halves the grain size and substantially increases the grain-boundary density. Magnetic force microscopy and micromagnetic simulations reveal that Al doping transforms lamellar domains into refined maze-like configurations, and the dense grain boundaries establish a cross-scale exchange coupling network with magnetic bridge connections. The peak irreversible susceptibility exhibits an eightfold enhancement. Consequently, the exchange resonance frequency shifts to 15.2 GHz, the magnetic loss tangent exceeds 0.3 across 12−18 GHz, and the average power loss ratio Ploss/Pin attains 0.90 in the 2−6 GHz regime. This work provides an approach to exchange-coupling engineering for wide-frequency electromagnetic absorption of magnetic alloys.",
+      "tldr": "Al doping in flake-like FeCoAl alloys refines grains and magnetic domains to form a cross-scale exchange-coupling network, substantially enhancing magnetic loss and enabling broadband microwave absorption across GHz frequencies.",
+      "affiliations": [
+        "Wuhan University of Science and Technology , , ,"
+      ],
+      "score": 8.0131,
+      "relevance_percentile": 69.23,
+      "score_components": {
+        "top_k": 0.7952,
+        "cluster": 0.8648,
+        "recent": 0.7213
+      },
+      "topics": [
+        "Microscopy",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c18210"
+    },
+    {
+      "title": "Nanosecond-Pulsed Stokes Generation via Coherent-Phonon-Enhanced Four-Wave Mixing in Diamond",
+      "authors": [
+        "Xiaobo Mi",
+        "Fengying Ma",
+        "Houjie Ma",
+        "Jinhao Zang",
+        "Xun Yang",
+        "Yongsheng Hu",
+        "Chongxin Shan",
+        "Lijun Wang"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c01893",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c01893",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c01893",
+      "code_url": null,
+      "abstract": "Abstract Stimulated Raman scattering (SRS) is a powerful route for wavelength extension. However, conventional SRS-based Raman lasers typically rely on high-intensity pumping to build up the Stokes field from spontaneous Raman scattering, limiting operation under weak-pump or low-brightness conditions. Here we demonstrate low-threshold Stokes generation in diamond via nanosecond-pulsed coherent-phonon-enhanced four-wave mixing (CPE-FWM) and reveal its polarization dependence. Two driving beams at 1064 and 1240 nm establish a coherent phonon field in diamond, which enables a third 1316 nm beam to generate 1595 nm Stokes output with an input energy of only 0.06 mJ (~0.75 MW/cm2). Without coherent-phonon assistance, no measurable 1595 nm signal is detected even when the 1316 nm input energy is increased to 0.5 mJ. Polarization-resolved measurements further show that the input polarization configuration controls both the energy and polarization state of the 1595 nm output. A polarization-resolved model attributes this behavior to Raman-tensor-mediated writing and readout of the coherent phonon field, which determines the effective third-order nonlinear response. These results establish the coherent phonon field as a controllable intermediate in CPE-FWM, enabling low-threshold, polarization-engineered Stokes generation and providing a basis for longer-wavelength Raman extension. More broadly, coherent-phonon control may enable multidimensional optical-field manipulation in Raman nonlinear optics.",
+      "tldr": "Coherent-phonon-enhanced four-wave mixing in diamond enables low-threshold, polarization-controlled nanosecond Stokes generation at 1595 nm using only 0.06 mJ of 1316 nm input when driven by 1064 and 1240 nm beams.",
+      "affiliations": [
+        "Zhengzhou University , , ,",
+        "Changchun Institute of Optics Fine Mechanics and Physics, Chinese Academy of Sciences , , ,"
+      ],
+      "score": 7.9476,
+      "relevance_percentile": 65.38,
+      "score_components": {
+        "top_k": 0.7955,
+        "cluster": 0.8183,
+        "recent": 0.7576
+      },
+      "topics": [
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c01893"
+    },
+    {
+      "title": "Electric-Field Modulation of Stereoelectronic Conformations in Single-Molecule Junctions",
+      "authors": [
+        "Chenming Li",
+        "Yingjie Li",
+        "Canqiu Ding",
+        "Hui Zeng",
+        "Hongxiang Li"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c19078",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/jacs.6c19078",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c19078/69331696/jacs.6c19078.pdf",
+      "code_url": null,
+      "abstract": "Abstract The anchoring interface governs charge transport in single-molecule junctions, yet the correlation between its structural heterogeneity and the conductance response remains poorly understood, and precise manipulation of specific interfacial structures is a long-standing challenge. Here, we design and synthesize stiff-OS, a stiff-stilbene molecular wire bearing ortho-methoxy (−OMe) groups adjacent to the methylthio (−SMe) anchors, and show that the electric field in a scanning tunneling microscope break-junction (STM-BJ) nanogap tunes the stereoconformation of the anchoring groups. The −OMe substituents give rise to three anchoring stereoconformers (P–P, P–O and O–O) of comparable thermodynamic stability. STM-BJ measurements resolve two conductance states, which density functional theory (DFT) and nonequilibrium Green’s function (NEGF) calculations assign to the P–P/P–O group (high conductance, HC) and to the O–O conformer (low conductance, LC). The field shifts the populations of the conformers before the anchors bind to the electrodes. The conformer present at binding then determines the Au–S contact geometry, and each contact geometry strongly favors one group of conformers, fixing the conductance state of the junction. Control experiments on ortho-methoxy-substituted biphenyls (SM1–SM3) show that this field-tunable two-state behavior requires the ortho–OMe group at both anchors and is independent of the molecular backbone. These findings establish a stereoelectronic-anchoring strategy for electric-field-tunable molecular wires and provide mechanistic insight into the relation between anchor conformation, contact geometry, and conductance.",
+      "tldr": "Electric-field tuning of ortho-methoxy methylthio anchor stereoconformations in a stiff-stilbene single-molecule junction selects the Au–S contact geometry and thereby switches the junction between distinct conductance states.",
+      "affiliations": [
+        "East China University of Science and Technology , , ,"
+      ],
+      "score": 7.9583,
+      "relevance_percentile": 67.31,
+      "score_components": {
+        "top_k": 0.7925,
+        "cluster": 0.8143,
+        "recent": 0.7765
+      },
+      "topics": [
+        "Battery",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c19078"
+    },
+    {
+      "title": "Crystalline Germanium Josephson Junctions",
+      "authors": [
+        "Frederik H. Knudsen",
+        "Axel Leblanc",
+        "Yiliu Li",
+        "Patrick J. Strohbeen",
+        "Jechiel van Dijk",
+        "Logan S. Kusher",
+        "Arunav Bordoloi",
+        "Alisa Danilenko",
+        "Xiangchao Ma",
+        "Salva Salmani-Rezaie",
+        "Javad Shabani"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c04001",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c04001",
+      "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04001/69331532/acs.nanolett.6c04001.pdf",
+      "code_url": null,
+      "abstract": "Abstract Conventional superconducting quantum electronics rely on Al/AlOx Josephson junctions, whose amorphous AlOx weak link is believed to host two-level systems (TLSs) that limit the coherence. Crystalline Josephson junctions offer atomically ordered interfaces but remain constrained by complex fabrication and intrinsic asymmetry of epitaxial growth. Here, we demonstrate a fully epitaxial approach based on superconductivity in gallium-doped germanium in which Josephson junctions are grown entirely in situ by molecular beam epitaxy. The devices feature crystalline interfaces and an ultrathin crystalline Si weak link and exhibit strong Josephson coupling. We observe an unconventional enhancement of the switching current under an in-plane magnetic field, which we attribute to quasiparticle-assisted thermalization through Al contacts. Combining a crystalline weak link with a simple CMOS-compatible fabrication process, this platform offers a potential route toward low-loss junctions for compact, merged-element transmons.",
+      "tldr": "The authors demonstrate fully epitaxial, CMOS-compatible germanium-based Josephson junctions with crystalline interfaces and an ultrathin crystalline Si weak link grown in situ by molecular beam epitaxy, showing strong Josephson coupling and an in-plane-field-enhanced switching current attributed to quasiparticle-assisted thermalization, offering a potential route to low-loss merged-element transmons.",
+      "affiliations": [
+        "New York University , , , ,",
+        "The Ohio State University , , , ,"
+      ],
+      "score": 7.9411,
+      "relevance_percentile": 63.46,
+      "score_components": {
+        "top_k": 0.7953,
+        "cluster": 0.8381,
+        "recent": 0.7253
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c04001"
+    },
+    {
+      "title": "Ultralow‐Temperature Direct Growth of High‐Quality Multilayer h‐BN Films on Diverse Substrates",
+      "authors": [
+        "Junhua Meng",
+        "Wenkang Liu",
+        "Zhengchang Xia",
+        "Yiming Shi",
+        "Xuhao Wang",
+        "Mengli Li",
+        "Jinxiang Deng",
+        "Xingwang Zhang"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75863",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75863",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75863",
+      "code_url": null,
+      "abstract": "ABSTRACT Hexagonal boron nitride (h‐BN) has emerged as a promising dielectric for next‐generation electronics, yet its direct growth on non‐catalytic substrates typically requires prohibitively high growth temperatures. Here, we report a universal O 2 ‐plasma pretreatment strategy combined with plasma‐enhanced chemical vapor deposition that enables direct growth of high‐quality multilayer h‐BN films at ultralow temperatures on diverse dielectric substrates. The O 2 ‐plasma converts the inert substrate surface into an O‐functionalized state, substantially lowering the nucleation barrier and allowing crystallization at temperatures as low as 150°C and even at room temperature on sapphire. At 300°C, the optimized h‐BN films exhibit a narrow Raman full‐width at half‐maximum of 26.7 cm −1 and excellent dielectric performance. The resulting h‑BN/polymer/h‐BN composites function as efficient thermal spreaders, provide robust thermo‐oxidative protection at 400°C, and maintain stable dielectric properties up to 350°C. This work establishes a versatile surface‐engineering route for integrating 2D dielectrics into temperature‐sensitive and flexible electronic platforms.",
+      "tldr": "An O₂-plasma surface pretreatment enables plasma-enhanced CVD direct growth of high-quality multilayer h-BN on diverse dielectric substrates at ultralow temperatures—down to 150°C and even room temperature—yielding films with excellent dielectric and thermal-management performance.",
+      "affiliations": [
+        "School of Physics and Optoelectronic Engineering Beijing University of Technology Beijing China",
+        "State Key Laboratory of Semiconductor Physics and Chip Technologies Institute of Semiconductors Chinese Academy of Sciences Beijing China",
+        "Center of Materials Science and Optoelectronics Engineering University of Chinese Academy of Sciences Beijing China"
+      ],
+      "score": 7.8385,
+      "relevance_percentile": 61.54,
+      "score_components": {
+        "top_k": 0.7875,
+        "cluster": 0.8057,
+        "recent": 0.7419
+      },
+      "topics": [
+        "Electrochemistry",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75863"
+    },
+    {
+      "title": "Facile Strategy to Activate Their Multicolor Long-Lived Afterglow of Fluorescent Dyes via Gelatin, Enhancing the Phosphorescence of Carbon Dots",
+      "authors": [
+        "Kai Huang",
+        "Ying Zhu",
+        "Min Chen",
+        "Xiaoming Yang"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c02563",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c02563",
+      "pdf_url": "https://pubs.acs.org/cmatex/article-pdf/doi/10.1021/acs.chemmater.6c02563/69330740/cm6c02563.pdf",
+      "code_url": null,
+      "abstract": "Abstract Room-temperature phosphorescence (RTP) carbon dots (CDs) with the multiple colors are recognized as the promising candidates for advanced photoelectric applications, yet simultaneously achieving high-efficiency and stable RTP remains challenging. Here, we proposed a strategy to achieve significantly enhanced phosphorescent performance by combining CDs and gelatin (Gel) to form CDs@Gel. The resulting rigid three-dimensional structure effectively stabilized the triplet excitons, leading to substantially enhanced phosphorescence by restricting the molecular motion, facilitating intersystem crossing and suppressing nonradiative relaxation as well as oxygen- and moisture-induced quenching. Mechanistic investigations further revealed that the synergistic effects of hydrogen-bonding interactions and structural confinement were responsible for the obvious RTP enhancement. By further integrating the fluorescent dyes with different emissions, the obtained CDs@Gel successfully activated the tunable afterglow spanning the visible spectrum through Förster resonance energy transfer. This versatile Dye-CDs@Gel strategy demonstrated exceptional processability for preparing flexible luminescent films and three-dimensional architectures with stable afterglow, and this approach applied in the flexible materials exhibited attractive promising for advanced anti-counterfeiting. Additionally, their persistent luminescent behavior without excitation enabled promising applications in white LED and delayed lighting. The current study established a facile strategy for obtaining multicolor afterglow.",
+      "tldr": "A facile CDs@Gel strategy uses gelatin-induced rigid confinement and hydrogen bonding to enhance carbon-dot phosphorescence and, via FRET with fluorescent dyes, enables tunable multicolor long-lived afterglow for flexible anti-counterfeiting, white LEDs, and delayed lighting.",
+      "affiliations": [
+        "Southwest University , , ,"
+      ],
+      "score": 7.8169,
+      "relevance_percentile": 59.62,
+      "score_components": {
+        "top_k": 0.7803,
+        "cluster": 0.7994,
+        "recent": 0.7587
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c02563"
+    },
+    {
+      "title": "EGMOF: efficient generation of metal-organic frameworks using a hybrid diffusion-transformer architecture",
+      "authors": [
+        "Seunghee Han",
+        "Yeonghun Kang",
+        "Taeun Bae",
+        "Junho Kim",
+        "Younghun Kim",
+        "Varinia Bernales",
+        "Alán Aspuru-Guzik",
+        "Jihan Kim"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79640-0",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1038/s41467-026-79640-0",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.7317,
+      "relevance_percentile": 55.77,
+      "score_components": {
+        "top_k": 0.7609,
+        "cluster": 0.8078,
+        "recent": 0.7521
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79640-0"
+    },
+    {
+      "title": "Lanthanide and Carbon Dot Hybrids (Ln&amp;CDs) for Sensing: A Unified Structure–Synthesis–Application Framework and Rational Design Toolbox",
+      "authors": [
+        "Xinyang Kang",
+        "Wenjing Wei",
+        "Yuanke Zhang",
+        "Guixia Ling",
+        "Peng Zhang"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75892",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75892",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75892",
+      "code_url": null,
+      "abstract": "ABSTRACT Lanthanide ions possess sharp emission, large Stokes shifts, and long fluorescence lifetimes, yet suffer from low absorptivity and severe aqueous quenching. The integration of lanthanides and carbon dots (CDs) combines their respective merits and overcomes individual drawbacks, endowing the hybrid with synergistic optical properties and versatile functions. However, a comprehensive understanding of the structure–property–function relationships in Ln&amp;CDs remains lacking. This review systematically categorizes and summarizes the electronic configuration characteristics, specific sensing properties, and mechanisms of action of core lanthanide elements such as La, Ce, Eu, Tb, and Gd. It focuses on recent advances in Ln&amp;CDs for fluorescence sensing, with an emphasis on underlying mechanisms such as energy transfer, surface coordination, and ratiometric signal regulation. Particularly, based on the three structural binding modes of Ln‐CDs, Ln@CDs, and Ln/CDs, it examines the patterns by which different preparation methods regulate the microstructure and sensing performance of the materials. The relationships between structural design, photophysical properties, and sensing performance are systematically discussed. In addition, representative applications in environmental monitoring, food safety, and biomedical applications are summarized. These insights are expected to accelerate the development of next‐generation intelligent sensing systems.",
+      "tldr": "This review provides a unified structure–synthesis–application framework and rational design toolbox for lanthanide–carbon dot hybrids in sensing, linking their binding modes and preparation methods to optical mechanisms and performance in environmental, food-safety, and biomedical applications.",
+      "affiliations": [
+        "Wuya College of Innovation Shenyang Pharmaceutical University Shenyang China"
+      ],
+      "score": 7.736,
+      "relevance_percentile": 57.69,
+      "score_components": {
+        "top_k": 0.7707,
+        "cluster": 0.8011,
+        "recent": 0.7397
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75892"
+    },
+    {
+      "title": "Electrically Gated Liquid-Secreting Interfaces for Programmable Chemical Output",
+      "authors": [
+        "Dongyu Zhang",
+        "Jingqi Ma",
+        "Alan H. Weible",
+        "Mehrzad Javadzadeh",
+        "Xiaoguang Wang",
+        "Carlijn Bouten",
+        "Danqing Liu"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c14216",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c14216",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c14216/69330871/am-2026-14216c.pdf",
+      "code_url": null,
+      "abstract": "Abstract Soft robotic materials and environmentally interactive interfaces are increasingly capable of sensing, actuation, and mechanical adaptation, yet they remain limited in their ability to actively regulate local chemical environments. In this work, we get inspiration from skin sweating and introduce a liquid crystal polymer network (LCN) interface that enables electrically programmable chemical regulation through reversible dielectric liquid secretion. A radio-frequency electric field drives dielectric liquid secretion and interfacial exposure, enabling well-defined, stepwise release profiles governed by interfacial−tension balance. By combining wettability, spreading coefficient criteria, and Laplace pressure considerations, we identify the interfacial design rules that allow secretion, droplet formation, and reversible reuptake in aqueous environments. The platform releases agents with different polarities in a programmable manner and supports cytocompatible interaction with skin-derived cells. The electrically triggered chemical output can modulate biological processes, including cell migration, inflammatory macrophage polarization, and bacterial growth. Overall, this work establishes reversible dielectric liquid secretion as a strategy for electrically addressable chemical output at soft interfaces, offering broad potential for future physiologically inspired robotic interfaces and intelligent chemical regulation platforms.",
+      "tldr": "Researchers developed an electrically programmable liquid crystal polymer network interface that reversibly secretes and reabsorbs dielectric liquids to deliver chemicals in controlled stepwise profiles, enabling regulation of cell migration, macrophage polarization, and bacterial growth.",
+      "affiliations": [
+        "Eindhoven University of Technology , , Den Dolech 2 , , ,",
+        "Eindhoven University of Technology , , , ,",
+        "The Ohio State University , , , ,"
+      ],
+      "score": 7.7056,
+      "relevance_percentile": 53.85,
+      "score_components": {
+        "top_k": 0.7597,
+        "cluster": 0.804,
+        "recent": 0.7477
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c14216"
+    },
+    {
+      "title": "Electrolysis of Sulfur Waste to Capture and Store CO2",
+      "authors": [
+        "Douglas J. D. Pimlott",
+        "Gaopeng Jiang",
+        "Aubry S. R. Williams",
+        "Siwei Ma",
+        "Shaoxuan Ren",
+        "Tengxiao Ji",
+        "Monika Stolar",
+        "Curtis P. Berlinguette"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c19048",
+      "arxiv_id": null,
+      "published_at": "2026-11-28",
+      "article_url": "https://doi.org/10.1021/jacs.6c19048",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c19048/69331155/jacs.6c19048.pdf",
+      "code_url": null,
+      "abstract": "Abstract Water electrolysis can accelerate CO2 storage by rock weathering through the concerted formation of acid and base, where the acid drives silicate mineral dissolution and the base facilitates CO2 mineralization. However, electrolytic CO2 mineralization at current densities greater than 100 mA cm–2 requires a high operating voltage of &amp;gt;4 V. In this study, we demonstrate a continuous flow electrochemical reactor capable of mineralizing CO2, but at a much lower voltage of 2.2 V. We achieved this result by coupling the capture and mineralization of CO2 with the oxidation of sulfurous waste in the form of sulfite. The lower voltage is a consequence of sulfite being oxidized at a significantly lower potential (−0.108 V vs SHE) than water (1.23 V vs SHE). The “sulfite electrolyzer” was designed to dissociate concentrated silicate mineral slurries (e.g., 30 g L–1 Mg2SiO4) using a robust polyaniline-coated cation exchange membrane. We then performed integrated CO2 capture and mineralization using the sulfite electrolyzer at an energy intensity of 5.4 MWh ton–1 CO2. Our proof-of-concept study shows that waste feedstocks can be harnessed to drive electrolytic CO2 capture and storage at low voltages, highlighting the potential for electrolytic carbon mineralization processes.",
+      "tldr": "A sulfite electrolyzer powered by sulfur waste captures and mineralizes CO₂ at a low voltage of 2.2 V and an energy intensity of 5.4 MWh per ton CO₂.",
+      "affiliations": [
+        "The University of British Columbia , , 2036 Main Mall , , ,",
+        "The University of British Columbia , , 2360 East Mall , , ,",
+        "The University of British Columbia , , 2355 East Mall , , ,",
+        "Canadian Institute for Advanced Research (CIFAR), MaRS Centre , West Tower, 661 University Avenue , , ,"
+      ],
+      "score": 7.6712,
+      "relevance_percentile": 50.0,
+      "score_components": {
+        "top_k": 0.7603,
+        "cluster": 0.7925,
+        "recent": 0.7461
+      },
+      "topics": [
+        "Electrochemistry"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c19048"
+    },
+    {
+      "title": "Thickness and Annealing Temperature Dependence of Imprint in HZO Ferroelectric Thin Films",
+      "authors": [
+        "Qu You",
+        "Qiqi Zeng",
+        "Binjian Zeng",
+        "Shuaizhi Zheng",
+        "Qiong Yang",
+        "Qiangxiang Peng",
+        "Yichun Zhou",
+        "Min Liao"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c19303",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c19303",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c19303",
+      "code_url": null,
+      "abstract": "Abstract Hf0.5Zr0.5O2 (HZO) ferroelectric thin films are widely regarded as promising candidates for advanced nonvolatile memories due to their excellent complementary metal-oxide-semiconductor (CMOS) compatibility and scalability. However, the imprint effect remains a critical reliability challenge that hinders their practical application. In this study, we systematically disentangle the influences of HZO film thickness and annealing temperature on imprint behavior of W/HZO/W capacitors. A pronounced reduction in the imprint-induced coercive-voltage shift is observed with decreasing HZO thickness, and elevated annealing temperatures further attenuate the effect. By correlating electrical characteristics with microstructural features, we rule out depolarization fields and domain pinning as the dominant mechanisms. Instead, transient current and leakage current analyses indicate that the imprint phenomenon is primarily governed by interfacial charge injection via phonon-assisted tunneling. Specifically, thinner films or higher annealing temperatures promote the growth of interfacial layers, which increases the charge injection barrier and effectively suppresses charge accumulation and the resulting built-in electric field. These findings provide a mechanistic foundation for improving the reliability of HfO2-based ferroelectric memories.",
+      "tldr": "Thinner HZO films and higher annealing temperatures suppress imprint in W/HZO/W capacitors by promoting interfacial layers that raise the charge-injection barrier and reduce phonon-assisted tunneling-driven charge accumulation, providing a mechanism-based route to more reliable HfO₂ ferroelectric memories.",
+      "affiliations": [
+        "Xiangtan University , , ,",
+        "Xidian University , , ,"
+      ],
+      "score": 7.6811,
+      "relevance_percentile": 51.92,
+      "score_components": {
+        "top_k": 0.7665,
+        "cluster": 0.7882,
+        "recent": 0.742
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c19303"
+    },
+    {
+      "title": "Ionic Actuators with Biological Microstructures: Enhanced Electromechanical Performance toward Haptic Feedback",
+      "authors": [
+        "Ru Kang",
+        "Yifan Li",
+        "Hao Zhang",
+        "Yuming Wang",
+        "Hui Xu",
+        "Yazhou Yuan",
+        "Yunhong Liang",
+        "Zhaohua Lin",
+        "Peng Jin",
+        "Luquan Ren"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c20398",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c20398",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c20398",
+      "code_url": null,
+      "abstract": "Abstract Ionic polymer soft actuators hold significant promise for haptic interaction systems and wearable technology, however, their practical application is strictly restricted by actuation performance. In this study, we successfully replicated the microstructure of natural reed leaves onto a substrate film using the biological templating method. The resulting microstructure features a high specific surface area of 2.03 and a 103.38% increase in projected area, which effectively optimizes the internal ionic transport pathways and expands the effective electrode−electrolyte contact area and charge accumulation space within the actuator. As a result, the replicated microstructure improves the electromechanical properties of the actuator, exhibiting a stable displacement of 11.3 mm and a blocking force of 2.71 mN, along with a maintained larger absolute displacement over 352,500 continuous cycles. Leveraging these superior properties, a 2 × 2 wireless haptic interaction array was constructed to demonstrate its capability in delivering mechanical stimuli to humans, where a high haptic encoding accuracy of up to 92% was confirmed. This work provides a novel strategy for the design of high-performance ionic actuators and offers valuable insights for their future integration into human-interactive systems, wearable devices, and medical rehabilitation.",
+      "tldr": "Replicating reed-leaf microstructures in ionic polymer actuators improves ion transport and electromechanical performance, enabling a 2×2 wireless haptic array with 92% encoding accuracy.",
+      "affiliations": [
+        "Jilin University , , ,",
+        "Liaoning Academy of Materials , , ,"
+      ],
+      "score": 7.6711,
+      "relevance_percentile": 48.08,
+      "score_components": {
+        "top_k": 0.7555,
+        "cluster": 0.8021,
+        "recent": 0.7436
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c20398"
+    },
+    {
+      "title": "Soft Crosslinked‐Interface‐Enabled Excellent Strain Tolerance Capacity for Flexible Polymer Light‐Emitting Diodes",
+      "authors": [
+        "Jiabin Liu",
+        "Zhiqiang Zhuo",
+        "Dunliang He",
+        "Mingjian Ni",
+        "Hong Ren",
+        "Haixu Zhao",
+        "Jiangli Cai",
+        "Zhiyang Sun",
+        "Rui Gao",
+        "Zhenhui Tao",
+        "Wenxiang Xue",
+        "Jiahao Liu",
+        "Jingyao Ma",
+        "Ning Sun",
+        "Lubing Bai",
+        "Liangqi Chen",
+        "Man Xu",
+        "Yu Cheng",
+        "Jianming Zhang",
+        "Wei Huang",
+        "Jinyi Lin"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75816",
+      "arxiv_id": null,
+      "published_at": "2026-11-27",
+      "article_url": "https://doi.org/10.1002/adma.75816",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75816",
+      "code_url": null,
+      "abstract": "ABSTRACT Emerging skin‐like flexible electronics are essential elements of soft wearable and biomedical equipment. Traditional physically stacked configurations of electronic devices tend to interlayer separation under high‐degree or cyclic deformations, attributed to the mismatch of mechanical properties between adjacent semiconductor layers, which causes device instability and failure. Here, we present a universal soft crosslinked‐interface strategy to notably improve the strain tolerance capacity for flexible electronics, which involves the establishment of a dissipative interfacial covalent‐crosslinking network between adjacent semiconductor layers. By incorporating the crosslinkable fluid plasticizer polyurethane acrylate (PUA) and polyethylene glycol dimethyl diacrylate (PEGA) into the poly(3,4‐ethylenedioxythiophene):poly(styrenesulfonate) (PEDOT:PSS) hole transport layer (HTL) and Super Yellow (SY) emissive layer in flexible polymer light‐emitting diodes (PLEDs), an in situ interfacial crosslinked network is achieved via thermal treatment, enabling high interfacial toughness to suppress delamination and delocalization of strain. This interface functions as a mechanical anchor with an adhesion strength of ∼382 kPa, markedly enhanced relative to the control. These interfacial networks substantially improve charge injection to enhance the electroluminescence performance (∼65%) with a maximum brightness of ∼30 000 cd m −2 . Finally, flexible PLEDs based on this architecture demonstrate ultra‐ stable mechanical and optoelectronic performance under applied mechanical stress. Therefore, establishing crosslinked interlayer interfaces is a universal strategy to fabricate flexible electronic devices.",
+      "tldr": "A soft covalent crosslinked interface between adjacent semiconductor layers suppresses delamination and strain mismatch, enabling highly strain-tolerant, bright flexible polymer light-emitting diodes.",
+      "affiliations": [
+        "State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing Tech University (NanjingTech) Nanjing China",
+        "School of Physics and Electronic Engineering Linyi University Shandong China",
+        "State Key Laboratory of Flexible Electronics (LoFE) &amp; School of Chemistry and Life Sciences Nanjing University of Posts &amp; Telecommunications (NJUPT) Nanjing China",
+        "Institute of Quantum and Sustainable Technology (IQST) School of Chemistry and Chemical Engineering Jiangsu University Zhenjiang China",
+        "State Key Laboratory of Flexible Electronics (LoFE) Northwestern Polytechnical University Xi'an China",
+        "Key Laboratory of Flexible Optoelectronic Materials and Technology Ministry of Education Jianghan University Wuhan Hubei China"
+      ],
+      "score": 7.5543,
+      "relevance_percentile": 46.15,
+      "score_components": {
+        "top_k": 0.7551,
+        "cluster": 0.7735,
+        "recent": 0.729
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.75816"
+    },
+    {
+      "title": "Aggregated Microgel Detectors for Remote, Real-time, and Selective Bacteria Sensing in Preliminary Screening of Urinary Tract Infections",
+      "authors": [
+        "Changshun Hou",
+        "Shixiang Yang",
+        "Xinlei Sun",
+        "Wai Shing Liu",
+        "Yichao Chen",
+        "Christopher K. C. Lai",
+        "Genevieve Po Gee Fung",
+        "Xin Song",
+        "Qingsong Xu",
+        "Kai Fung Chan",
+        "Li Zhang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c18893",
+      "arxiv_id": null,
+      "published_at": "2026-11-30",
+      "article_url": "https://doi.org/10.1021/acsami.6c18893",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c18893",
+      "code_url": null,
+      "abstract": "Abstract Clinical diagnosis of urinary tract infections (UTIs) for timely and precise therapeutic management is essential but remains challenging, because existent clinical detection methods heavily relying on Gram stain tests and urine culture are complicated and resource-intensive. Here, we propose a rapid, accurate, and visualized detection technique by directly steering magnetic microgel detectors (termed as MagGel@CDs robots) in patients’ urine samples. Controlled by remote magnetic fields, the MagGel@CDs robots can be actuated in multiple motion modes to induce accelerated convection for efficient selective bacteria sensing, typically completed within 1 min. Subsequent aggregation of the dispersed MagGel@CDs robots facilitates accurate evaluation of bacterial concentrations ranging from 103 to 107 CFU/mL, which have fully covered the reported clinical threshold of UTIs (∼105 CFU/mL). With excellent controllability in various biological fluids, quick fluorescence response to different Gram-positive bacteria, and semiquantitative analysis of bacterial concentrations, these MagGel@CDs robots may push the clinical detection techniques toward more simplified and intelligent diagnostics.",
+      "tldr": "Magnetic microgel detectors remotely actuated in urine enable rapid, selective, and visualized semiquantitative bacterial sensing within 1 minute, covering the clinical UTI threshold over 10³–10⁷ CFU/mL.",
+      "affiliations": [
+        "Beijing Institute of Technology , , ,",
+        "The Chinese University of Hong Kong , , ,",
+        "City University of Hong Kong , , ,",
+        "University of Macau , , ,"
+      ],
+      "score": 7.5115,
+      "relevance_percentile": 42.31,
+      "score_components": {
+        "top_k": 0.7404,
+        "cluster": 0.7821,
+        "recent": 0.7316
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-11-30",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c18893"
+    }
+  ]
+}
