@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-06T00:00:15.216748+00:00",
-  "paper_count": 1877,
+  "generated_at": "2026-12-07T14:01:07.188411+00:00",
+  "paper_count": 1907,
   "days": [
+    {
+      "date": "2026-12-07",
+      "count": 30
+    },
     {
       "date": "2026-12-06",
       "count": 30
@@ -307,6 +311,1423 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
+      "authors": [
+        "Hossein Vahid, Ismaeil Abdolhosseini Sarsari, Abhinav Sharma, Mikko Karttunen, Tapio Ala-Nissila, Arsalan Hashemi"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07846",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07846",
+      "pdf_url": "https://arxiv.org/pdf/2612.07846.pdf",
+      "code_url": null,
+      "abstract": "Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge. Quantum-mechanical predictions of this potential mostly rest on static energies of pristine, rigidly stacked crystals. Here, we go beyond these three restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected density functional theory data. To make these calculations affordable, we interface MACE with the GPUMD code and accelerate its calculator in the Atomic Simulation Environment. At 300~K, the quantum vibrational correction raises the average voltage between graphite and LiC$_6$ by 36~mV. Anharmonicity changes the harmonic estimate by only 3~mV. The resulting voltage of 116~mV is about 40~mV below measured averages, and the Li-metal reference energy is the largest source of uncertainty in this comparison. Independent of this reference, each additional carbon monovacancy per 1000 carbon sites raises the average voltage by about 16~mV, whereas the same fraction of carbon sites in divacancies or Stone--Wales defects shifts it by less than half. When Li is distributed uniformly among the interlayer galleries, the crossover from AB to AA stacking occurs between $x=6/36$ and $7/36$ in Li$_x$C$_6$ at 300~K and shifts to higher Li content as temperature increases. For a Li atom, the migration barrier is 0.49~eV between AA-stacked sheets and 0.14~eV between AB-stacked sheets, so Li stabilizes the stacking with the higher barrier.",
+      "tldr": "Using finite-temperature molecular dynamics and free-energy calculations with a MACE machine-learned potential, this study shows how vibrational contributions, defects, and Li-induced layer sliding affect graphite’s Li-intercalation voltage and the temperature-dependent AB-to-AA stacking transition.",
+      "affiliations": [
+        "Loughborough University",
+        "Universität Augsburg",
+        "Isfahan University of Technology",
+        "Leibniz-Institut für Polymerforschung Dresden",
+        "Aalto University",
+        "European Laboratory for Learning and Intelligent Systems (ELLIS) Institute",
+        "University of Eastern Finland"
+      ],
+      "score": 8.5536,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.85,
+        "cluster": 0.873,
+        "recent": 0.8423
+      },
+      "topics": [
+        "Battery",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07846",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Blended and Bilayer NMC622/LFP Cathodes for Increasing Fast-Charge Capacity and Improving the Lithium-Plating Margin in Li-ion Full Cells",
+      "authors": [
+        "Fiyanshu Kaka, Colin Please, Patrick Grant, Jon Chapman"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07898",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07898",
+      "pdf_url": "https://arxiv.org/pdf/2612.07898.pdf",
+      "code_url": null,
+      "abstract": "Cathode structuring can increase delivered areal capacity during fast charging. Here, we assess how cathode architecture also affects the thermodynamic tendency for lithium plating at the graphite negative electrode. Full-cell simulations compared single-material, blended and bilayer cathodes of lithium nickel manganese cobalt oxide (NMC) and lithium iron phosphate (LFP), matched in theoretical positive-electrode areal capacity. During fast charging, selected bilayers with NMC next to the separator increased delivered areal capacity but reduced plating margin relative to single-material NMC; they improved both quantities relative to selected reversed bilayers and blends, and to single-material LFP. The higher capacity relative to the reverse orientation can be attributed in part to the more conductive electrolyte pathway provided by the separator-facing NMC layer, which reduced time-averaged electrolyte ohmic and concentration overpotentials. Architecture, blend formulation and bilayer NMC thickness fraction should be selected jointly for the intended charge rate and areal loading. With appropriate parameterisation and validation, this approach can guide cathode selection for other material pairs by assessing capacity and plating margin together.",
+      "tldr": "Full-cell simulations show that capacity-matched NMC622/LFP blended and bilayer cathodes can increase fast-charge areal capacity while changing the graphite lithium-plating margin—separator-facing NMC bilayers outperform reversed bilayers, blends, and LFP on capacity but reduce the plating margin versus single-material NMC—so cathode architecture, blend formulation, and NMC thickness fraction must be co-selected for the intended charge rate and loading.",
+      "affiliations": [
+        "The Faraday Institution",
+        "University of Oxford"
+      ],
+      "score": 8.534,
+      "relevance_percentile": 99.87,
+      "score_components": {
+        "top_k": 0.8474,
+        "cluster": 0.8683,
+        "recent": 0.8461
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07898",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy",
+      "authors": [
+        "Chenyu Guo, Jian Li, Ting Lei, Peng Gao, Yujia Yang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07078",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07078",
+      "pdf_url": "https://arxiv.org/pdf/2612.07078.pdf",
+      "code_url": null,
+      "abstract": "Computational methods are reshaping microscopy by extracting information beyond conventional imaging and correcting instrumental imperfections after acquisition. In electron microscopy, four-dimensional scanning transmission electron microscopy and computational reconstruction techniques have enabled retrospective aberration correction and resolution beyond conventional limits. Electron spectroscopy complements imaging by probing the chemical, electronic, vibrational and optical properties of matter at atomic scales. Yet high-performance electron spectrometers still rely heavily on sophisticated electron optics to suppress aberrations before detection. Here we introduce optically referenced computational electron spectroscopy, in which a photonic-chip microresonator imprints a comb of precisely spaced photon sidebands onto the electron beam, providing a frequency-referenced energy ruler for computational calibration and aberration correction. With only 9~$\\mu$W of optical input power, the proposed scheme generates about 125 reference sidebands, with an energy span that can be extended by increasing the optical power. Applied to a $90^\\circ$ homogeneous-field magnetic sector without multipole aberration correctors, the approach suppresses electronvolt-scale spectral distortions, reducing residual contributions of modeled aberrations to a few millielectronvolts. We further demonstrate the recovery of spectral features across both low-loss and core-loss regimes, highlighting the versatility of the computational correction framework. By transferring spectrometer calibration and aberration correction from complex electron-optical hardware to a photonic and computational framework, our approach establishes a new architecture for high-performance electron spectrometers, with the potential to make nanoscale chemical, vibrational and optical spectroscopy more precise and broadly accessible.",
+      "tldr": "The paper introduces optically referenced computational electron spectroscopy, in which a photonic-chip microresonator imprints a frequency-referenced comb of sidebands onto an electron beam to enable computational calibration and aberration correction, achieving high-performance electron spectroscopy with millielectronvolt-level residual distortions using a simple magnetic sector instead of complex electron-optical correctors.",
+      "affiliations": [
+        "International Quantum Academy",
+        "Shenzhen University",
+        "Peking University"
+      ],
+      "score": 8.5117,
+      "relevance_percentile": 99.74,
+      "score_components": {
+        "top_k": 0.8512,
+        "cluster": 0.8897,
+        "recent": 0.7934
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07078",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Simultaneous magnetic brightening and coupled magneto-valley dynamics of dark excitons and trions in monolayer WSe$_2$: A unified theory",
+      "authors": [
+        "Qingxuan Wang, Wen Liu, Xue Li, Fanyao Qu, Jiyong Fu"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07013",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07013",
+      "pdf_url": "https://arxiv.org/pdf/2612.07013.pdf",
+      "code_url": null,
+      "abstract": "Nearly a decade after the first observation of magnetic brightening of neutral and charged dark excitonic states in monolayer WSe$_2$ [Zhang \\textit{et al.}, Nat. Nanotechnol. \\textbf{12}, 883 (2017)], a unified description of their magneto-valley dynamics across magnetic-field geometries remains lacking. We develop a theoretical framework for bright and dark excitons and trions, incorporating intra- and intervalley relaxation and the effects of out-of-plane (OP) valley Zeeman shifts, in-plane (IP) bright-dark mixing, and tilted magnetic fields. In the Faraday geometry, only bright-state emission is allowed, and exciton and trion valley polarizations exhibit qualitatively different field dependences. In the Voigt geometry, the IP field mixes bright and dark excitons and hybridizes dark trions with bright triplet, but not singlet, trions. This enables simultaneous brightening of neutral dark excitons and dark trions, with calculated photoluminescence intensities reproducing experimental trends. Bright-state emission and valley polarization are relatively insensitive to the IP field, whereas brightened dark states exhibit pronounced IP-field responses. Under tilted fields, bright- and dark-state emission depends strongly on excitation helicity, and excitons and trions show distinct valley polarizations. Opposite circular excitation helicities produce splittings of bright and dark emission peaks: the dark-state splitting exceeds the bright-state splitting for excitons, whereas the opposite holds for trions because of singlet-triplet fine structure. Our results establish a unified theoretical picture of the simultaneous magnetic brightening and coupled magneto-valley dynamics of neutral and charged dark excitonic states in monolayer WSe$_2$, providing a practical framework for engineering long-lived hybrid excitonic states for valleytronic and spintronic applications.",
+      "tldr": "The paper presents a unified theoretical framework for neutral and charged dark excitons in monolayer WSe₂ that combines out-of-plane valley Zeeman shifts with in-plane bright–dark mixing to explain the simultaneous magnetic brightening and coupled magneto-valley dynamics of dark excitons and trions under tilted magnetic fields, reproducing experimental photoluminescence trends.",
+      "affiliations": [
+        "Universidade de Brasília",
+        "Jinan Preschool Education College",
+        "Qufu Normal University",
+        "Jining University"
+      ],
+      "score": 8.4492,
+      "relevance_percentile": 99.61,
+      "score_components": {
+        "top_k": 0.859,
+        "cluster": 0.8791,
+        "recent": 0.7584
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07013",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "The Positive Temperature Coefficient of Hole Mobility in Two-dimensional Indium Selenide Driven by Van Hove Singularity",
+      "authors": [
+        "Jianshi Sun, Cheng Shao, Meng An, Ao Wang, Shouhang Li"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06750",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06750",
+      "pdf_url": "https://arxiv.org/pdf/2612.06750.pdf",
+      "code_url": null,
+      "abstract": "Carrier mobility in semiconductors typically exhibits a negative temperature coefficient because the increasing phonon population at elevated temperatures enhances electron-phonon scattering. In contrast, using mode-resolved first-principles calculations, we demonstrate that the hole mobility in two-dimensional indium selenide (2D-InSe) can exhibit an anomalous positive temperature coefficient. This counterintuitive feature is attributed to the Van Hove singularity in the electronic density of state originating from the inverted Mexican-hat valence band structure, which induces a non-monotonic scattering rate profile with a distinct dip in the electron-phonon scattering rate. Thermal activation enables the low-energy electron states with relatively low electron-phonon scattering rates to contribute to hole transport at elevated temperatures. Therefore, the hole mobility of 2D-InSe is enhanced by 16.8% at 600 K compared to the room-temperature value. Given the widespread presence of Mexican-hat band structures in the 2D III-VI and IV-VI families, including monolayers, multilayers, and their heterostructures, a positive temperature coefficient of carrier mobility is expected to be a common phenomenon in those systems.",
+      "tldr": "Using mode-resolved first-principles calculations, this paper shows that hole mobility in two-dimensional InSe exhibits an anomalous positive temperature coefficient because a Van Hove singularity from the inverted Mexican-hat valence band creates a dip in electron-phonon scattering, allowing thermally activated low-scattering states to enhance hole transport (e.g., by 16.8% at 600 K).",
+      "affiliations": [
+        "Université Paris-Saclay",
+        "Beijing Institute of Technology",
+        "Université catholique de Louvain",
+        "Shandong Institute of Advanced Technology",
+        "King Abdullah University of Science and Technology (KAUST)"
+      ],
+      "score": 8.4177,
+      "relevance_percentile": 99.48,
+      "score_components": {
+        "top_k": 0.8416,
+        "cluster": 0.8813,
+        "recent": 0.7829
+      },
+      "topics": [
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06750",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Electronically driven ultrafast polarization in charge-ordered ferroelectric YbFe$_2$O$_4$",
+      "authors": [
+        "Ryo Fukaya, Le Thi My Nguyen, Misato Nasu, Yuha Fujii, Hana Fujinaga, Tadahiko Ishikawa, Akihiro Sugisawa, Xiaopu Wang, Kosuke Fujiwara, Ali Asghar, Shunsuke Nozawa, Hironori Nakao, Taito Osaka, Noriaki Kida, Yuya Kubota, Tadashi Togashi, Makina Yabashi, Reiji Kumai, Shin-ichi Adachi, Tatsuo Fujii, Naoshi Ikeda, Yoichi Okimoto"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07065",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07065",
+      "pdf_url": "https://arxiv.org/pdf/2612.07065.pdf",
+      "code_url": null,
+      "abstract": "Electronic ferroelectrics, in which polarization arises from charge ordering rather than ionic displacement, offer the prospect of ultrafast switching. However, whether the polarization response is temporally distinct from lattice dynamics remains unclear. Here, femtosecond-to-nanosecond time-resolved X-ray diffraction combined with second-harmonic generation measurements reveal the photoinduced polarization dynamics in charge-ordered ferroelectric YbFe$_2$O$_4$ thin films. The second-harmonic signal, which directly probes the in-plane polarization, and the charge-order superlattice reflection collapse within ~100 fs, whereas lattice distortion, an acoustic strain wave propagating through the film, develops over ~15 ps. A coherent oscillation at ~1.4 THz in the charge-order reflection is consistent with a phonon mode that follows, not drives, charge-order melting. However, the superlattice intensity continues to independently decay over a timescale of ~1 ns, suggesting charge hopping between the Fe$^{3+}$-rich and Fe$^{2+}$-rich sheets within each bilayer. These results establish that the initial polarization response in an electronic ferroelectric is driven by electronic processes, with lattice dynamics following on distinct, hierarchical timescales.",
+      "tldr": "Femtosecond time-resolved measurements show that photoinduced polarization in charge-ordered ferroelectric YbFe₂O₄ collapses within ~100 fs via electronic charge-order melting, while lattice strain and slower charge-hopping dynamics follow on picosecond-to-nanosecond timescales.",
+      "affiliations": [],
+      "score": 8.4172,
+      "relevance_percentile": 99.35,
+      "score_components": {
+        "top_k": 0.8428,
+        "cluster": 0.8633,
+        "recent": 0.8066
+      },
+      "topics": [
+        "Microscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07065",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Conducting electrodes in neural classical density functional theory",
+      "authors": [
+        "Dominic P. W. Thomas, Anna T. Bui, Connie J. Fairchild, Stephen J. Cox"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06648",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06648",
+      "pdf_url": "https://arxiv.org/pdf/2612.06648.pdf",
+      "code_url": null,
+      "abstract": "Classical density functional theory (cDFT) studies of electrochemical interfaces typically treat electrodes only implicitly, yet the microscopic nature of the electrode is known to affect interfacial structure and capacitance. Here, we model conducting electrodes explicitly within cDFT, representing them by the one-component plasma (OCP). Using local molecular field theory (LMFT) to handle long-ranged electrostatics, we train a neural functional for the inhomogeneous OCP in the strong-coupling regime. Applied to a parallel-plate capacitor, the approach recovers ideal-conductor behavior: the field across the gap and the differential capacitance agree with classical electrostatics, and the reversible work of charging, obtained directly from the grand potential, is consistent with the electrode charge. For electrodes with different bulk charge carrier densities, a Galvani potential difference arises spontaneously from both interfacial dipoles and charge transfer, and we determine the potential of zero charge. LMFT also provides a well-defined separation of the electrochemical potential into \"chemical\" and \"electrostatic\" contributions, and we show that constraints on the functional permit modeling of both closed- and open-circuit conditions. The framework we present lays a platform for studying how electrode properties affect electric double layers and blue-energy cycles.",
+      "tldr": "TLDR: The paper develops a neural classical density functional theory combined with local molecular field theory to explicitly model conducting electrodes as one-component plasmas, enabling consistent calculations of capacitor electrostatics, differential capacitance, Galvani potential, potential of zero charge, and closed- versus open-circuit behavior.",
+      "affiliations": [
+        "Durham University",
+        "Stanford University",
+        "University of Cambridge"
+      ],
+      "score": 8.4012,
+      "relevance_percentile": 99.23,
+      "score_components": {
+        "top_k": 0.8323,
+        "cluster": 0.8678,
+        "recent": 0.8181
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06648",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Extreme epsilon-near-zero compression rescues optical anisotropy in orthorhombic layered semiconductors from the extreme ultraviolet void",
+      "authors": [
+        "Domenico Corona, Caterina Cocchi"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07091",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07091",
+      "pdf_url": "https://arxiv.org/pdf/2612.07091.pdf",
+      "code_url": null,
+      "abstract": "The apparent collapse of optical anisotropy in the extreme-ultraviolet (XUV) spectrum of layered orthorhombic semiconductors is a 50-year-old puzzle. Using first-principles calculations and introducing an anisotropic figure of merit, we prove that this isotropization is an illusion driven by extreme epsilon-near-zero (ENZ) compression rather than actual symmetry loss. Directional memory survives within narrow ENZ windows of $\\lesssim$100~meV and is governed by orbital hybridization across related materials. These findings turn a legacy blind spot into a new frontier for XUV nanophotonics.",
+      "tldr": "The apparent extreme-ultraviolet optical isotropization of orthorhombic layered semiconductors is actually caused by extreme epsilon-near-zero compression, with directional anisotropy surviving in narrow ≲100 meV windows governed by orbital hybridization—turning a long-standing puzzle into an opportunity for XUV nanophotonics.",
+      "affiliations": [
+        "European Theoretical Spectroscopy Facility (ETSF)",
+        "Friedrich-Schiller-Universität Jena"
+      ],
+      "score": 8.3517,
+      "relevance_percentile": 99.1,
+      "score_components": {
+        "top_k": 0.8255,
+        "cluster": 0.8827,
+        "recent": 0.7881
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07091",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Tuning Cobalt Content for High-Stability Lithium-Rich Mn-Based Cathodes within a Cost-Competitive Window",
+      "authors": [
+        "Wei Liu",
+        "Yuxin Lin",
+        "Huaqiang Chen",
+        "Chao Zhang",
+        "Haiping Zhang",
+        "Yumin Bai",
+        "Shijie Song",
+        "Kejun Zhang",
+        "Jie Sun"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05226",
+      "arxiv_id": null,
+      "published_at": "2026-12-06",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05226",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c05226",
+      "code_url": null,
+      "abstract": "Abstract Lithium-rich manganese-based (LRM) layered oxides are promising low-cost, high-energy cathodes but suffer voltage fade and structural degradation. Cobalt doping mitigates these issues, yet the quantitative trade-off between cobalt content, cost, and stability remains unclear. Herein, we establish a cost-competitive cobalt window through per-kWh cost evaluation, revealing that cobalt fractions exceeding 7 mol % eliminate LRM’s cost advantage over LiNi0.9Co0.05Mn0.05O2 cathodes. Guided by this threshold, we investigate LRM cathodes with 0.5–5 mol % cobalt. The optimal 2 mol % cobalt-doped cathode delivers 173.3 mAh g–1 at 1 C and 93.59% capacity retention after 300 cycles, with an an ultralow voltage fade of 0.38 mV per cycle. Moderate cobalt suppresses Li/Ni antisite and stabilizes Mn–O bonding, while excess cobalt triggers Co–Co aggregation, lowers transition-metal migration barriers, and accelerates irreversible phase transformation. This work provides atomic-level insights and actionable design rules for low-cobalt, high-stability LRM cathodes under practical industrial cost constraints.",
+      "tldr": "A cost analysis sets a ~7 mol% cobalt ceiling for lithium-rich Mn-based cathodes, and within this window 2 mol% Co doping is optimal, delivering high capacity and ultra-low voltage fade by suppressing Li/Ni antisite defects and stabilizing Mn–O bonds without triggering harmful Co aggregation.",
+      "affiliations": [
+        "Tianjin University , , ,",
+        "Quzhou Institute for Innovation in Resource Chemical Engineering , ,",
+        "Huayou New Energy Technology (Quzhou) Co., LTD. , ,",
+        "Peking University , , ,",
+        "Nankai University , , ,"
+      ],
+      "score": 8.3512,
+      "relevance_percentile": 98.97,
+      "score_components": {
+        "top_k": 0.8282,
+        "cluster": 0.8512,
+        "recent": 0.8283
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c05226",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Generation of finite-wave-vector spin waves by magnetoacoustic spin-Cherenkov excitation",
+      "authors": [
+        "Kawa Noman, Matthias Schweizer, Vitaliy Vasyuchka, Mathias Weiler"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07746",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07746",
+      "pdf_url": "https://arxiv.org/pdf/2612.07746.pdf",
+      "code_url": null,
+      "abstract": "Conventional microwave antennas select the wave vector of excited spin waves primarily through their geometry, limiting tunability. In the spin-Cherenkov effect, the wave vector is instead selected by matching the velocity of a moving source to the spin-wave phase velocity. This effect was recently demonstrated using optically induced picosecond strain pulses propagating through the thickness of a dielectric ferrimagnet, but the influence of their spatiotemporal confinement on spin-wave dynamics remains largely unexplored. Here, we use micromagnetic simulations of a 10-nm-thick CoFeB film driven by localized traveling strain pulses synthesized from ten surface acoustic wave (SAW) harmonics. Tuning the external magnetic field shifts the spin-wave dispersion relative to the fixed acoustic spectrum: at $5~\\mathrm{mT}$, the spin-wave branch lies between harmonics; at $9.5~\\mathrm{mT}$, it approaches the tenth harmonic; and at $13~\\mathrm{mT}$, it lies above the highest harmonic. The Fourier-synthesized source excites finite-wave-vector spin waves when its velocity matches the spin-wave phase velocity; at $9.5~\\mathrm{mT}$, this results in a direct resonant excitation by the tenth harmonic of the magnetoelastic excitation. Multiharmonic excitation produces a magnetization wake trailing the localized strain pulse, whereas continuous driving at the tenth SAW harmonic alone, with the same total acoustic energy, produces a conventional periodic magnetoelastic response. At large drive amplitudes, harmonics absent from the drive emerge in the magnetization response with superquadratic power scaling, signaling nonlinear spin dynamics. We discuss detection by Brillouin light scattering and spin pumping, and experimentally demonstrate multiharmonic SAW generation using broadband interdigital transducers (IDTs).",
+      "tldr": "Micromagnetic simulations show that localized multiharmonic surface-acoustic-wave strain pulses can excite finite-wave-vector, dipole-dominated spin waves in a thin CoFeB film through velocity-based magnetoacoustic spin-Cherenkov phase matching, with the resonance tunable by magnetic field and exhibiting nonlinear harmonic generation at higher drive amplitudes.",
+      "affiliations": [
+        "RPTU Kaiserslautern-Landau"
+      ],
+      "score": 8.3481,
+      "relevance_percentile": 98.84,
+      "score_components": {
+        "top_k": 0.8433,
+        "cluster": 0.8681,
+        "recent": 0.7637
+      },
+      "topics": [
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07746",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Nonresonant nonlinear magnonics in an antiferromagnet",
+      "authors": [
+        "Gu-Feng Zhang",
+        "Sheikh Rubaiat Ul Haque",
+        "Kelson J. Kaj",
+        "Xiang Chen",
+        "Urban F. P. Seifert",
+        "Jingdi Zhang",
+        "Kevin A. Cremin",
+        "Leon Balents",
+        "Stephen D. Wilson",
+        "Richard D. Averitt"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79759-0",
+      "arxiv_id": null,
+      "published_at": "2026-12-06",
+      "article_url": "https://doi.org/10.1038/s41467-026-79759-0",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Antiferromagnets exhibit rapid spin dynamics in a net zero magnetic background which enables novel spintronic applications and interrogation of many-body quantum phenomena. The layered antiferromagnet Sr 2 IrO 4 hosts an exotic spin one-half Mott insulating state with an electronic gap arising from on-site Coulomb repulsion and strong spin-orbit coupling. This makes Sr 2 IrO 4 an interesting candidate to interrogate dynamical attributes of the magnetic order using ultrafast laser pulses. We investigate the magnetization dynamics of Sr 2 IrO 4 following circularly polarized photoexcitation with below-gap mid-infrared (mid-IR – 9 μm) and above-gap near-infrared (near-IR – 1.3 μm) pulses. In both cases, we observe excitation of a zone-center coherent magnon mode featuring a 0.5 THz oscillation in the pump-induced Kerr-rotation signal. However, only below-gap excitation exhibits a helicity dependent response and linear (quadratic) scaling of the coherent magnon amplitude with excitation fluence (electric field). Moreover, below-gap excitation has a magnon generation efficiency that is at least two orders of magnitude greater in comparison to above-gap excitation. Our analysis shows that the helicity dependence and enhanced generation efficiency are consistent with a one-photon–two-magnon coupling mechanism for magnon generation. Thus, preferential spin-photon coupling without resonant photoexcitation of electrons permits extremely efficient magnon generation. Our results reveal new possibilities for ultrafast control of antiferromagnets.",
+      "tldr": "Below-gap circularly polarized mid-infrared excitation of the antiferromagnet Sr₂IrO₄ generates a 0.5 THz coherent magnon via one-photon–two-magnon coupling with at least two orders of magnitude greater efficiency than above-gap excitation, enabling nonresonant ultrafast magnon control.",
+      "affiliations": [],
+      "score": 8.3455,
+      "relevance_percentile": 98.71,
+      "score_components": {
+        "top_k": 0.8479,
+        "cluster": 0.8631,
+        "recent": 0.7584
+      },
+      "topics": [
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79759-0",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Probing three-dimensional magnetic configurations in a chiral nanostructure with scanning probe microscopy",
+      "authors": [
+        "Pamela Morales-Fern\\'andez, Hayden Jeffrey Binger, Sandra Ruiz-G\\'omez, Jorge Marqu\\'es-March\\'an, Iason Konstantinos-Douveas, Robert Kraft, Markus K\\\"onig, Nubia Caroca-Canales, Dieter Suess, Uri Vool, Claas Abert, Amalio Fern\\'andez-Pacheco, Claire Donnelly"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07218",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07218",
+      "pdf_url": "https://arxiv.org/pdf/2612.07218.pdf",
+      "code_url": null,
+      "abstract": "The patterning of three-dimensional (3D) magnetic nanostructures offers an alternative approach to stabilising topological spin textures and controlling emergent phenomena. In helical nanostructures, the geometric chirality can lead to the emergence of chiral spin textures and non-reciprocal dynamics, phenomena that are commonly associated with intrinsically chiral materials. However, their investigation has mainly been performed with large-scale facility techniques such as synchrotron X-ray and transmission electron microscopy. Here, we harness lab-based scanning probe microscopy to explore the structure and stability of textures within double helix nanostructures. By mapping the stray field with magnetic force microscopy and nitrogen vacancy magnetometry, we observe helical surface charges that allow for the identification of the single domain states. Moreover, such helices can stabilise ``locked domain walls'', a magnetostatically bound state in the 3D nanostructure which leads to topological stray fields. We harness the rotational symmetry of the helix to probe the three-dimensional stray field surrounding this bound state, identifying its dipole-like structure. By applying magnetic fields in 3D, we confirm the coupled nature of the domain walls and reveal a highly anisotropic susceptibility in three dimensions. These results not only shed light into a fully 3D magnetic state, but also demonstrate that scanning probe microscopy offers a feasible, lab-based approach for the exploration of free-standing magnetic nanostructures.",
+      "tldr": "Using lab-based magnetic force microscopy and nitrogen-vacancy magnetometry, this work maps the three-dimensional stray fields of chiral double-helix nanostructures, revealing helical surface charges, magnetostatically locked domain walls with dipole-like topology, and anisotropic 3D magnetic susceptibility.",
+      "affiliations": [],
+      "score": 8.3143,
+      "relevance_percentile": 98.58,
+      "score_components": {
+        "top_k": 0.837,
+        "cluster": 0.8816,
+        "recent": 0.7422
+      },
+      "topics": [
+        "Microscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07218",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Suppression of Charge Density Wave in Single Layer TiSe2 by Interfacial Effect",
+      "authors": [
+        "Yongqing Cai, Zixuan Wu, Yunlong Liu, Ruohan Lv, Jingya Guo, Zixuan Ning, Vladimir Vasilyevich Uglov, Jijun Zhao, Huimin Zhang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06951",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06951",
+      "pdf_url": "https://arxiv.org/pdf/2612.06951.pdf",
+      "code_url": null,
+      "abstract": "The stability of charge density wave (CDW) in the two-dimensional limit offers crucial insights into strongly correlated electronic systems. Although reducing material dimensionality effectively modulates CDW states, the influence of the substrate interface remains pivotal and warrants further investigation. In this study, we examine the evolution of CDW order in epitaxially grown single layer TiSe2 on different substrates. We observe that the 2 by 2 CDW order persists in single layer TiSe2 on bilayer graphene, yet it becomes suppressed when the material is interfaced with an SrTiO3(111) substrate. Notably, the CDW order is fully restored in bilayer TiSe2 films grown on SrTiO3(111) substrates. Through comparative analysis of the growth mode, thermal stability, and electron doping in TiSe2/SrTiO3(111) heterostructures, we attribute the suppression of the CDW phase to strong interfacial bonding between TiSe2 and the substrate. Our findings highlight the tunability of CDW via interfacial engineering in single layer transition metal dichalcogenides, paving the way for nanoscale control of correlated quantum states.",
+      "tldr": "Single-layer TiSe₂ retains its 2×2 charge density wave on bilayer graphene but loses it on SrTiO₃(111) due to strong interfacial bonding, with the CDW restored in bilayer TiSe₂, demonstrating interfacial control of correlated quantum states.",
+      "affiliations": [],
+      "score": 8.3136,
+      "relevance_percentile": 98.45,
+      "score_components": {
+        "top_k": 0.8325,
+        "cluster": 0.8651,
+        "recent": 0.7779
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06951",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Spin-Driven Polarization Encoding for Quantum Communication by Four-Wave Mixing in CdSe Quantum Dots",
+      "authors": [
+        "Shuyue Feng, Zijian Gan, Andrew M. Moran"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06604",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06604",
+      "pdf_url": "https://arxiv.org/pdf/2612.06604.pdf",
+      "code_url": null,
+      "abstract": "Quantum communication protocols are commonly implemented using attenuated laser pulses whose polarization states are prepared through external optical modulation. Here, we demonstrate that colloidal CdSe quantum dots can serve as a material-intrinsic source of polarization-encoded photons whose ellipticities emerge directly from exciton spin dynamics governing the nonlinear optical response. Circularly polarized laser pulses prepare a nonequilibrium population distribution among the exciton fine-structure states, while spin relaxation drives an elliptical-to-linear transformation of the four-wave-mixing signal-field polarization on the 70 fs timescale. The progressive evolution of the signal polarization with the pump--probe delay provides the basis for information encoding. Reconstructed transient grating signal fields are converted into Stokes vectors and represented on the Poincar\\'e sphere to predict the distinguishability of the polarization states and corresponding bit-error probability upon detection. Photon-resolved transient grating measurements conducted in the weak coherent-state regime provide sufficient resolution to discriminate the encoded states, enabling proof-of-principle transmission of a 21-bit ASCII message using approximately 20 detected photons per decoded bit. The ability to predict and experimentally determine this quantity facilitates comparisons of the polarization-encoding performance of different electronic resonances and semiconductor materials within a common communication framework. These results demonstrate that nonlinear optical interactions provide a general route to spin-driven semiconductor light sources and motivate closer integration of nonlinear spectroscopy and quantum information science.",
+      "tldr": "CdSe quantum dots can act as a material-intrinsic source of polarization-encoded photons, where exciton spin relaxation in four-wave mixing drives delay-dependent signal ellipticity that enables weak-coherent-state transmission of a 21-bit ASCII message using about 20 detected photons per bit.",
+      "affiliations": [
+        "University of North Carolina at Chapel Hill"
+      ],
+      "score": 8.2983,
+      "relevance_percentile": 98.32,
+      "score_components": {
+        "top_k": 0.8354,
+        "cluster": 0.8577,
+        "recent": 0.7741
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06604",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites",
+      "authors": [
+        "Ke Ji, Yu Xie, Xiaofan Shen, Junting Zhang, Milorad V. Milo\\v{s}evi\\'c"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07963",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07963",
+      "pdf_url": "https://arxiv.org/pdf/2612.07963.pdf",
+      "code_url": null,
+      "abstract": "Altermagnetism combines compensated magnetization with momentum-dependent spin splitting. We here establish a symmetry rule for monolayer perovskites - octahedral rotation supports g-wave altermagnetism, while coupling rotation to a tilt can produce d-wave order. \\textit{Ab initio} calculations validate this rule in candidate oxide and fluoride compounds and predict strain-driven phase transitions. We show that biaxial strain switches Ca$_2$MnO$_4$ between g- and d-wave states, while larger tensile strain favors stripe antiferromagnetic and ferromagnetic order. For the multilayer stacking and magnetic configurations studied, we derive the conditions under which altermagnetic splitting persists. Together, these results establish lattice-distortion symmetry as a design principle for controlling altermagnetic spin splitting in two-dimensional materials.",
+      "tldr": "The paper establishes that octahedral rotation and tilt in two-dimensional perovskites determine altermagnetic wave symmetry—g-wave versus d-wave—enabling strain-driven switching and providing a lattice-distortion design principle for controlling altermagnetic spin splitting.",
+      "affiliations": [
+        "University of Antwerp",
+        "China University of Mining and Technology"
+      ],
+      "score": 8.2851,
+      "relevance_percentile": 98.19,
+      "score_components": {
+        "top_k": 0.827,
+        "cluster": 0.879,
+        "recent": 0.7565
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07963",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Holstein--Primakoff Dynamical Embedding for Finite-Temperature Response of Magnetic Quantum Materials",
+      "authors": [
+        "Ming Wen, Sohang Kundu"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07870",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07870",
+      "pdf_url": "https://arxiv.org/pdf/2612.07870.pdf",
+      "code_url": null,
+      "abstract": "Simulating quantum dynamics of interacting magnons in periodic magnetic materials poses a formidable many-body challenge, particularly at finite temperatures and in systems with complex magnetic architectures. Here, we present the Holstein--Primakoff dynamical mean-field theory (HP-DMFT) approach, a scalable quantum embedding framework that exploits the spatial locality of magnon--magnon correlations to dramatically reduce the computational cost of capturing finite-temperature spin dynamics beyond linear spin-wave theory. We demonstrate rapid and systematic convergence of magnon spectra with fragment sizes in two-dimensional ferromagnets over a broad range of temperatures. Remarkably, for 2D monolayer CrBr$_3$, we show that HP-DMFT quantitatively reproduces magnon energy shifts and linewidths measured in recent inelastic neutron scattering experiments at a negligible fraction of the computational cost of competing lattice-wide many-body treatments. Our calculations further capture the anisotropy-induced crossover from quadratic to near-cubic temperature dependence of magnon energy shifts at low temperatures, a feature that has eluded previous numerical studies. These results establish HP-DMFT as a powerful many-body platform for predictive simulations of quantum spin dynamics in complex magnetic materials.",
+      "tldr": "The paper introduces Holstein–Primakoff dynamical mean-field theory (HP-DMFT), a scalable quantum-embedding framework that efficiently captures finite-temperature interacting magnon dynamics and quantitatively reproduces measured magnon energy shifts and linewidths in monolayer CrBr₃, including an anisotropy-induced quadratic-to-cubic crossover.",
+      "affiliations": [
+        "The Ohio State University"
+      ],
+      "score": 8.2751,
+      "relevance_percentile": 98.06,
+      "score_components": {
+        "top_k": 0.83,
+        "cluster": 0.877,
+        "recent": 0.7471
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07870",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Registry-selective reconstruction and localized moire states in twisted bilayer PtSe2",
+      "authors": [
+        "Zeyu Liu, Zhongqin Zhang, Cong Wang, Wei Ji"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06869",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06869",
+      "pdf_url": "https://arxiv.org/pdf/2612.06869.pdf",
+      "code_url": null,
+      "abstract": "Atomic reconstruction in moire superlattices reshapes interlayer coupling and electronic states, yet how inequivalent stacking registries govern structural relaxation remains unclear. Here, we combine a fine-tuned machine-learned interatomic potential with first-principles calculations to investigate twisted bilayer 1T-PtSe2, whose three high-symmetry stackings have distinct energies (AA<AC<AB). As the twist angle decreases, AA domains expand initially at the expense of AB regions. Near 1.79 degree, the AC area fraction reaches a maximum and then subsequently decreases, marking a crossover in the reconstruction mechanism. This crossover involves increasing radial in-plane displacements around AC regions and pronounced threefold out-of-plane corrugation around AB and AC regions. A similar crossover occurs in twisted bilayer PtS2 near 1.41 degree, consistent with differences in their mechanical properties and interlayer interactions. A generalized Frenkel-Kontorova model further reveals that the stacking-energy hierarchy primarily determines moire domain morphology, whereas the characteristic angle reflects the competition between stacking-energy gains and material-dependent deformation costs. Reconstruction also tunes the band gap and gives rise to an emergent breathing kagome electronic lattice. These findings establish stacking-energy hierarchy as a guiding principle for moire reconstruction, providing a foundation for engineering unconventional moire electronic lattices and exploring the correlated and topological phases they may host.",
+      "tldr": "By combining machine-learned potentials with first-principles calculations, this work shows that the stacking-energy hierarchy in twisted bilayer PtSe₂ governs registry-selective moiré reconstruction—with a crossover near 1.79°—and tunes electronic states into an emergent breathing kagome lattice.",
+      "affiliations": [],
+      "score": 8.2712,
+      "relevance_percentile": 97.94,
+      "score_components": {
+        "top_k": 0.8325,
+        "cluster": 0.8554,
+        "recent": 0.7713
+      },
+      "topics": [
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06869",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Hidden topology and depth-dependent helicity of magnetic bubbles in ferrimagnetic DyCo$_3$ thin films",
+      "authors": [
+        "Kauser Zulfiqar, Martin Lang, Swapneel Amit Pathak, Dieter Lott, Hans Fangohr, Guido Meier, Samuel J. R. Holt"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06499",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06499",
+      "pdf_url": "https://arxiv.org/pdf/2612.06499.pdf",
+      "code_url": null,
+      "abstract": "Magnetic textures inferred from projected imaging contrast can conceal different three-dimensional spin structures and topologies. Motivated by X-ray imaging of a 50nm-thick ferrimagnetic DyCo$_3$ film, we use micromagnetic simulations to resolve the internal structure of magnetic bubbles in this system. At zero Dzyaloshinskii-Moriya interaction (DMI), we find two metastable bubble states with nearly identical out-of-plane magnetization profiles. One is a continuously wound type 1 bubble with topological charge $|Q|\\simeq 1$ in every layer. The other is a type 2 bubble whose Bloch-line-like defects suppress $Q$ in the film interior. Layer-resolved fitting shows that the type~1 bubble has an almost cylindrical core but a helicity that twists through the film thickness, driven by the depth-dependent demagnetising field. Interfacial DMI biases the wall towards N\\'{e}el chirality and changes the bubble radius and wall width. A reduced parameter sweep maps the competition between effective anisotropy and DMI. Simulated imaging shows that normal-incidence X-ray microscopy cannot distinguish the two bubble states. In contrast, the differential contrast from opposite tilts in the $xz$ plane separates them clearly, and Lorentz transmission electron microscopy provides a complementary fingerprint. These results offer an experimentally testable route to resolving hidden bubble topology in ferrimagnetic thin films.",
+      "tldr": "Micromagnetic simulations reveal that apparently identical magnetic bubbles in ferrimagnetic DyCo₃ thin films can hide distinct three-dimensional topologies and depth-dependent helicity, which tilted X-ray imaging and Lorentz TEM can experimentally resolve.",
+      "affiliations": [
+        "Helmholtz-Zentrum Hereon",
+        "University of Southampton",
+        "University of Hamburg",
+        "Center for Free-Electron Laser Science",
+        "Max Planck Institute for the Structure and Dynamics of Matter"
+      ],
+      "score": 8.2398,
+      "relevance_percentile": 97.81,
+      "score_components": {
+        "top_k": 0.8293,
+        "cluster": 0.8727,
+        "recent": 0.7377
+      },
+      "topics": [
+        "Microscopy",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06499",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "From classical scattering data to Heisenberg-scaling multiparameter sensing",
+      "authors": [
+        "Maximilian Weimar, Shuheng Liu, Jakob H\\\"upfl, Qiongyi He, Stefan Rotter, Giuseppe Vitagliano"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07464",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07464",
+      "pdf_url": "https://arxiv.org/pdf/2612.07464.pdf",
+      "code_url": null,
+      "abstract": "Wavefront shaping and quantum light can improve the precision with which target properties are inferred from scattered fields, even in complex media. Yet many sensing tasks require several properties of the same target to be estimated at once. For light-sensitive samples, this calls for optimal multiparameter scattering protocols that operate within a limited photon budget. For passive, lossless scattering with full channel access, we show how a classical calibration of the scattering matrix and its parameter derivatives specifies a complete squeezed-light protocol, from probe wavefronts to homodyne readout. We apply this approach to localization, orientation, and shape estimation in an 80-channel waveguide, considering both clean and disordered configurations. In all four tasks, suitably designed probes achieve simultaneous Heisenberg scaling with the minimum number of squeezed wavefronts allowed by the parameter count. Optimized homodyne detection attains the quantum bound to numerical precision using a number of detected modes independent of the total channel count. For probes with simultaneous Heisenberg scaling, the gain over optimal classical illumination grows linearly with the mean photon number.",
+      "tldr": "A classical calibration of a lossless scattering matrix and its parameter derivatives can specify a complete squeezed-light probe-and-homodyne protocol that achieves simultaneous Heisenberg scaling for multiple target parameters, as demonstrated for localization, orientation, and shape estimation in an 80-channel waveguide.",
+      "affiliations": [
+        "TU Wien",
+        "Shanxi University",
+        "Universitat de València",
+        "Peking University"
+      ],
+      "score": 8.2376,
+      "relevance_percentile": 97.68,
+      "score_components": {
+        "top_k": 0.8097,
+        "cluster": 0.8622,
+        "recent": 0.8012
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07464",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells",
+      "authors": [
+        "Ziyu Zhang",
+        "Yunlong Zhang",
+        "Yunkun Dai",
+        "Bo Liu",
+        "Miao Ma",
+        "Zigang Zhao",
+        "Pan Guo",
+        "Lixiao Shen",
+        "Shijie Chen",
+        "Chade Lv",
+        "Lei Zhao",
+        "Zhenbo Wang"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c18681",
+      "arxiv_id": null,
+      "published_at": "2026-12-06",
+      "article_url": "https://doi.org/10.1021/acsnano.6c18681",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c18681",
+      "code_url": null,
+      "abstract": "Abstract Developing high-performance platinum-group-metal-free (PGM-free) catalysts for the oxygen reduction reaction (ORR) remains a key challenge for proton exchange membrane fuel cells (PEMFCs). Current strategies primarily tune the electronic structure of active centers, while direct manipulation of intermediate adsorbates is largely overlooked. Here, we propose a strategy that uses Cl-induced built-in spatial electrostatic field (SEF) engineering to decouple intermediate regulation from conventional orbital hybridization. Anchoring a Cl atom beside the Fe–N4 site builds a directional electrostatic field that modulates charged ORR intermediates via Coulombic interactions without chemical-bond mediation. Theoretical calculations and in situ analyses reveal dual functions: electrostatic repulsion promotes *OH desorption and accelerates ORR kinetics, while field-induced hydroxyl reorientation disrupts adjacent hydrogen-bond networks and increases α-carbon hydroxylation energy, which we identify as a key contributor to the improved matrix stability. Guided by this strategy, the synthesized Cl-anchored SEF-Fe-NC catalyst delivers peak power densities of 1,339 mW cm–2 under H2–O2 and 869 mW cm–2 under H2-air atmosphere. After 30,000 H2-air AST cycles, it shows only 29 mV voltage loss at 0.8 A cm–2, simultaneously meeting the U.S. Department of Energy 2025 activity and durability targets and outperforming most reported PGM-free catalysts. This work provides an approach for designing high-performance atomically dispersed catalysts beyond electronic-structure modulation alone.",
+      "tldr": "Anchoring Cl beside Fe–N₄ sites creates a built-in spatial electrostatic field in single-atom Fe–N–C catalysts that promotes *OH desorption and matrix stability, enabling high-power, durable PGM-free PEMFC cathodes that meet DOE 2025 targets.",
+      "affiliations": [
+        "Harbin Institute of Technology , , ,",
+        "Harbin Engineering University , , ,",
+        "Shenzhen University , , ,"
+      ],
+      "score": 8.218,
+      "relevance_percentile": 97.55,
+      "score_components": {
+        "top_k": 0.8123,
+        "cluster": 0.8491,
+        "recent": 0.8046
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c18681",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "On the Maxwell charge relaxation in conductive 3D(2D) media",
+      "authors": [
+        "M. V. Cheremisin, A. P. Dmitriev"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07337",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07337",
+      "pdf_url": "https://arxiv.org/pdf/2612.07337.pdf",
+      "code_url": null,
+      "abstract": "Relaxation of non-equilibrium charge in a wide class of conducting systems was studied. In the case of sufficiently low conductivity, a Maxwellian relaxation regime is realized, accelerated by the diffusion spreading of the initial inhomogeneity. The enhancement of charge relaxation in 2D electron gas due to retardation effects for is discussed. For high-density and(or) low dissipation of 3D/2D carriers, the charge relaxation is only possible via damping of plasma excitations.",
+      "tldr": "The paper analyzes non-equilibrium charge relaxation in conductive 3D/2D media, showing that low-conductivity systems exhibit diffusion-enhanced Maxwell relaxation—including retardation effects in 2D—while high-density/low-dissipation systems relax only through damping of plasma excitations.",
+      "affiliations": [],
+      "score": 8.21,
+      "relevance_percentile": 97.42,
+      "score_components": {
+        "top_k": 0.8158,
+        "cluster": 0.8507,
+        "recent": 0.7895
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07337",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Anisotropic magnetotransport and optical response of the multiband low-carrier antiferromagnet DyPtSb",
+      "authors": [
+        "Snehashish Chatterjee, Abhinav Agarwal, Raphael Borkenhagen, Christine A. Kuntscher, Maciej J. Winiarski, Orest Pavlosiuk, Piotr Wisniewski, Dariusz Kaczorowski"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07675",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07675",
+      "pdf_url": "https://arxiv.org/pdf/2612.07675.pdf",
+      "code_url": null,
+      "abstract": "We report a combined study of the magnetic, electrical transport, optical reflectivity, and electronic properties of single-crystalline DyPtSb, a half-Heusler antiferromagnet that orders at 2.2 K. The electrical resistivity exhibits semiconductor-like behavior and the Hall response becomes strongly nonlinear at low temperatures, indicating multiband transport with hole and electron type pockets. Angular magnetoresistance measurements revealed occurrence of two-fold and four-fold symmetry components, both of which change sign near magnetic field of 4 T at 2 K, suggesting a field-induced modification of the electronic structure near the crossover from the antiferromagnetic to the spin-polarized regime. The optical spectroscopy revealed a temperature-dependent plasma edge and a Drude response, consistent with the bulk electrical transport data. In contrast to the characteristic feature of three-dimensional Dirac and Weyl semimetals, the optical conductivity of DyPtSb does not exhibit clear linear-in-frequency behavior at low energy. The results of ab-initio electronic band structure calculations revealed that the compound is a narrow-gap semiconductor, showing pronounced anisotropy of valence bands and strong sensitivity to magnetic polarization. DyPtSb was characterized as a multi-band low-carrier antiferromagnet whose electrical transport properties are closely tied to the evolution of its electronic structure.",
+      "tldr": "DyPtSb is a multiband, low-carrier half-Heusler antiferromagnet with a narrow-gap, anisotropic electronic structure whose magnetotransport and optical response are strongly tuned by magnetic polarization and field-induced electronic changes near the antiferromagnetic-to-spin-polarized crossover.",
+      "affiliations": [
+        "University of Augsburg",
+        "Polish Academy of Sciences"
+      ],
+      "score": 8.2084,
+      "relevance_percentile": 97.29,
+      "score_components": {
+        "top_k": 0.8203,
+        "cluster": 0.874,
+        "recent": 0.7425
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07675",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Magnetic and electrical transport properties of single-crystalline half-Heusler antimonide HoNiSb",
+      "authors": [
+        "Abhinav Agarwal, Prabuddha Kant Mishra, Maciej J. Winiarski, Orest Pavlosiuk, Piotr Wisniewski, Dariusz Kaczorowski"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07705",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07705",
+      "pdf_url": "https://arxiv.org/pdf/2612.07705.pdf",
+      "code_url": null,
+      "abstract": "Single crystals of the half-Heusler antimonide HoNiSb were synthesized via the flux method and investigated through magnetization, heat capacity, and electrical transport measurements. HoNiSb undergoes antiferromagnetic ordering at TN = 5 K and shows poor-metallic behavior, contrary to earlier studies on polycrystalline material. Furthermore, an external magnetic field likely induces a reconstruction of its Fermi surface. Density functional theory (DFT) calculations indicate that defects such as Ni interstitials and Ni vacancies have relatively low formation energies, suggesting their favorable formation in single crystals. These point defects substantially modify the electronic structure, thereby affecting the physical properties of the material.",
+      "tldr": "TLDR: Single-crystalline HoNiSb orders antiferromagnetically at 5 K and shows poor-metallic transport—contrary to polycrystalline reports—with magnetic-field-induced Fermi-surface reconstruction and low-formation-energy Ni defects that strongly modify its electronic properties.",
+      "affiliations": [
+        "Polish Academy of Sciences"
+      ],
+      "score": 8.198,
+      "relevance_percentile": 97.16,
+      "score_components": {
+        "top_k": 0.8126,
+        "cluster": 0.877,
+        "recent": 0.7521
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07705",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Periodic Driving with Periodic Dissipation: Signatures of Floquet Exceptional Points in ARPES Spectra",
+      "authors": [
+        "Zhenlin Zhang, Enrico Perfetto, Gianluca Stefanucci"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07196",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07196",
+      "pdf_url": "https://arxiv.org/pdf/2612.07196.pdf",
+      "code_url": null,
+      "abstract": "Exceptional points (EPs) are characterized by the coalescence of complex eigenvalues and their eigenvectors, but their signatures in electronic spectra are not straightforward. We derive an exact periodic-steady-state solution for the retarded and lesser Green's functions of a driven two-band system coupled to independent and phase-coherent Lindblad reservoirs. Our results show that the coalescence of complex poles at an EP does not necessarily imply the merging of peaks in the total spectral function: the total conduction spectrum can remain double-peaked even at the EP. Photoemission introduces a further complication, as it probes occupied spectral weight, which depends additionally on the electronic populations. By varying reservoir injection and removal rates at fixed total broadening, we keep the non-Hermitian generator, its EPs, and the entire total spectral function unchanged, while the occupied conduction spectrum can change from a single peak to two peaks at the same EP, without changing the total electron occupation at the exceptional momentum. These findings demonstrate that neither the number of photoemission peaks nor their splitting provides, by itself, an unambiguous signature of an EP. A more reliable spectroscopic identification requires analyzing momentum- and band-resolved spectral lineshapes, including linewidths and occupation effects, rather than relying on peak counting alone.",
+      "tldr": "Using an exact periodic-steady-state Green’s function solution for a driven two-band system with phase-coherent Lindblad reservoirs, the paper shows that Floquet exceptional points lack unambiguous ARPES signatures in peak number or splitting—occupied spectra can remain double-peaked or switch between one and two peaks at the same EP—so reliable identification requires momentum- and band-resolved lineshapes, linewidths, and occupation effects.",
+      "affiliations": [
+        "INFN",
+        "University of Science and Technology of China",
+        "Università di Roma Tor Vergata"
+      ],
+      "score": 8.1836,
+      "relevance_percentile": 97.03,
+      "score_components": {
+        "top_k": 0.8134,
+        "cluster": 0.8591,
+        "recent": 0.7697
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07196",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Spin-position locking in a reciprocal non-Hermitian system",
+      "authors": [
+        "Shashwat Chakraborty, Samuel Panjwani, Yoonseok Hwang, Gaurav Bahl, Taylor L. Hughes"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06422",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06422",
+      "pdf_url": "https://arxiv.org/pdf/2612.06422.pdf",
+      "code_url": null,
+      "abstract": "Internal degrees of freedom such as spin, valley, and orbital provide distinct channels for encoding and manipulating information in solid-state systems. In Hermitian settings, this control is usually achieved by carefully designing bands or applying external fields. Here, we show that a reciprocal non-Hermitian system can map distinct internal sectors onto spatially resolved outputs. We experimentally realize this effect in a topolectrical circuit that implements a commuting-spin Rashba (CSR) model. The mechanism originates from the mixed charge-spin anomaly of the Hermitian CSR model. A local charge-like drive excites the commuting spin sectors, which the non-Hermitian skin effect routes to distinct corners. We term this one-to-one correspondence between the spin sector and its localization corner spin-position locking. In our topolectrical circuit, the resulting spatially separated, spin-resolved corner responses provide an experimental manifestation of the mixed anomaly through real-space demultiplexing. Additionally, we extend the CSR model to an arbitrary number of mutually commuting internal degrees of freedom with independently prescribed routing directions, establishing a design principle for reciprocal non-Hermitian demultiplexers and demonstrating its application to pattern recognition using a passive circuit.",
+      "tldr": "The paper experimentally demonstrates spin-position locking in a reciprocal non-Hermitian topolectrical circuit, where the non-Hermitian skin effect routes commuting spin sectors to distinct spatial corners, enabling spin-resolved real-space demultiplexing and passive pattern recognition.",
+      "affiliations": [
+        "Imperial College London",
+        "University of Illinois Urbana-Champaign"
+      ],
+      "score": 8.1791,
+      "relevance_percentile": 96.9,
+      "score_components": {
+        "top_k": 0.8322,
+        "cluster": 0.8498,
+        "recent": 0.7344
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06422",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data",
+      "authors": [
+        "Daniel Khaykelson, Mathias Nero, Tom Willhammar"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07499",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07499",
+      "pdf_url": "https://arxiv.org/pdf/2612.07499.pdf",
+      "code_url": null,
+      "abstract": "Composite materials play a crucial role in everyday life, from advanced carbon-fiber materials to naturally grown wood. Many of them are built from crystalline fibers embedded in a continuous matrix, and their properties depend on how the fibers are organized at the nanoscale. Four-dimensional scanning transmission electron microscopy (4D-STEM) is well suited to study this organization, but many such materials are highly beam sensitive, and the dose they tolerate allows at best a single measurement, with signals close to the noise level. To address this problem, we adopted a self-supervised denoising network with hidden patches, which avoids several requirements of other methods: a second exposure, similar neighboring scan positions, or uncorrelated detector counts. We apply it to a scan series of a plant cell wall, combined with multislice simulations, and show that the boundary between two layers of differently oriented cellulose microfibrils, and the region where they overlap, can be resolved from single diffraction patterns. More broadly, the approach opens the door to studying materials that tolerate only extremely low doses at the level of single diffraction patterns.",
+      "tldr": "A self-supervised hidden-patch denoising method enables low-dose 4D-STEM to resolve cellulose microfibril orientation and layer boundaries in plant cell walls from single diffraction patterns despite beam sensitivity and detector charge sharing.",
+      "affiliations": [],
+      "score": 8.1616,
+      "relevance_percentile": 96.77,
+      "score_components": {
+        "top_k": 0.8125,
+        "cluster": 0.848,
+        "recent": 0.7774
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07499",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Wavelength-Polarization-Multiplexed Metasurface Enabling Dual-Mode Imaging with Suppressed Functional Crosstalk",
+      "authors": [
+        "Yang Xiao",
+        "Yuning Ye",
+        "Hongliang Li",
+        "Hao Zhou",
+        "Ting Wang",
+        "Duk-Yong Choi",
+        "Sang-Shin Lee",
+        "Fei Ding",
+        "Cuifang Kuang",
+        "Jisen Wen",
+        "Xuechao Yu"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02708",
+      "arxiv_id": null,
+      "published_at": "2026-12-06",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02708",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02708",
+      "code_url": null,
+      "abstract": "Abstract In advanced optical imaging applications, there is a growing demand for integrating distinct imaging modes to support the extraction of more diversified image feature information. However, maintaining distinct wavefront responses for the different imaging modes within one device remains challenging. Combining wavelength and polarization provides additional control over these responses, while realizing such control with lens-based refractive optics remains nontrivial, thereby motivating the adoption of metasurfaces. This study proposes and experimentally demonstrates a wavelength-polarization-multiplexed metasurface that produces the two target wavefronts under different wavelength-polarization states, enabling switchable dual-mode imaging with suppressed functional crosstalk. Specifically, the device can operate under linearly polarized light, generating a focused beam at 450 nm for bright-field imaging and a vortex beam at 532 nm for edge-enhanced imaging. The metasurface is realized through joint selection of meta-atoms using the complex transmission coefficient method to approximate the phase and transmission amplitude requirements of both channels, followed by their spatial arrangement according to the two target phase profiles. This multiplexed approach expands design degrees of freedom, thereby achieving efficient multifunctional imaging within a single compact platform. Imaging experiments on geometric objects, resolution targets, and biological specimens demonstrated that the metasurface selectively captures structural details and extracts boundary features under two functional modes, confirming effective mode switching and imaging performance across diverse application contexts. The proposed wavelength-polarization-multiplexed metasurface design, which exploits mode multiplexing to retain the intended functional response while suppressing competing-mode contributions, establishes a practical route toward realizing reliable, multifunctional imaging systems with potential applications in biological observation, machine vision, and industrial inspection.",
+      "tldr": "A wavelength-polarization-multiplexed metasurface enables switchable dual-mode imaging—bright-field at 450 nm and vortex-based edge-enhanced imaging at 532 nm—with suppressed functional crosstalk.",
+      "affiliations": [
+        "Chinese Academy of Sciences , , ,",
+        "Zhejiang University , , ,",
+        "Australian National University , , , ,",
+        "Kwangwoon University , , ,",
+        "Eastern Institute of Technology , , ,"
+      ],
+      "score": 8.145,
+      "relevance_percentile": 96.65,
+      "score_components": {
+        "top_k": 0.8022,
+        "cluster": 0.8457,
+        "recent": 0.7986
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c02708",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Collective excitations in noninteracting and degenerate 1-3D electron gas under isotropic scattering",
+      "authors": [
+        "M. V. Cheremisin, A. P. Dmitriev"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07342",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07342",
+      "pdf_url": "https://arxiv.org/pdf/2612.07342.pdf",
+      "code_url": null,
+      "abstract": "In absence of the external fields, self consistent solution of the Boltzmann equation for noninteracting and degenerate electron gas of arbitrary dimensionality is investigated. Assuming that the scattering of carriers is isotropic, a collective excitations spectra for arbitrary frequency, wavelength and momentum relaxation time are found. As the frequency increases, a sequential transition from Maxwell-type relaxation mode to collective excitations and, finally, the quasi particle mode occurs.",
+      "tldr": "This paper derives collective excitation spectra for noninteracting, degenerate 1–3D electron gases with isotropic scattering by self-consistently solving the Boltzmann equation, revealing a frequency-driven transition from Maxwell-type relaxation to collective excitations and finally to a quasiparticle mode.",
+      "affiliations": [],
+      "score": 8.1438,
+      "relevance_percentile": 96.52,
+      "score_components": {
+        "top_k": 0.8135,
+        "cluster": 0.8482,
+        "recent": 0.7659
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07342",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "NIR OLEDs Beyond the Molecular Energy-Gap Law through Strong Light-Matter Coupling",
+      "authors": [
+        "Ahmed Gaber Abdelmagid, Olli Siltanen, Hassan Ali Qureshi, Andreas Mischok, Sabina Hillebrandt, Malte C. Gather, Konstantinos S. Daskalakis"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07566",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07566",
+      "pdf_url": "https://arxiv.org/pdf/2612.07566.pdf",
+      "code_url": null,
+      "abstract": "Pushing organic molecules to emit in the near infrared (NIR) creates an unfavourable competition between photon emission and vibronically assisted non-radiative decay, known as the molecular energy-gap law. Here we report a NIR OLED architecture that circumvents this limitation through strong light-matter coupling. An efficient deep-red emitter employing thermally activated delayed fluorescence generates excitons electrically. A separate strong-coupling layer, whose absorption lies within the emission band of the emitter, forms an angle-stable lower polariton mode in the red tail of this band that is radiatively pumped by the emitter. This approach shifts the emission beyond 800 nm and halves its linewidth while retaining an external quantum efficiency above 10%, to our knowledge the highest of any OLED operating in this range. We elucidate this behaviour through time-resolved photoluminescence measurements and rate-equation modelling, finding a significant enhancement of the Purcell factor for the lower polariton branch, which efficiently funnels excited states into NIR emission at all angles. Polaritonic engineering thus decouples the emission wavelength from the molecular gap that otherwise governs non-radiative loss.",
+      "tldr": "A near-infrared OLED uses strong light-matter coupling to form a lower polariton radiatively pumped by a deep-red TADF emitter, shifting emission beyond 800 nm with narrowed linewidth and >10% EQE while decoupling emission wavelength from the molecular energy-gap law.",
+      "affiliations": [
+        "University of Cologne",
+        "University of St Andrews",
+        "University of Turku"
+      ],
+      "score": 8.1427,
+      "relevance_percentile": 96.39,
+      "score_components": {
+        "top_k": 0.8178,
+        "cluster": 0.8417,
+        "recent": 0.7644
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07566",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Symmetry-based $k\\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI",
+      "authors": [
+        "Josep Mas i Garcia, Jorge Cervantes-Villanueva, Alejandro Molina-S\\'anchez, Alberto Garc\\'ia-Crist\\'obal"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07800",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07800",
+      "pdf_url": "https://arxiv.org/pdf/2612.07800.pdf",
+      "code_url": null,
+      "abstract": "BiTeI is a polar semiconductor exhibiting giant Rashba spin splitting, whose electrical tunability makes it a promising platform for spintronics. However, effective Hamiltonians that accurately reproduce the electronic dispersion may still fail to capture the physical spin, compromising the reliability of spin transport predictions. We develop symmetry-based $k\\cdot p$ models for the conduction and valence bands of monolayer BiTeI using the Method of Invariants, with parameters extracted from ab initio band structures and spin textures. Including terms up to fourth order in momentum, the models reproduce the electronic dispersion with root-mean-square deviations of 1.4 and 3.5 meV for the conduction and valence bands, respectively, including the central region of the Mexican-hat dispersion of the highest valence band. We show that reproducing the physical spin textures requires a renormalized spin operator rather than the bare Pauli matrices. This requirement follows from symmetry and extends beyond BiTeI to any Kramers pair with $L_z+s_z=\\pm 1/2$ described by an orbital doublet with $L_z=\\pm1$. We further derive all symmetry-allowed couplings to a uniform electric field: the out-of-plane couplings, fitted ab initio, quantify the electrical control of the Rashba coupling and of the energy separation between the two upper valence pairs, and symmetry determines how an in-plane field induces an in-plane anisotropy. An out-of-plane electric field reduces the conduction-band Rashba coupling at a rate of 0.125 eV$\\,\\mathring{\\mathrm{A}}$ per V/$\\mathring{\\mathrm{A}}$ and the upper valence-pair separation by 42 meV at 0.51 V/$\\mathring{\\mathrm{A}}$. Our results highlight the importance of a symmetry-consistent representation of physical observables in effective Hamiltonians and establish a framework for describing electrically tunable spin-orbit phenomena in polar semiconductors.",
+      "tldr": "Symmetry-based fourth-order \\(k\\cdot p\\) models accurately capture monolayer BiTeI’s Rashba-split bands and spin textures only with a symmetry-renormalized spin operator, and they quantify how electric fields tune its Rashba coupling and valence-band splitting.",
+      "affiliations": [
+        "University of Cambridge",
+        "University of Valencia"
+      ],
+      "score": 8.1426,
+      "relevance_percentile": 96.26,
+      "score_components": {
+        "top_k": 0.8252,
+        "cluster": 0.8509,
+        "recent": 0.732
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-07",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07800",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "seen_dates": [
+        "2026-12-07"
+      ],
+      "recommendations_by_date": {
+        "2026-12-07": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
     {
       "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2",
       "authors": [
