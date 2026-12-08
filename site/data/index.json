@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-07T14:01:07.188411+00:00",
-  "paper_count": 1907,
+  "generated_at": "2026-12-08T00:00:14.831190+00:00",
+  "paper_count": 1937,
   "days": [
+    {
+      "date": "2026-12-08",
+      "count": 30
+    },
     {
       "date": "2026-12-07",
       "count": 30
@@ -311,6 +315,1381 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "Quasiparticle Electronic Structure in Large Complex Solids from Learned Real-Space Dynamical $GW$ Self-Energies",
+      "authors": [
+        "Si-Yu Wang, Xin-Gao Gong, Ji-Hui Yang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06902",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06902",
+      "pdf_url": "https://arxiv.org/pdf/2612.06902.pdf",
+      "code_url": null,
+      "abstract": "The $GW$ approximation captures many-body corrections through a nonlocal, frequency-dependent self-energy, whose computational cost limits applications to complex materials. Here we introduce QSENet (Quasiparticle Self-Energy Network), a machine-learning framework that predicts the frequency-dependent real-space $GW$ self-energy from local atomic environments. An $E(3)$-equivariant network learns the quasiparticle-relevant real part directly at real frequencies, enabling quasiparticle corrections to be evaluated by projection onto each target structure's own Kohn-Sham states. Models trained on a small number of small-cell configurations for each material accurately reproduce $GW$ reference self-energy projections and quasiparticle bands for unseen structures, with mean absolute quasiparticle-energy errors of 8.7-33.9 meV. Direct $GW$ benchmarks on intermediate-size twisted cells further validate transfer beyond the training-cell sizes. The same models, without retraining, then enable state-dependent quasiparticle calculations in amorphous silicon and large moir\\'e supercells, including a 1,876-atom twisted hexagonal boron nitride (hBN) bilayer. These calculations reveal that $GW$ corrections reduce or eliminate the energetic isolation of low-energy conduction bands predicted by density functional theory in twisted hBN, a qualitative change beyond a rigid scissor shift. Combined with separately learned screening, the framework also enables electron-hole excitation calculations in amorphous silicon and systematic convergence studies in large twisted bilayers. These otherwise costly studies reveal weak twist-angle dependence of exciton binding energies in both black phosphorus (BP) and hBN over the ranges examined.",
+      "tldr": "QSENet is an E(3)-equivariant machine-learning framework that learns real-space dynamical $GW$ self-energies from local atomic environments, enabling accurate, transferable quasiparticle electronic-structure calculations in large complex solids such as amorphous silicon and twisted hBN moiré supercells.",
+      "affiliations": [
+        "Hefei National Laboratory",
+        "Fudan University"
+      ],
+      "score": 8.1353,
+      "relevance_percentile": 96.48,
+      "score_components": {
+        "top_k": 0.8076,
+        "cluster": 0.8523,
+        "recent": 0.7701
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06902",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "First-principles analysis of field-emission wavepackets from graphene nanoribbon edges",
+      "authors": [
+        "Soichiro Tsujino, Soheil Hajibaba"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07694",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07694",
+      "pdf_url": "https://arxiv.org/pdf/2612.07694.pdf",
+      "code_url": null,
+      "abstract": "We investigate the electronic states and field-emission wavepacket properties of bare zigzag and armchair graphene nanoribbons (GNRs) using density-functional theory. By matching the calculated Kohn--Sham wavefunctions to outgoing Airy-wave solutions, we examine the spatial structure and propagation of the emitted electron wavepackets. The emitting states near the Fermi level are $\\sigma$-like and localized near the zigzag edge, whereas they are predominantly $\\pi$-like and extend into the armchair GNR. Their contributions to field emission depend on both momentum-dependent emission coupling and electronic occupation. The calculated transverse wavepackets at the outer classical turning plane are approximately seven times as wide as those estimated from projected hydrogenic $2p$ orbitals, with correspondingly smaller beam divergence. By constructing localized, Wannier-like emission wavepackets, we further demonstrate distinct propagation characteristics perpendicular to the graphene plane and along the electron-emitting edge. These results provide a microscopic basis for modeling electron wavepacket formation and propagation from two-dimensional film-edge emitters.",
+      "tldr": "Using DFT and Airy-wave matching, this paper shows that graphene nanoribbon edge field-emission wavepackets arise from distinct edge-dependent states—localized σ-like dangling bonds at zigzag edges versus extended π-like states at armchair edges—yielding broader transverse wavepackets and smaller beam divergence than simple hydrogenic-orbital models predict.",
+      "affiliations": [
+        "Universität Zürich",
+        "Paul Scherrer Institute",
+        "Shizuoka University"
+      ],
+      "score": 8.1165,
+      "relevance_percentile": 96.35,
+      "score_components": {
+        "top_k": 0.8199,
+        "cluster": 0.838,
+        "recent": 0.7514
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07694",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "TresSerols: High-Fidelity Band Integration for Densities of States, Green's Functions, and Phonon Scattering",
+      "authors": [
+        "Jes\\'us Carrete, Mart\\'i Raya-Moreno"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07767",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07767",
+      "pdf_url": "https://arxiv.org/pdf/2612.07767.pdf",
+      "code_url": null,
+      "abstract": "Densities of states and Green's functions connect band structures to thermodynamics, transport and scattering. Computing them accurately often requires dense reciprocal-space grids, even when band velocities are available. Conventional tetrahedron integration leaves these velocities unused and gives the wrong phonon Debye limit on every finite mesh. We present TresSerols, an open-source library that uses band values and velocities to obtain accurate spectral quantities from coarse grids without artificial smearing. Its general per-band engine constructs local tricubic Hermite interpolants to capture band curvature. Octree subdivision identifies regions where analytic line integration can be combined with numerical transverse quadrature, allowing both parts of the retarded Green's function to be evaluated directly, without a numerical Hilbert transform. For phonons, fixed-size matrix models treat neighbouring bands jointly and incorporate acoustic behaviour near $\\Gamma$. Dedicated treatments for layers and wires recover the low-frequency behaviour of flexural modes. Projected spectra, real-space Green's matrices and reusable integration weights support thermodynamics and isotope, defect and three-phonon scattering. For neutral carbon substitution in BAs, a $16^3$ grid reproduces an independent scattering-rate reference within $0.2\\%$ across the tested low-frequency interval, where tetrahedron integration of squared frequencies substantially underestimates the rates. Three-phonon phase spaces also converge on markedly coarser grids than calculations using adaptive Gaussian broadening. Electronic examples for silicon and iron demonstrate improvements in densities of states, transport distributions and occupied-state observables. A C++ implementation with Python, C and Fortran interfaces supports integration into electronic-structure and lattice-dynamics software.",
+      "tldr": "TresSerols is an open-source library that combines band values and velocities with local tricubic Hermite interpolation and octree-based analytic/numerical quadrature to compute high-fidelity densities of states, Green’s functions, and phonon scattering weights from coarse reciprocal-space grids without artificial smearing.",
+      "affiliations": [
+        "Humboldt-Universität zu Berlin",
+        "CSIC-Universidad de Zaragoza"
+      ],
+      "score": 8.0967,
+      "relevance_percentile": 96.21,
+      "score_components": {
+        "top_k": 0.8047,
+        "cluster": 0.8462,
+        "recent": 0.7672
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07767",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials",
+      "authors": [
+        "Anyi Li, Jiacheng Cen, Ning Lin, Xingyu Wang, Junyi Yue, Jianwen Liang, Wenbing Huang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06801",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06801",
+      "pdf_url": "https://arxiv.org/pdf/2612.06801.pdf",
+      "code_url": null,
+      "abstract": "Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size extrapolation, the ability to learn transferable structural principles from small systems and generalize to substantially larger ones, the central challenge for generative modeling of amorphous structures. We propose SEE, a generative model built on a unified locality principle. A hierarchical geometric architecture combines cutoff-based message passing for recurring local structural motifs with global attention through sparse virtual nodes for long-range communication. Both components operate at fixed physical length scales, enabling the model to preserve transferable structural rules across system sizes while maintaining computational efficiency. To align the learning objective with this principle, we introduce an element-wise local optimal transport coupling that restricts atom matching to chemically compatible local neighborhoods. Since amorphous materials admit multiple valid configurations for the same composition, we construct dedicated benchmarks with distributional metrics that evaluate structural fidelity at the ensemble level. Extensive experiments show that SEE outperforms diverse baselines in structural fidelity and agreement with reference energy and force distributions at large extrapolated sizes, while achieving substantial inference speedups, with increasingly pronounced advantages as system sizes grow. Our code is available at https://github.com/GLAD-RUC/SEE.",
+      "tldr": "SEE is a size-extrapolative generative geometric model for amorphous materials that combines cutoff-based local message passing with sparse virtual-node global attention and element-wise local optimal transport to efficiently generate high-fidelity structures far larger than those seen during training.",
+      "affiliations": [
+        "Eastern Institute of Technology",
+        "Beijing Academy of Artificial Intelligence",
+        "Renmin University of China",
+        "The Hong Kong Polytechnic University"
+      ],
+      "score": 8.0883,
+      "relevance_percentile": 96.08,
+      "score_components": {
+        "top_k": 0.8213,
+        "cluster": 0.8126,
+        "recent": 0.7719
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06801",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Ab initio calculations of the intrinsic anomalous Hall and Nernst conductivities for itinerant ferromagnets based on quasiparticle self-consistent $GW$ method",
+      "authors": [
+        "Harutaka Saito, Takao Kotani, Yoshio Miura, Masao Obata, Kazunori Sato"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07031",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07031",
+      "pdf_url": "https://arxiv.org/pdf/2612.07031.pdf",
+      "code_url": null,
+      "abstract": "The intrinsic anomalous Hall conductivity (AHC) and the anomalous Nernst conductivity (ANC) are determined by the Berry curvature of the occupied bands, and are therefore sensitive to the band topology near the Fermi level---the region that generalized gradient approximation (GGA) exchange--correlation functionals describe least reliably in itinerant ferromagnets. Here we quantify the effect of electronic correlations on the intrinsic AHC and ANC by evaluating them on quasiparticle self-consistent $GW$ (QSGW) electronic structures and comparing systematically against the GGA results. The Berry-curvature integral is carried out in a non-orthogonal basis of muffin-tin localized orbitals (MLOs), built from the muffin-tin orbital (MTO) part of the all-electron mixed basis of the ecalj package, which allows the AHC/ANC to be evaluated directly on a QSGW electronic structure. For the elemental ferromagnets Fe, Co, and Ni, the QSGW renormalization of the $d$-band positions and exchange splitting redistributes the Berry curvature over the Brillouin zone, shifting the hot spots that dominate the integral and changing their weights; this changes both the AHC and the energy-resolved $\\sigma_{xy}(E)$ relative to GGA, improving the agreement with experiment for Fe and Co. For the D0$_3$ iron-based ferromagnets Fe$_3X$ ($X=$~Ga, Al, Ge, Si), QSGW increases the ANC of Fe$_3$Ga to nearly 5 A$\\cdot\\mathrm{m}^{-1}\\cdot\\mathrm{K}^{-1}$ around room temperature, in correspondence with the measured giant ANC that GGA underestimates, and likewise improves that of Fe$_3$Al. Analysis of Fe$_3$Ga traces this to a QSGW-induced shift of the nodal-web spin--orbit gaps relative to $E_{\\mathrm{F}}$ (while the main structure of the web is largely preserved) and a QSGW reshaping of the Fermi surface near $L$, where the Berry curvature concentrates in the spin--orbit gap between the band-28 and band-29 sheets.",
+      "tldr": "Using quasiparticle self-consistent \\(GW\\) to compute Berry-curvature-based intrinsic anomalous Hall and Nernst conductivities, this work shows that electronic-correlation corrections redistribute Berry curvature and improve agreement with experiment for Fe, Co, Ni, and D0\\(_3\\) Fe\\(_3X\\) ferromagnets, including the giant anomalous Nernst effect in Fe\\(_3\\)Ga.",
+      "affiliations": [
+        "The University of Osaka",
+        "Kyoto Institute of Technology",
+        "Kyoto University",
+        "Institute of Science Tokyo",
+        "National Institute for Materials Science (NIMS)",
+        "Kanazawa University"
+      ],
+      "score": 8.0759,
+      "relevance_percentile": 95.94,
+      "score_components": {
+        "top_k": 0.8101,
+        "cluster": 0.8617,
+        "recent": 0.7202
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07031",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Systematic construction of numerical basis sets from radial moments of confined atoms",
+      "authors": [
+        "Zheng Pan, Rundong Zhao"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06965",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06965",
+      "pdf_url": "https://arxiv.org/pdf/2612.06965.pdf",
+      "code_url": null,
+      "abstract": "We present a systematic hierarchy of numerical atom-centered orbital (NAO) basis sets constructed directly from confined atoms, without fitting to reference molecules or solids. In this construction, a smooth confining potential localizes the atomic orbitals within a finite cutoff radius determined by a single valence orbital-energy shift, while the confinement wall strength is automatically fixed by the smoothness required for numerical integration. At each basis level, the angular channels are filled first with bound atomic orbitals and then with radial moments of the outermost valence orbital (the highest-lying occupied orbital), which provide the radial and angular flexibility needed for chemical bonding. When the valence shell is radially diffuse, applying the same radial-moment construction to the underlying occupied shell of the same angular momentum supplies compact inner-valence polarization functions without introducing extra parameters. The method is implemented in our in-house all-electron density functional theory (DFT) package ASPIRES and validated across representative molecules and periodic solids. Benchmark tests on molecular atomization energies, crystal equations of state, and band structures show systematic basis-set convergence and agreement with established all-electron references.",
+      "tldr": "The paper presents a systematic hierarchy of numerical atom-centered orbital basis sets constructed directly from confined atoms using radial moments of valence orbitals—controlled by a few transparent physical parameters and without fitting to molecular or solid reference data—and validates the approach in all-electron DFT calculations for molecules and periodic solids.",
+      "affiliations": [
+        "Beihang University"
+      ],
+      "score": 8.0726,
+      "relevance_percentile": 95.81,
+      "score_components": {
+        "top_k": 0.8286,
+        "cluster": 0.8091,
+        "recent": 0.7512
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06965",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Distilling Microscopic Interactions into Analytical Descriptors for Band-Edge Prediction in Layered Oxychalcogenides",
+      "authors": [
+        "Subrata Pal, Sanghamitra Neogi"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06915",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06915",
+      "pdf_url": "https://arxiv.org/pdf/2612.06915.pdf",
+      "code_url": null,
+      "abstract": "Electronic band structures emerge from coupled orbital, bonding, structural, and spin--orbit effects, making it difficult to identify what drives changes in the band edges. We develop a theoretical framework that distills these interactions into analytical expressions for the conduction-band minimum (CBM) and valence-band maximum (VBM) of layered Bi$_2$O$_2$Ch (Ch = S, Se, Te). Starting from a spinor Slater--Koster tight-binding Hamiltonian fitted to mBJ+SOC calculations, we derive reduced orbital-channel energies that incorporate oxygen-mediated orbital-energy shifts and momentum-dependent Bi--Ch hopping. The CBM expression combines axial p$_z$-channel energies at $\\Gamma$ and $M$, while the VBM expression uses an in-plane channel energy at $X$ and the average effective in-plane Bi and Ch orbital energy. These expressions capture the effects of hopping along tilted and axial Bi--Ch bonds and are calibrated for each compound. Evaluation on configurations excluded from calibration yields band-gap mean absolute errors of 38 meV for biaxial and 20 meV for $c$-axis strain. The calibrated model reproduces the near-gap-closing behavior of Bi$_2$O$_2$Te within 8 meV in a strain configuration included in calibration. The framework identifies influential orbital interactions and provides a basis for band-gap engineering without repeated first-principles calculations after calibration.",
+      "tldr": "The paper distills coupled orbital, bonding, structural, and spin–orbit interactions in layered Bi₂O₂Ch oxychalcogenides into calibrated analytical expressions for the conduction-band minimum and valence-band maximum, enabling accurate strain-dependent band-gap prediction without repeated first-principles calculations.",
+      "affiliations": [
+        "University of Colorado Boulder"
+      ],
+      "score": 8.0694,
+      "relevance_percentile": 95.67,
+      "score_components": {
+        "top_k": 0.8012,
+        "cluster": 0.8363,
+        "recent": 0.7772
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06915",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Electronic Properties, Energetics, and Migration of Neutral $180^\\circ$ Domain Walls in Al\\textsubscript{1-x}Sc\\textsubscript{x}N",
+      "authors": [
+        "Atanu Paul, Laurent Bellaiche, R\\'{e}mi Arras, Charles Paillard"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06506",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06506",
+      "pdf_url": "https://arxiv.org/pdf/2612.06506.pdf",
+      "code_url": null,
+      "abstract": "Domain walls (DWs) in ferroelectric materials can exhibit structural and electronic properties distinct from those of their monodomain counterparts, offering opportunities for additional functionality control. Here, we employ first-principles calculations to investigate the energetics, electronic properties, and migration of DWs in wurtzite-Al\\textsubscript{1-x}Sc\\textsubscript{x}N over a range of Sc concentrations. Our results show that Sc incorporation reduces the energies of both $(10\\bar{1}0)$- and $(11\\bar{2}0)$-oriented DWs, with the latter remaining energetically less favorable. It also reduces the band gap of the monodomain structure and the formation of DWs produces an additional band-gap reduction. The DW migration barrier is further found to decrease with the increase of Sc concentration. The migration proceeds through sequential switching of Al/Sc-N chains aligned along the polar direction, generating multiple metastable configurations. The switching barrier of an individual chain decreases with the increase of Sc content within that chain, highlighting the role of local chemical composition in determining the switching behavior. These findings provide insights into the interplay between chemical composition, local structural distortions, DW energetics and electronic properties, while suggesting opportunities for exploring multilevel polarization switching and neuromorphic functionalities in Al\\textsubscript{1-x}Sc\\textsubscript{x}N.",
+      "tldr": "First-principles calculations show that increasing Sc content in wurtzite Al₁₋ₓScₓN lowers 180° domain-wall energies, band gaps, and migration barriers—the latter through sequential Al/Sc–N chain switching sensitive to local Sc composition—suggesting routes to tune coercive fields and enable multilevel polarization and neuromorphic functionality.",
+      "affiliations": [
+        "Université de Toulouse",
+        "University of Arkansas",
+        "Tel Aviv University"
+      ],
+      "score": 8.0685,
+      "relevance_percentile": 95.53,
+      "score_components": {
+        "top_k": 0.7975,
+        "cluster": 0.8475,
+        "recent": 0.7692
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06506",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "CuO monolayer electronic structure: evolution with doping depending on Coulomb interaction parameters",
+      "authors": [
+        "I. A. Makarov, M. M. Korshunov, S. G. Ovchinnikov"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07563",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07563",
+      "pdf_url": "https://arxiv.org/pdf/2612.07563.pdf",
+      "code_url": null,
+      "abstract": "We investigate the doping dependence of the band structure, two-dimensional Fermi surface, and density of states (DOS) of a CuO monolayer using the generalized Hubbard-I approximation with spin-spin and kinematic correlation functions. Two regions with distinct electronic structures are identified in the Coulomb parameter space U'd-U'p. In region (I), low-energy excitations form a single band derived from Cu dx2-y2 and O px,py orbitals. Within region (I), the dispersion of the top of the valence band depends strongly on the U'd/U'p ratio through its effect on the strength of spin correlations. At U'd=7 and U'p=4 eV, the valence-band maxima are located at (+/-{\\pi},0) and (0,+/-{\\pi}). At U'd=7 and U'p=4.5 eV, spin correlations lead to substantial reconstruction of the top of the valence band, driving five successive Lifshitz transitions as hole doping increases and transforming the Fermi surface from small hole pockets into an electron-like contour around ({\\pi},{\\pi}). The two van Hove peaks identified in the DOS for this set of Coulomb parameters may provide favorable conditions for superconductivity, although their presence alone does not establish the occurrence of a superconducting state. In region (II), the low-energy electronic structure is dominated by pure Cu d-bands. Hole doping raises the d3z2-r2 band while lowering the dxy and dxz, dyz bands, transforming the FS from three types of hole pockets near ({\\pi}/2,{\\pi}/2), ({\\pi},0), and ({\\pi},{\\pi}) into a large contour around (0,0).",
+      "tldr": "Using a generalized Hubbard-I p-d model, the paper shows that hole-doped CuO monolayers exhibit two Coulomb-parameter-dependent electronic regimes: a cuprate-like single-band regime with spin-correlation-driven Lifshitz transitions and van Hove features, and a Cu d-band-dominated regime with a distinct Fermi-surface evolution.",
+      "affiliations": [
+        "Federal Research Center KSC SB RAS"
+      ],
+      "score": 8.0665,
+      "relevance_percentile": 95.4,
+      "score_components": {
+        "top_k": 0.8082,
+        "cluster": 0.8477,
+        "recent": 0.7411
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07563",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Controlling the interplay between high- and low-energy oscillations in a Hubbard dimer",
+      "authors": [
+        "Lukas Litzba, J\\\"urgen K\\\"onig, Nikodem Szpak"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07541",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07541",
+      "pdf_url": "https://arxiv.org/pdf/2612.07541.pdf",
+      "code_url": null,
+      "abstract": "A Fermi-Hubbard dimer coupled to fermionic baths features a degenerate set of decoherence-free states. We discuss the relaxation processes leading towards that subspace and, in particular, focus on the interplay between oscillations in the high- and low-energy sector, facilitating relaxation to the limit cycle of persistent spin oscillations. We show that the final amplitude of these oscillations strongly depends on the coupling asymmetry with the baths and can be controlled by separate tuning of these coupling strengths.",
+      "tldr": "Separately tuning the couplings between the two sites of a Fermi–Hubbard dimer and its fermionic baths controls the interplay of high- and low-energy oscillations, thereby setting the amplitude of the persistent spin oscillations reached via relaxation to the decoherence-free subspace.",
+      "affiliations": [
+        "Universität Duisburg--Essen"
+      ],
+      "score": 8.0623,
+      "relevance_percentile": 95.26,
+      "score_components": {
+        "top_k": 0.8117,
+        "cluster": 0.8442,
+        "recent": 0.7357
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07541",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Digital confocal imaging of in vivo human retina using oblique illumination",
+      "authors": [
+        "N. P. Klooster, F. Zeisberger, S. A. Thakur, J. R. Hagen, S. Eggert, U. Najar, D. Hillmann"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07592",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07592",
+      "pdf_url": "https://arxiv.org/pdf/2612.07592.pdf",
+      "code_url": null,
+      "abstract": "High-resolution 3D retinal imaging is typically achieved with confocal optical coherence tomography (OCT) using hardware adaptive optics (AO) to correct ocular aberrations. However, due to a physical confocal pinhole, limited depth of field and anisoplanatism, the imaging is local: diffraction-limited resolution is only achieved over a limited field of view (FOV) and depth. Here, we demonstrate oblique illumination OCT of in vivo retina, which overcomes these constraints through efficient data acquisition and computational methods. Oblique illumination OCT acquires images at different illumination angles, and combines them coherently in post-processing to synthesize a digital confocal volume. We identify a fundamental ambiguity between sample motion and optical aberrations under oblique illumination and develop an iterative correction strategy to overcome it, enabling in vivo imaging. Our approach further corrects aberrations across hundreds of isoplanatic patches, producing a high-resolution 3D confocal volume with a $5.5^\\circ \\times 5.5^\\circ$ FOV and consistent sensitivity across depth, while also enabling speckle-noise reduction. We resolve central foveal cones, and visualize Henle fibers, retinal ganglion cells (RGCs) and retinal pigment epithelial (RPE) cells within a 1.3-second measurement. By using oblique illumination and powerful computational methods, we pave the way to unprecedented image quality in retinal imaging.",
+      "tldr": "This paper demonstrates that ultra-fast oblique-illumination full-field Fourier-domain OCT combined with computational joint motion and aberration correction enables digitally confocal, high-resolution 3D imaging of the in vivo human retina over a wide field and depth, resolving foveal cones and retinal cells within a 1.3-second measurement.",
+      "affiliations": [
+        "Universität Bielefeld",
+        "Vrije Universiteit Amsterdam"
+      ],
+      "score": 8.0603,
+      "relevance_percentile": 95.13,
+      "score_components": {
+        "top_k": 0.7989,
+        "cluster": 0.8411,
+        "recent": 0.7713
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07592",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Large DRT Model: Brute-Force Deconvolution of Impedance Spectra",
+      "authors": [
+        "Pavle Bo\\v{s}koski, \\v{Z}an Gorenc, \\v{Z}iga Gradi\\v{s}ar, Vanja Suboti\\'c"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07162",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07162",
+      "pdf_url": "https://arxiv.org/pdf/2612.07162.pdf",
+      "code_url": null,
+      "abstract": "Electrochemical impedance spectroscopy (EIS) is the primary technique for the characterisation and condition monitoring of electrochemical systems. Its interpretation relies on representations such as equivalent circuit models (ECMs) or the distribution of relaxation times (DRT), which require a circuit topology or a regularisation parameter chosen by the analyst. This work presents a physics-informed transformer encoder-decoder that estimates the DRT from an EIS spectrum of any length and on any frequency grid, with no parameter to tune per spectrum. A scale-agnostic normalisation by the ohmic and the polarisation resistance lets one pretrained model apply across technologies. The model is trained on about 17 million synthetic spectra from mixing five element families, with analytical DRT targets and realistic noise. Applied without fine-tuning to 2,050 measured spectra from five datasets of solid-oxide fuel cell (SOFC), solid-oxide electrolyser cell (SOEC), proton exchange membrane (PEM) and battery systems, it reconstructs the spectra with a range-normalised error of 0.16 to 0.56 %. On the three datasets with a published result, this is lower than the error of convolutional networks fitted to each dataset. The encoder output is a vector of fixed size for any frequency grid, and it summarises the shape of the normalised spectrum. Its distance to a reference spectrum changes at the operational events and phase changes of long-term campaigns, and the predicted DRT over time shows at which frequencies a change arises. Peaks of the predicted DRT can guide the choice of an ECM where the noise of the spectrum allows them to be resolved",
+      "tldr": "The paper introduces a physics-informed transformer encoder-decoder that zero-shot estimates the distribution of relaxation times from impedance spectra of arbitrary length and frequency grid, using scale-agnostic normalization and synthetic training to enable accurate, tuning-free reconstruction and time-resolved monitoring across SOFC, SOEC, PEM, and battery systems.",
+      "affiliations": [
+        "Faculty of Information Studies in Novo mesto",
+        "Jožef Stefan Institute",
+        "Graz University of Technology",
+        "Jožef Stefan International Postgraduate School"
+      ],
+      "score": 8.0461,
+      "relevance_percentile": 94.99,
+      "score_components": {
+        "top_k": 0.7929,
+        "cluster": 0.8332,
+        "recent": 0.791
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07162",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Persistent field tunability of three-state nematicity driven by triple-Q spin textures",
+      "authors": [
+        "Pyeongjae Park, Woonghee Cho, Romain Sibille, Si Athena Chen, Matthias D. Frontzek, Je-Geun Park, Cristian D. Batista, Scott A. Crooker"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07831",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07831",
+      "pdf_url": "https://arxiv.org/pdf/2612.07831.pdf",
+      "code_url": null,
+      "abstract": "Spontaneous rotational symmetry breaking arising from magnetic order can generate concomitant anisotropies and nematic phenomena in electronic properties, offering new routes toward magnetism-driven functionality. Here we demonstrate and directly image the nonvolatile control of nematic domains by magnetic field in the 2D triangular-lattice antiferromagnet Co1/3TaS2, and reveal its connection to the underlying spin order. Co1/3TaS2 develops collinear (stripelike, single-Q) antiferromagnetism below 37K and unconventional noncoplanar (\"distorted triple-Q\") spin order below 26.5K; both phases exhibit M-type ordering (wavevectors equal to half the reciprocal lattice vectors), and both support three nematic orientations related by 120-degree rotation. Optical linear dichroism imaging and neutron diffraction studies show how in-plane magnetic fields train nematic domains, but only in the triple-Q phase. Field-trained configurations persist in zero field, and remain up to 35K. Calculations trace this control to the special distorted character of the triple-Q state, and identify M-type antiferromagnets as promising platforms for magnetically-controllable nematicity.",
+      "tldr": "In the triangular-lattice antiferromagnet Co₁/₃TaS₂, in-plane magnetic fields nonvolatilely train three-state nematic domains specifically in the distorted triple-Q spin-ordered phase, with the trained state persisting up to 35 K and identifying M-type antiferromagnets as platforms for field-tunable nematicity.",
+      "affiliations": [
+        "PSI Center for Neutron and Muon Sciences",
+        "The University of Tennessee",
+        "Seoul National University",
+        "Los Alamos National Lab",
+        "Oak Ridge National Laboratory"
+      ],
+      "score": 8.0437,
+      "relevance_percentile": 94.86,
+      "score_components": {
+        "top_k": 0.809,
+        "cluster": 0.8493,
+        "recent": 0.7255
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07831",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Electric Dzyaloshinskii--Moriya interaction and ferroaxial phonon instability in ${\\rm K_2Zr(PO_4)_2}$",
+      "authors": [
+        "Yu Xie, Rikuto Oiwa, Satoru Hayami"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06861",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06861",
+      "pdf_url": "https://arxiv.org/pdf/2612.06861.pdf",
+      "code_url": null,
+      "abstract": "The electric Dzyaloshinskii--Moriya (eDM) interaction, which describes antisymmetric couplings between atomic displacements, provides a mechanism for stabilizing noncollinear lattice distortions. We investigate its role in the ferroaxial instability of ${\\rm K_2Zr(PO_4)_2}$ by decomposing first-principles force constants into a symmetry-adapted multipole basis. We demonstrate that the eDM interaction between nearest-neighbor {O$_{6i}$} atoms provides the largest negative contribution to the stiffness of the unstable zone-center $A_{2g}$ optical phonon mode. This interaction couples in-plane oxygen displacements and is symmetry-allowed even in the nonferroaxial $P\\bar{3}m1$ phase. Removing the dominant eDM channel eliminates the $A_{2g}$ instability, whereas retaining the antisymmetric displacement couplings is essential for reproducing the first-principles phonon dispersions. Our findings identify a microscopic origin of the ferroaxial phonon softening and establish a symmetry-based framework for evaluating antisymmetric lattice interactions in crystalline materials.",
+      "tldr": "The electric Dzyaloshinskii–Moriya interaction between nearest-neighbor oxygen atoms is identified as the dominant microscopic driver of the ferroaxial \\(A_{2g}\\) phonon softening in \\({\\rm K_2Zr(PO_4)_2}\\), revealed by a symmetry-adapted multipole decomposition of first-principles force constants that shows antisymmetric displacement couplings are essential to the instability.",
+      "affiliations": [
+        "Hokkaido University"
+      ],
+      "score": 8.028,
+      "relevance_percentile": 94.72,
+      "score_components": {
+        "top_k": 0.797,
+        "cluster": 0.8406,
+        "recent": 0.7605
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06861",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+      "authors": [
+        "Roopshree Banchode, Swayam Mohta, Raghunathan Ramakrishnan, Shampa Raghunathan"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07979",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07979",
+      "pdf_url": "https://arxiv.org/pdf/2612.07979.pdf",
+      "code_url": null,
+      "abstract": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
+      "tldr": "The paper presents **matminerTL**, a transfer-learning framework built on a dense feed-forward neural network pre-trained with an autoencoder, which predicts thermodynamic, electronic, and mechanical properties of wide/ultra-wide band gap inorganic materials and identifies DFT-validated stable ternary candidates spanning superhard to flexible behavior.",
+      "affiliations": [
+        "Mahindra University",
+        "Tata Institute of Fundamental Research"
+      ],
+      "score": 8.025,
+      "relevance_percentile": 94.59,
+      "score_components": {
+        "top_k": 0.8044,
+        "cluster": 0.8188,
+        "recent": 0.7734
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07979",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Sublattice-resolved transport and tunable momentum-selective tunneling in antiferromagnetic Mn\\(_3\\)Ge/BN/Mn\\(_3\\)Ge junctions",
+      "authors": [
+        "Chenyue Wen, Chengyi Yang, Dapeng Zhu, Weisheng Zhao"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07171",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07171",
+      "pdf_url": "https://arxiv.org/pdf/2612.07171.pdf",
+      "code_url": null,
+      "abstract": "Antiferromagnetic tunnel junctions offer field robustness and ultrafast dynamics, yet their magnetoresistance is usually summarized by a single spin-polarization number. Here we show that, despite a vanishing net moment, the tunneling magnetoresistance of Mn\\(_3\\)Ge/BN/Mn\\(_3\\)Ge junctions is both tunable and momentum selective. Ga substitution, treated within the virtual crystal approximation, reshapes the transmission spectra and yields a nonmonotonic, conductance-defined magnetoresistance reaching about 201\\% at Mn\\(_3\\)Ge\\(_{0.75}\\)Ga\\(_{0.25}\\); a 50 mV bias lowers the \\(I/V\\)-defined value from about 82\\% to 42\\%, with a spatially nonuniform electrostatic response. Transmission is strongly momentum selective, and at selected momenta the antiparallel configuration transmits more. Sublattice-resolved analysis shows that this selectivity tracks two features: the \\(120^\\circ\\) Mn texture, which persists from the bulk crystal into the propagating lead modes and the contact layer, and an unequal allocation of transmission among same- and intersublattice channels that changes with magnetic configuration.",
+      "tldr": "First-principles calculations reveal that Mn\\(_3\\)Ge/BN/Mn\\(_3\\)Ge antiferromagnetic tunnel junctions exhibit tunable, strongly momentum-selective tunneling magnetoresistance arising from sublattice-resolved transport and the persistent \\(120^\\circ\\) Mn spin texture, with Ga substitution and bias providing effective control.",
+      "affiliations": [
+        "Beihang University"
+      ],
+      "score": 8.0232,
+      "relevance_percentile": 94.45,
+      "score_components": {
+        "top_k": 0.8052,
+        "cluster": 0.8479,
+        "recent": 0.7269
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07171",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Wide-field Quantum Imaging with Undetected Photons Using Bright Squeezed Vacuum",
+      "authors": [
+        "Mahtab Amooei, Robert W. Boyd, Jeremy Upham, R. Margoth Cordova-Castro"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06783",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06783",
+      "pdf_url": "https://arxiv.org/pdf/2612.06783.pdf",
+      "code_url": null,
+      "abstract": "Quantum imaging with undetected photons (QIUP) has attracted considerable attention, in part because of its seemingly counterintuitive properties. Early work on QIUP was limited to the use of weak pumping, where the light generated by the nonlinear interaction consists of individual photon pairs. At stronger pumping the generated light constitutes bright squeezed vacuum, which has very different statistical properties. We present laboratory results for QIUP for a standard test chart and for a biological sample (a mosquito larva). We find that stronger pumping makes details of the object more discernible, in agreement with theory. We also find that, for weak pumping, loss in the object path leads to degraded imaging quality, but that QUIP with strong pumping is largely immune to such loss. These results offer a practical route for high-contrast imaging of weakly transmitting objects.",
+      "tldr": "Bright squeezed vacuum enables wide-field quantum imaging with undetected photons, where stronger pumping improves image detail and makes the imaging largely immune to loss in the object path, offering a practical route for high-contrast imaging of weakly transmitting samples.",
+      "affiliations": [
+        "University of Rochester",
+        "University of Ottawa"
+      ],
+      "score": 8.0216,
+      "relevance_percentile": 94.32,
+      "score_components": {
+        "top_k": 0.7996,
+        "cluster": 0.8346,
+        "recent": 0.76
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06783",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Calculating Reduction Properties of Organic Battery Materials using Quantum Computers: How Close are Current Quantum Simulations to Reality?",
+      "authors": [
+        "Filip Novak, Juliane Heitk\\\"amper, Andreas Tsevas, Pavle Nikacevic, Elias Walter, Lorenz Omran, Alejandro Cadavid, Narendra N. Hegade, Archismita Dalal, Mahul Pandey, Gernot F\\\"uchsel, Birger Horstmann"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07492",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07492",
+      "pdf_url": "https://arxiv.org/pdf/2612.07492.pdf",
+      "code_url": null,
+      "abstract": "In this work, we present a comprehensive quantum simulation study of key organic materials relevant for battery technology, using a novel variational quantum eigensolver (VQE) ansatz called hybrid digitized counterdiabatic quantum computing (h-DCQC). We focus on benzoquinone (BQ), a prototypical building block of organic electrode materials, and ethylene carbonate (EC), a major component of battery electrolytes. We investigate their electronic structure across redox states and demonstrate that EC shows relatively weak electron correlation, while BQ displays pronounced static correlation due to extensive $\\pi$-electron delocalization. This makes BQ a compelling candidate for quantum simulation and a demanding test case for quantum algorithms. We further emphasize rigorous quantum chemical pre- and post-processing and investigate the influence of active orbital selection, the orbital basis, and hardware noise to go beyond pure algorithmic testing to ensure that our results are not only computationally efficient but also chemically meaningful. Through various benchmarking tests, we show that the h-DCQC ansatz offers numerous advantages in terms of resource requirements compared to several commonly used flavors of VQE, while still maintaining a high degree of accuracy. We validate our approach by comparing computed electron affinities to classical benchmarks and experimental data, demonstrating that accurate predictions require going beyond a solution confined to an active space alone. Therefore, we expand our workflow by including dynamic correlation effects of the inactive orbitals through quantum measurements of reduced density matrices. Finally, we systematically analyze the impact of dominant noise sources and quantify the required hardware improvements necessary to achieve accurate simulations.",
+      "tldr": "This paper presents an end-to-end hybrid quantum–classical workflow using the h-DCQC ansatz to simulate redox properties of organic battery materials, showing that chemically accurate electron affinities require active-space plus dynamic-correlation corrections and that current hardware noise remains a major barrier.",
+      "affiliations": [
+        "Kipu Quantum GmbH",
+        "Helmholtz Institute Ulm",
+        "German Aerospace Center (DLR)",
+        "University of Oxford"
+      ],
+      "score": 8.0152,
+      "relevance_percentile": 94.18,
+      "score_components": {
+        "top_k": 0.8024,
+        "cluster": 0.8222,
+        "recent": 0.7683
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07492",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Monolithic laser-threshold magnetometry based on molecular spins",
+      "authors": [
+        "Minna Zhang, Hao Wu, Xuri Yao, Qiuhong Luo, Qing Zhao"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07156",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07156",
+      "pdf_url": "https://arxiv.org/pdf/2612.07156.pdf",
+      "code_url": null,
+      "abstract": "Optically addressable solid-state spins offer a route to quantum-limited magnetometry under ambient conditions, but finite fluorescence readout fidelity hinders the approach to the ultimate sensitivity in practice. Laser-threshold magnetometry (LTM) is promising to overcome the constraint via the optical readout contrast boosting across the threshold and the spatial confinement of the photon collection. However, existing implementations have largely relied on external lasers or auxiliary gain media, as harnessing intrinsic lasing directly from the spin systems remains challenging. Here we propose a monolithic, external-cavity-free laser threshold magnetometer based on pentacene-doped p-terphenyl, uniting optically addressable molecular spins, optical gain, and self-cavity feedback within a single crystal. Our numerical analysis reveals the criticality of LTM that the near-threshold pumping would significantly enhance the readout contrast to unity, leading to an optimal DC sensitivity of 2.97 fT/$\\sqrt{\\textrm{Hz}}$ with a relatively narrow dynamic range of 10 nT. The sensitivity and dynamic range can be balanced for applicability by tuning the optical pumping slightly above the threshold, which unlocks a sub-picotesla sensitivity of 0.25 pT/$\\sqrt{\\textrm{Hz}}$ with a dynamic range of 80 $\\mu$T. These results bridge molecular spin dynamics and self-cavity lasing, establishing the foundation for compact, all-organic laser-threshold magnetometers.",
+      "tldr": "The paper proposes a monolithic, external-cavity-free laser-threshold magnetometer using pentacene-doped p-terphenyl that integrates molecular-spin sensing, optical gain, and self-cavity feedback in a single crystal, with numerical results showing near-threshold operation can enhance readout contrast and enable femto/picotesla-level sensitivity with tunable dynamic range.",
+      "affiliations": [
+        "Beijing Institute of Technology"
+      ],
+      "score": 8.0133,
+      "relevance_percentile": 94.05,
+      "score_components": {
+        "top_k": 0.8052,
+        "cluster": 0.8461,
+        "recent": 0.7245
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07156",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database",
+      "authors": [
+        "Biswas Rijal, Josiah Roberts, Simon Divilov, Jon-Paul Maria, William G. Fahrenholz, Douglas E. Wolfe, Donald W. Brenner, Stefano Curtarolo, Eva Zurek"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06655",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06655",
+      "pdf_url": "https://arxiv.org/pdf/2612.06655.pdf",
+      "code_url": null,
+      "abstract": "Machine learned interatomic potentials (MLIAPs) enable atomistic simulations at a fraction of the computational cost of DFT, but developing system-specific potentials has typically required curating dedicated training data. Here, we present a high-throughput workflow that trains MTPs directly from energy, force, and stress data obtained from the AFLOW database. Applying this approach to 276 binary inorganic compounds spanning cubic and hexagonal structures, we trained MTPs and used them to predict elastic constants, bulk and shear moduli, and Poisson's ratios, benchmarking against the AFLOW Automatic Elastic Library (AEL). The predicted bulk and shear moduli agree with AEL reference values with root-mean-squared errors below 34~GPa across all crystal classes, and Pearson and Spearman correlation coefficients between 0.75 and 0.95. To assess transferability beyond mechanical properties, the trained MTPs were refined via active learning and used to construct convex hulls for representative binary systems, reproducing AFLOW thermodynamic stability trends with mean absolute errors in formation energy below 75~meV/atom for low energy structures. Our study provides another example of how existing DFT databases can be repurposed to train MLIAPs for mechanical and thermodynamic property prediction at essentially no additional computational cost, with the trained potentials made publicly available as starting points for further active or continual learning.",
+      "tldr": "This paper presents a high-throughput workflow that trains machine-learned moment tensor potentials directly on AFLOW energy–force–stress data to predict elastic and thermodynamic properties of 276 binary inorganic compounds, benchmarked against AFLOW reference data and made publicly available for further active learning.",
+      "affiliations": [
+        "North Carolina State University",
+        "Missouri University of Science and Technology",
+        "Duke University",
+        "Pennsylvania State University",
+        "University at Buffalo"
+      ],
+      "score": 8.011,
+      "relevance_percentile": 93.91,
+      "score_components": {
+        "top_k": 0.8137,
+        "cluster": 0.8045,
+        "recent": 0.7645
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06655",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+      "authors": [
+        "Myron Theocharakis, Hannah Lange, Tizian Blatz, Annabelle Bohrdt"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07965",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07965",
+      "pdf_url": "https://arxiv.org/pdf/2612.07965.pdf",
+      "code_url": null,
+      "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handful of microscopic parameters. Yet, these parameters are not known a priori. Spectroscopic measurements such as the dynamical spin structure factor resolve magnetic excitations in momentum and energy and are highly sensitive to such couplings. However, inferring the parameters from a measured spectrum is a hard inverse problem, as every candidate parameter set requires an expensive many-body simulation and distinct sets can produce nearly indistinguishable spectra. We introduce a machine-learning-driven inference pipeline that reconstructs microscopic Hamiltonian parameters from a single measured spectrum. It has four steps: i) Space-filling sampling designs and tensor-network simulations generate a database of spectra, from which ii) a convolutional network distills multi-scale features, iii) a Gaussian process locates the optimal parameters globally, iv) and a differentiable neural surrogate refines them locally. Benchmarked on simulated spectra of doped cuprate ladders with known parameters, the pipeline recovers the couplings of extended Fermi-Hubbard and $t$-$J$ models accurately, although the nearest-neighbor interaction between holes remains difficult to determine from the spin spectrum. Applied to resonant inelastic x-ray scattering data on the cuprate ladder compound Sr$_{14}$Cu$_{24}$O$_{41}$, the pipeline infers parameters in agreement with previous studies of the extended Fermi-Hubbard description, among them an attractive interaction between doped holes, and extends the analysis to $t$-$J$ models that had not been examined in this context. Being agnostic to the model and the probe, the pipeline opens a route to systematic Hamiltonian reconstruction across quantum materials.",
+      "tldr": "We introduce a machine-learning pipeline that reconstructs microscopic Hamiltonian parameters from a single dynamical spin structure factor spectrum and demonstrate it on simulated doped cuprate ladders and RIXS data from Sr$_{14}$Cu$_{24}$O$_{41}$.",
+      "affiliations": [
+        "Max-Planck-Institute for Quantum Optics",
+        "Munich Center for Quantum Science and Technology",
+        "Ludwig-Maximilians-Universität München"
+      ],
+      "score": 8.0008,
+      "relevance_percentile": 93.78,
+      "score_components": {
+        "top_k": 0.7991,
+        "cluster": 0.8321,
+        "recent": 0.7545
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07965",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts",
+      "authors": [
+        "Jianan Nie, Peiyao Xiao, Kaiyi Ji, Peng Gao"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06549",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06549",
+      "pdf_url": "https://arxiv.org/pdf/2612.06549.pdf",
+      "code_url": null,
+      "abstract": "Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliably across datasets, while gradient-manipulation methods incur substantial computational costs without consistently achieving better accuracy. MoE, although architecturally the best fit for scaling to many properties, underdelivers because its purely data-driven routing is blind to task relations. We analyze inter-property relationships from both physical-chemical principles and label-space correlations, and encode the resulting physical knowledge into MoE routing through a hierarchical grouping strategy. GroupMoE is a plug-and-play architecture that routes each property through a group-specific sub-MoE complemented by shared experts. It consistently outperforms the evaluated MTL methods across all three benchmarks, achieving the lowest overall performance degradation relative to STL, measured by $\\Delta m\\%$ (1.92 on SNUMAT, 25.60 on JARVIS-DFT, and 35.99 on Materials Project), while training over $3\\times$ faster than separate per-property models.",
+      "tldr": "This paper systematically studies multi-task learning for crystal property prediction and proposes GroupMoE, a knowledge-guided mixture-of-experts architecture that routes physically related properties through grouped sub-MoEs, achieving better accuracy than existing MTL methods while training over 3× faster than separate per-property models.",
+      "affiliations": [
+        "University at Buffalo",
+        "Virginia Tech"
+      ],
+      "score": 8.0007,
+      "relevance_percentile": 93.64,
+      "score_components": {
+        "top_k": 0.8124,
+        "cluster": 0.8094,
+        "recent": 0.7552
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06549",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Dynamical spin-charge response of a tetrahedral magnet without spin-orbit coupling",
+      "authors": [
+        "A. T. Costa, J. Fern\\'andez-Rossier"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07887",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07887",
+      "pdf_url": "https://arxiv.org/pdf/2612.07887.pdf",
+      "code_url": null,
+      "abstract": "Noncollinear magnetic order permits electronic spin-charge coupling without spin-orbit interactions. We investigate the charge dynamics induced by a finite-wave-vector magnetic perturbation in the tetrahedral state of the triangular-lattice Hubbard model. Using self-consistent mean-field theory and the full spin-charge susceptibility within the random-phase approximation, we resolve the response into cell-summed charge and intra-cell dipole-like channels. Both exhibit resonances at collective-mode frequencies, and at selected frequencies the spin-charge response amplitude reaches a substantial fraction of the spin-spin response amplitude, with ratios of order 0.1 in the dimensionless operator conventions used here. Their relative amplitudes depend strongly on propagation direction and mode character: a mode absent from the cell-summed charge channel can remain prominent in the dipole-like channel. A collinear honeycomb antiferromagnet with Kane-Mele and Rashba interactions gives much smaller ratios for the parameters examined. These results quantify an appreciable magnetically driven electronic charge response in tetrahedral order and identify the distinct intra-cell charge patterns associated with its collective excitations, without invoking spin-orbit or lattice-mediated coupling.",
+      "tldr": "Using self-consistent mean-field and RPA spin-charge susceptibility calculations, the paper shows that collective magnetic excitations in the tetrahedral state of the triangular-lattice Hubbard model can drive appreciable electronic charge oscillations—with distinct cell-summed and intra-cell dipole-like patterns and amplitudes reaching about 0.1 of the spin response—without spin-orbit coupling, in contrast to much smaller ratios found in a collinear honeycomb antiferromagnet with Kane-Mele and Rashba interactions.",
+      "affiliations": [
+        "International Iberian Nanotechnology Laboratory",
+        "Universidad de Alicante",
+        "Universidade do Minho"
+      ],
+      "score": 7.9926,
+      "relevance_percentile": 93.5,
+      "score_components": {
+        "top_k": 0.8049,
+        "cluster": 0.8527,
+        "recent": 0.7048
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07887",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "On tunneling of electrons between two conducting coplanar half-planes",
+      "authors": [
+        "Michael V. Davidovich"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07523",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07523",
+      "pdf_url": "https://arxiv.org/pdf/2612.07523.pdf",
+      "code_url": null,
+      "abstract": "The potential distribution acting on an electron moving between the two edges of a cut flat conductive sheet and a similar sheet with a cut, located on a dielectric substrate, has been obtained for different voltages applied to the edges. The potential was used to calculate the tunnel current in the case of a 2DEG in the form of conductive sheets. A metal film of nanoscale thickness on a dielectric substrate was considered. The results can be used to model a graphene transistor.",
+      "tldr": "The paper derives the potential distribution and electron tunnel current between the edges of two coplanar conducting half-planes under different applied voltages, including a nanoscale metal film on a dielectric substrate, for modeling graphene transistors.",
+      "affiliations": [],
+      "score": 7.9917,
+      "relevance_percentile": 93.37,
+      "score_components": {
+        "top_k": 0.8128,
+        "cluster": 0.8137,
+        "recent": 0.7433
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07523",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains",
+      "authors": [
+        "Snehasish Sen, Sudhansu S. Mandal"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06521",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06521",
+      "pdf_url": "https://arxiv.org/pdf/2612.06521.pdf",
+      "code_url": null,
+      "abstract": "In a recent paper [DOI:10.1103/ztr7-yvyb], we have reported a theoretical investigation of a trimerized spin-1/2 antiferromagnetic chain with periodic sequence of couplings $J_1$-$J_1$-$J_2$, ($J_1>J_2$), realized in Na$_2$Cu$_3$Ge$_4$O$_{12}$. We here report a similar investigation in another periodic sequence of couplings $J_2$-$J_1$-$J_2$ relevant for Cu$_3$(P$_2$O$_6$OH)$_2$ compound, perform a comparative study with the former, and calculate a few more scattering spectra having experimental consequences for both the systems. We derive a low-energy effective Hamiltonian which is found to be antiferromagnetic Heisenberg interaction in a chain of composite spin-1/2 of the lowest energy eigenstates of a trimer. These lowest energy spin-1/2 eigenstates of a trimer are different for these two sequences of trimerized chains. The low energy excitations are spinons of trimer spins a la Bethe Ansatz solution of antiferromagnetic spin-1/2 chain. The higher energy fractional excitations together with these spinons, that may be probed by inelastic neutron scattering and direct resonant inelastic x-ray scattering experiments, are also obtained by calculating dynamical spin structure factor within a self-consistent mean-field approach for the full Hamiltonian via Jordan-Wigner transformation. The magnetization as a function of applied magnetic field exhibiting a plateau at 1/3 magnetization per spin is obtained for both models, consistent with experiments. We further calculate specific heat, magnetic susceptibility, indirect resonant inelastic x-ray scattering and Raman scattering spectra that are experimentally verifiable for accessing both low and high energy excitations.",
+      "tldr": "This paper comparatively studies two trimerized spin-1/2 antiferromagnetic chains (\\(J_1\\)-\\(J_1\\)-\\(J_2\\) and \\(J_2\\)-\\(J_1\\)-\\(J_2\\)) relevant to Na\\(_2\\)Cu\\(_3\\)Ge\\(_4\\)O\\(_{12}\\) and Cu\\(_3\\)(P\\(_2\\)O\\(_6\\)OH)\\(_2\\), deriving low-energy effective spin-1/2 chain models and using Bethe-ansatz and self-consistent Jordan-Wigner mean-field methods to predict fractional spinon, doublon, and quarton excitations, a 1/3 magnetization plateau, and thermodynamic and scattering signatures testable by neutron, RIXS, and Raman experiments.",
+      "affiliations": [
+        "Indian Institute of Technology, Kharagpur"
+      ],
+      "score": 7.9837,
+      "relevance_percentile": 93.23,
+      "score_components": {
+        "top_k": 0.8074,
+        "cluster": 0.8488,
+        "recent": 0.7002
+      },
+      "topics": [
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06521",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Magnon squeezing enabled by dynamically unstable magnon-photon interaction",
+      "authors": [
+        "Barbara Tabea Meese, Carlos Gonzalez-Ballestero"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07620",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07620",
+      "pdf_url": "https://arxiv.org/pdf/2612.07620.pdf",
+      "code_url": null,
+      "abstract": "In cavity magnonics, ferromagnetic magnons interact strongly and linearly with resonant microwave photons. Here, we show that aligning the cavity and bias magnetic fields parallel to each other unlocks a qualitatively different regime, in which the magnon-photon interaction is intrinsically nonlinear. We first focus on low-asymmetry magnets (e.g. spheres) where this magnon-photon interaction is of the dispersive type. We show how, by strongly driving the magnon mode, this interaction can be converted into an effective strong linear coupling where - in stark contrast to conventional cavity magnonics - particle-nonconserving processes become dynamically relevant. We then explore the three-wave-mixing interaction arising in anisotropic magnets, using an ellipsoid as representative geometry. In this case, by driving the cavity mode this interaction is converted into a single-mode magnon squeezing Hamiltonian. For both sphere and ellipsoid, we propose a route to prepare squeezed magnon states by driving the system into a dynamically unstable regime. This route has never been explored in magnonics and in principle enables reaching extreme values of squeezing. The instability-based squeezing is robust against temperature, surviving even at a few Kelvin. Our results establish nonlinear magnon-photon interactions as a new resource for coherent quantum-state preparation and control in cavity magnonics.",
+      "tldr": "This paper shows that aligning cavity and bias magnetic fields creates nonlinear magnon-photon interactions that, when driven into a dynamically unstable regime, enable robust preparation of strongly squeezed magnon states in cavity magnonics.",
+      "affiliations": [
+        "Vienna University of Technology"
+      ],
+      "score": 7.9682,
+      "relevance_percentile": 93.1,
+      "score_components": {
+        "top_k": 0.8076,
+        "cluster": 0.8259,
+        "recent": 0.7262
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07620",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Symmetry-dependent multimode lasing in plasmonic moir\\'e superlattices",
+      "authors": [
+        "Sioneh Eyvazi, Lukas Freter, Evgeny A. Mamonov, Antti J. Moilanen, P\\\"aivi T\\\"orm\\\"a"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07082",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07082",
+      "pdf_url": "https://arxiv.org/pdf/2612.07082.pdf",
+      "code_url": null,
+      "abstract": "While the twist angle is the primary control parameter in moir\\'e photonics, the choice of twist center provides an independent geometric degree of freedom for engineering lattice symmetry. Here, we investigate multimode lasing in commensurate, in-plane plasmonic moir\\'e superlattices formed from twisted honeycomb and kagome nanoparticle arrays at a fixed twist angle of 21.787{\\deg}. By varying the twist center, we realize superlattices with $C_{2v}$, $C_{3v}$, and $C_{6v}$ point-group symmetries at a constant moir\\'e period. We demonstrate that altering the point-group symmetry governs the lasing mode structure and dynamics, affecting polarization and first-order spatial coherence. Furthermore, single-pulse statistics indicate both gain competition and moir\\'e-mediated intensity locking between distinct mode pairs. These results establish twist-center-controlled point-group symmetry as a versatile design parameter for tailoring active moir\\'e photonic systems.",
+      "tldr": "Varying the twist center in plasmonic moiré superlattices at a fixed twist angle tunes their point-group symmetry, which in turn controls multimode lasing behavior including polarization, spatial coherence, and mode competition.",
+      "affiliations": [
+        "Aalto University",
+        "University of Eastern Finland"
+      ],
+      "score": 7.9659,
+      "relevance_percentile": 92.96,
+      "score_components": {
+        "top_k": 0.7998,
+        "cluster": 0.8256,
+        "recent": 0.745
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07082",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "From Quantum Spin Chains to Classical Helimagnets in Natural Magnetic Minerals",
+      "authors": [
+        "Andrey Podlesnyak, Oleksandr Prokhnenko"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07656",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07656",
+      "pdf_url": "https://arxiv.org/pdf/2612.07656.pdf",
+      "code_url": null,
+      "abstract": "Low-dimensional and frustrated spin systems, especially large single crystals that are difficult to prepare synthetically, are often found in nature. This review compares three mineral families: green and black dioptase, Cu$_6$[Si$_6$O$_{18}$]$\\cdot$6H$_2$O and Cu$_6$Si$_6$O$_{18}$; brochantite, Cu$_4$SO$_4$(OH)$_6$; and aegirine, NaFeSi$_2$O$_6$. These compounds span spin-$1/2$ chain physics and large-spin helical magnetism. The comparison focuses on how the hierarchy of intrachain, interchain, and anisotropic interactions determines magnetic dimensionality, ordered states, and spin dynamics. The dehydrated black dioptase shows how the removal of water from the structure changes the exchange hierarchy of Cu$^{2+}$ spin-$1/2$ spiral chains. Compared with green dioptase, it has stronger intrachain exchange, much weaker interchain coupling, reduced ordered moment, and continuum-like spinon excitations. Another spin-1/2 system, brochantite, shows a commensurate noncollinear magnetic order, while its excitations are incommensurate because of a uniform Dzyaloshinskii-Moriya interaction. High-field measurements reveal anisotropic transitions and short-range correlations beyond the minimal XXZ-chain model. In aegirine, a Fe$^{3+}$ spin-5/2 pyroxene, spin-wave measurements reveal a three-dimensional exchange network within a chain-like crystal structure. Magnetic field drives a helix-to-fan-to-collinear evolution controlled by anisotropic exchange. These minerals show how neutron scattering distinguishes structural from magnetic dimensionality and identifies the interactions that select ordered and field-induced states.",
+      "tldr": "This review compares natural dioptase, brochantite, and aegirine to show how intrachain, interchain, and anisotropic exchange determine whether chain-like crystal motifs produce spin-1/2 chain physics, frustrated/ noncollinear order, or three-dimensional helical magnetism and field-induced states.",
+      "affiliations": [
+        "Oak Ridge National Laboratory",
+        "Helmholtz-Zentrum Berlin für Materialien und Energie"
+      ],
+      "score": 7.9611,
+      "relevance_percentile": 92.83,
+      "score_components": {
+        "top_k": 0.8038,
+        "cluster": 0.8447,
+        "recent": 0.7041
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07656",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Pumping Thermal Motion into a Phonon Laser via Coherent Excitation Addition",
+      "authors": [
+        "Yu Zheng, Lyu-Hang Liu, Yuan Tian, Long Wang, Xu-Yuan Cheng, Xiang-Dong Chen, Guang-Can Guo, Fang-Wen Sun"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.06696",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.06696",
+      "pdf_url": "https://arxiv.org/pdf/2612.06696.pdf",
+      "code_url": null,
+      "abstract": "High thermal mode occupation alone cannot establish laser coherence, which typically requires intracavity gain. Incoherent thermal pumping introduces randomly phased excitations and produces only a heated thermal state. Here we employ coherent excitation addition to pump a thermal mechanical mode into a phonon-lasing state, requiring neither an inverted medium nor a cavity. We realize this with a silica microsphere levitated in an asymmetric dual-beam trap at atmospheric pressure. A phase-matched push-pull optical force provides mechanical gain, while energy-dependent feedback saturates it at a finite amplitude. Increasing coherent pumping drives the mode from thermal Brownian motion to phonon lasing, with the linewidth narrowing from $12.9\\,\\mathrm{kHz}$ to $5.46\\,\\mathrm{Hz}$ and the zero-delay second-order correlation $g^{(2)}(0)$ falling from $1.983$ toward unity. These results demonstrate that laser coherence can be achieved through external coherent excitation addition, complementing the conventional cavity-based scheme with a gain medium. This approach also enables precise frequency measurement under strong environmental decoherence.",
+      "tldr": "By using coherent excitation addition from a phase-matched push-pull optical force in an asymmetric dual-beam trap, the authors pump a levitated silica microsphere’s thermal mechanical mode into phonon lasing—without an inverted gain medium or cavity—as evidenced by linewidth narrowing from 12.9 kHz to 5.46 Hz and \\(g^{(2)}(0)\\) approaching unity.",
+      "affiliations": [
+        "University of Science and Technology of China"
+      ],
+      "score": 7.9498,
+      "relevance_percentile": 92.56,
+      "score_components": {
+        "top_k": 0.7972,
+        "cluster": 0.8165,
+        "recent": 0.7571
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.06696",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "From Multiband Fermiology to Radiation Shielding: A Comprehensive Computational Investigation of \\b{eta}Pd5 (\\b{eta} = Ba, Ca, Sr) Kagome Compounds",
+      "authors": [
+        "Tanvir Khan, J. H. Abir, M. R. U. S. Shapon, Razia Marzia, S. H. Naqib"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.07277",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.07277",
+      "pdf_url": "https://arxiv.org/pdf/2612.07277.pdf",
+      "code_url": null,
+      "abstract": "Kagome materials offer a distinctive platform for investigating unconventional electronic structures and their influence on functional properties. Herein, first-principles calculations are employed to systematically explore the structural, mechanical, electronic, optical, vibrational, thermophysical, and radiation-shielding properties of \\b{eta}Pd5 (\\b{eta} = Ca, Sr, Ba). All three compounds crystallize in the hexagonal CaCu5-type structure (space group P6/mmm) and exhibit mechanical and dynamical stability. Their electronic structures reveal a multiband metallic character dominated by Pd-derived electronic states, featuring nearly flat bands, van Hove singularities, Dirac-like crossings, and multiple Fermi-surface sheets. Spin-orbit coupling induces moderate modifications in the band dispersion without altering their metallic nature. The optical response exhibits pronounced anisotropy, strong low-energy reflectivity, broad absorption, and distinct plasmon-loss features. Phonon and thermophysical analyses reveal progressive lattice softening from CaPd5 to BaPd5, accompanied by a reduction in Debye temperature from 307.69 to 256.82 K and low lattice thermal conductivity. Notably, BaPd5 exhibits comparatively superior photon attenuation, characterized by higher mass attenuation coefficients and lower half-value layers and mean free paths. These findings provide insight into the interplay between Kagome-derived electronic states and the multifunctional physical properties of Pd-based Kagome compounds.",
+      "tldr": "First-principles calculations show that CaPd5, SrPd5, and BaPd5 kagome compounds are stable multiband metals with anisotropic optical, vibrational, and thermophysical properties, and that BaPd5 exhibits the strongest radiation-shielding performance.",
+      "affiliations": [],
+      "score": 7.9442,
+      "relevance_percentile": 92.42,
+      "score_components": {
+        "top_k": 0.7857,
+        "cluster": 0.8398,
+        "recent": 0.7481
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-08",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "arxiv:2612.07277",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "seen_dates": [
+        "2026-12-08"
+      ],
+      "recommendations_by_date": {
+        "2026-12-08": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
     {
       "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
       "authors": [
