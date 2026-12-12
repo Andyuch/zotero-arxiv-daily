@@ -1,0 +1,1299 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-12T18:39:21.704050+00:00",
+  "count": 30,
+  "papers": [
+    {
+      "title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries",
+      "authors": [
+        "Qingrong Huang",
+        "Xiaodong Zhang",
+        "Xiaowei Lv",
+        "Zhengqiang Hu",
+        "Shanshan Ma",
+        "Zhongsheng Dai",
+        "Ersha Fan",
+        "Renjie Chen",
+        "Haitao Gu",
+        "Li Li"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c16943",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsnano.6c16943",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c16943",
+      "code_url": null,
+      "abstract": "Abstract Pursuing higher voltage operation in next-generation lithium-ion batteries is imperative for achieving superior energy density, yet it exacerbates structural and electrochemical degradation in Ni-rich cathodes. Here we report a coordinated strategy involving lattice anchoring and surface-reconstruction coating by introducing Mg2+ and Mo6+ dopant pairs with significant chemical potential differences into the Ni-rich LiNi0.8Co0.1Mn0.1O2 (NCM811) precursor. Their distinct diffusion behaviors during sintering enable Mg2+ to distribute uniformly within the bulk lattice, while Mo6+ segregates to grain boundaries and particle surfaces, promoting the formation of a coherent surface-disordered layer. This architecture mitigates volume variation, oxygen loss, and irreversible phase transitions, improving structural stability and interfacial compatibility and thus enabling high-voltage operation at 4.5 V with negligible capacity and voltage decay. As a result, the modified NCM811 shows outstanding cycling stability, with 98.9% capacity retention after 100 cycles in half-cells and 94.6% retention after 500 cycles in full cells. Furthermore, this modification strategy demonstrates good generality when it is extended to other element pairs. These findings provide insights into designing high-voltage oxide cathodes and manipulating crystal and surface structures through targeted elemental doping for enhanced stability.",
+      "tldr": "Introducing Mg²⁺/Mo⁶⁺ dopant pairs into Ni-rich NCM811 creates uniform bulk lattice anchoring and a coherent surface-disordered layer that suppress degradation, enabling stable 4.5 V cycling with 98.9% capacity retention after 100 half-cell cycles and 94.6% after 500 full-cell cycles.",
+      "affiliations": [
+        "Beijing Institute of Technology , , ,",
+        "Beijing Institute of Technology (Zhuhai) , , ,",
+        "Collaborative Innovation Center of Electric Vehicles in Beijing , ,",
+        "Shanghai Institute of Space Power-Sources , , ,"
+      ],
+      "score": 8.7227,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8722,
+        "cluster": 0.8773,
+        "recent": 0.8649
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c16943"
+    },
+    {
+      "title": "Ion Aggregation Disrupts Water Hydrogen Bond Networks at Electrochemical Interfaces",
+      "authors": [
+        "Seth R. Anderson",
+        "Samuel G. Johnstone",
+        "Evan D. Grothen",
+        "Maximilian Jaugstetter",
+        "Matthew A. Gebbie"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c03040",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c03040",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.6c03040",
+      "code_url": null,
+      "abstract": "Abstract Water organization into hydrogen bond networks plays a defining role in electrocatalysis. Yet, how electric fields and ion adsorption impact interfacial water hydrogen bonding remains debated. Here, we illuminate interfacial water hydrogen bonding using in situ total electron yield X-ray absorption spectroscopy to probe the oxygen K-edge of aqueous NaBF4 electrolytes within 2−3 water diameters of electrodes. We report oxygen K-edge spectra for 0.1 M, 0.2 M, and 1.0 M solutions on gold surfaces from open circuit potential (20 mV) to −500 mV vs. Ag/AgCl. We find that increasing ion concentration and applied potential suppresses interfacial hydrogen bonding, which correlates with interfacial ion aggregation. Further, we show that oxygen K-edge spectra reveal oxyanion accumulation at negative surfaces, demonstrating field-driven ion aggregation. Our results reveal that at large cathodic bias interfacial hydrogen bond disruption produces oxygen K-edge spectra that are spectroscopically analogous to those observed in saturated electrolyte solutions or supercritical water.",
+      "tldr": "Using in situ oxygen K-edge X-ray absorption spectroscopy, this study shows that increasing electrolyte concentration and cathodic potential disrupt interfacial water hydrogen bonding at gold electrodes through field-driven ion aggregation, yielding spectra similar to those of saturated electrolytes or supercritical water.",
+      "affiliations": [
+        "University of Wisconsin−Madison , , , ,",
+        "Lawrence Berkeley National Laboratory , , , ,",
+        "University of Twente , , ,"
+      ],
+      "score": 8.5554,
+      "relevance_percentile": 99.49,
+      "score_components": {
+        "top_k": 0.8417,
+        "cluster": 0.8909,
+        "recent": 0.8371
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsenergylett.6c03040"
+    },
+    {
+      "title": "Three-Dimensional Mapping of Metal–Oxygen Coordination Environments in Mn3O4 Nanoparticle Catalysts",
+      "authors": [
+        "Zixiao Shi",
+        "Lang Xu",
+        "Rui Zeng",
+        "Huiqi Li",
+        "Chia-Hao Lee",
+        "Harikrishnan Kp",
+        "Noah Schnitzer",
+        "Desheng Ma",
+        "Dasol Yoon",
+        "Himani Mishra",
+        "Yu-Tsun Shao",
+        "Manos Mavrikakis",
+        "Héctor D. Abruña",
+        "David A. Muller"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c06885",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c06885",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c06885",
+      "code_url": null,
+      "abstract": "Abstract The catalytic activity of nanoparticles depends sensitively on the coordination environments of surface metal sites, which can vary across and within facets. Resolving these coordination environments on these facets, especially in three dimensions (3D), is therefore essential for connecting nanoparticle atomic structure with catalytic behavior. Here, we use multislice electron ptychography (MEP) to map Mn–O coordination environment distributions in MnN@Mn3O4 core–shell oxygen reduction reaction (ORR) electrocatalysts. Electrochemical reaction cycling transforms the nanoparticle surface from the original {001}-dominated Mn3O4 wetting layer into {101}-dominated nanoislands. This surface transformation increases the estimated total exposed surface area while decreasing overall ORR activity, suggesting that {001} facets are more active on average than {101} facets. Three-dimensional coordination environment maps by MEP show that the more active {001} facets are dominated by undercoordinated 5-O Mn sites, whereas the less-active {101} facets are enriched in highly undercoordinated 3-O and fully coordinated 6-O sites. Density functional theory calculations based on experimentally constrained surface models show that coordination environment changes influence the calculated ORR energetics more strongly than the strain effect from MnN core to Mn3O4 surface in our system. Together, these results reveal a facet-specific correlation between metal–oxygen coordination environment distributions and catalytic activity.",
+      "tldr": "Three-dimensional electron ptychography shows that facet-specific Mn–O coordination environments—undercoordinated 5-O Mn sites on more active {001} facets versus 3-O/6-O sites on less active {101} facets—correlate with ORR activity more strongly than core-induced strain in Mn3O4 nanoparticle catalysts.",
+      "affiliations": [
+        "Cornell University , , , ,",
+        "University of Wisconsin-Madison , , , ,",
+        "Kavli Institute at Cornell for Nanoscale Science , , ,",
+        "University of Southern California , , , ,"
+      ],
+      "score": 8.4921,
+      "relevance_percentile": 98.97,
+      "score_components": {
+        "top_k": 0.8462,
+        "cluster": 0.8614,
+        "recent": 0.8385
+      },
+      "topics": [
+        "Electrochemistry",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c06885"
+    },
+    {
+      "title": "From Spiro-OMeTAD to SFX: Interface-Driven Hole Transport Material Design for High-Performance Perovskite Solar Cells",
+      "authors": [
+        "Sabarinathan Nagaraj",
+        "Birsen Sahin",
+        "Murat Ebic",
+        "Phani Kumar Kodali",
+        "Zekeriya Biyiklioglu",
+        "Muhammad Ans",
+        "Emre Guzel",
+        "Faranak Sadegh",
+        "Daniel Prochowicz",
+        "Pankaj Yadav",
+        "Surya Prakash Singh",
+        "Seckin Akin"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c15318",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsami.6c15318",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c15318",
+      "code_url": null,
+      "abstract": "Abstract Interfacial charge recombination and insufficient operational stability remain major barriers to the practical deployment of perovskite solar cells (PSCs), particularly in devices employing conventional doped Spiro-OMeTAD as the hole transport material (HTM). Here, we report spiro-[fluorene-9,9′-xanthene] (SFX) core-based SP-06, a molecularly engineered HTM designed to improve energy level alignment, interfacial charge extraction, and environmental robustness in perovskite photovoltaics. Optoelectronic analyses reveal that SP-06 enables more efficient hole extraction from the perovskite absorber, as evidenced by pronounced photoluminescence quenching, accelerated carrier decay dynamics, and reduced interfacial trap densities compared to state-of-the-art Spiro-OMeTAD. Ultraviolet photoelectron spectroscopy (UPS) shows that SP-06 possesses a deeper highest occupied molecular orbital (HOMO) level, improving energetic alignment with the perovskite valence band and suppressing non-radiative recombination. In addition, SP-06 forms compact and uniform HTM films with improved surface morphology, contributing to enhanced interfacial stability. Devices incorporating SP-06 achieve a power conversion efficiency (PCE) approaching 23%, with simultaneous enhancements in open-circuit voltage (VOC) and fill factor (FF) relative to Spiro-OMeTAD-based counterparts. Moreover, SP-06-based devices exhibit markedly improved stability, retaining 90% of their initial efficiency after 2000 h of prolonged illumination. These results highlight the critical role of interface-driven HTM design and demonstrate that SP-06 provides an effective pathway toward efficient and durable perovskite photovoltaics.",
+      "tldr": "A new SFX-core hole transport material, SP-06, improves energy alignment and interfacial charge extraction in perovskite solar cells, enabling ~23% efficiency and retaining 90% of initial performance after 2000 hours of illumination.",
+      "affiliations": [
+        "CSIR-Indian Institute of Chemical Technology (IICT) , , Uppal Road, Tarnaka ,",
+        "Academy of Scientific and Innovative Research (AcSIR) ,",
+        "Necmettin Erbakan University , ,",
+        "Karadeniz Technical University , ,",
+        "Polish Academy of Sciences , , Kasprzaka 44/52 ,",
+        "Sakarya University of Applied Sciences , ,",
+        "Pandit Deendayal Energy University , , , ,"
+      ],
+      "score": 8.3828,
+      "relevance_percentile": 97.95,
+      "score_components": {
+        "top_k": 0.8547,
+        "cluster": 0.8316,
+        "recent": 0.8073
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c15318"
+    },
+    {
+      "title": "Function-oriented defect engineering in lithium-ion battery cathodes",
+      "authors": [
+        "Haocheng Ji",
+        "Zongwei Liu",
+        "Guangmin Zhou"
+      ],
+      "journal": "Energy &amp; Environmental Science",
+      "source": "Crossref",
+      "doi": "10.1039/d6ee07407c",
+      "arxiv_id": null,
+      "published_at": "2027-01-01",
+      "article_url": "https://doi.org/10.1039/d6ee07407c",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "The growing demand for lithium-ion batteries with higher energy density and longer service life has driven extensive research into cathode modification. Among these approaches, defect engineering directly targets the intrinsic...",
+      "tldr": "This paper highlights function-oriented defect engineering as a promising strategy for modifying lithium-ion battery cathodes to achieve higher energy density and longer service life.",
+      "affiliations": [],
+      "score": 8.443,
+      "relevance_percentile": 98.46,
+      "score_components": {
+        "top_k": 0.8362,
+        "cluster": 0.8628,
+        "recent": 0.8368
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1039/d6ee07407c"
+    },
+    {
+      "title": "Engineering Fluorinated Channels with High Polarity in Metal–Organic Frameworks Toward Ultra-Stable Lithium Metal Batteries",
+      "authors": [
+        "Shaowei Li",
+        "Ziang Ren",
+        "Ke Yue",
+        "Jiale Zheng",
+        "Chenglong Li",
+        "Yiqun Wu",
+        "Tianyi Shen",
+        "Yao Wang",
+        "Peng Shi",
+        "Shihui Zou",
+        "Yujing Liu",
+        "Jianwei Nai",
+        "Jianmin Luo",
+        "Xinyong Tao",
+        "Huadong Yuan"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c16522",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsnano.6c16522",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c16522",
+      "code_url": null,
+      "abstract": "Abstract The rational design of a reliable SEI is challenging due to difficulties in controlling its structure and components. Here, we engineer a molecularly tailored SEI design using fluorinated metal–organic framework (FMIL-53) as a functional coating on commercial PP separators. The inherent electronegativity of fluorine induces a polarized Cδ+–Fδ configuration within C–F bonds, resulting in a significantly elevated local dipole moment. This generates an intrinsic electrostatic field that directionally distorts the electron clouds surrounding oxygen atoms within NO3–/TFSI– anions, thereby weakening N–O/S═O bonds and ultimately driving the formation of a Li2O-nanograin-enriched SEI. Computational and electrochemical analyses reveal that the formed SEI contains numerous ultrafine Li2O nanograins embedded within a mechanically robust matrix. This architecture yields abundant grain boundaries, thereby creating a percolating network that effectively facilitates Li+ transport. Consequently, the Ah-level Li metal pouch cells with a LiNi0.8Co0.1Mn0.1O2 cathode achieve 81.7% capacity retention after 324 cycles.",
+      "tldr": "A fluorinated MOF coating on a commercial separator creates a polarized C–F electrostatic field that promotes a Li₂O-nanograin-rich, Li⁺-conductive SEI, enabling ultra-stable Ah-level lithium-metal pouch cells with 81.7% capacity retention after 324 cycles.",
+      "affiliations": [
+        "Zhejiang University of Technology , , ,"
+      ],
+      "score": 8.3616,
+      "relevance_percentile": 97.44,
+      "score_components": {
+        "top_k": 0.8215,
+        "cluster": 0.8737,
+        "recent": 0.8165
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c16522"
+    },
+    {
+      "title": "Realizing All-Momentum Spin Splitting with a Switchable Spin Orientation in Conventional Antiferromagnets via Alternating Interfacial Potentials",
+      "authors": [
+        "Jinyu Bu",
+        "Wenhua Zhang",
+        "Xingxing Li"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05107",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05107",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c05107",
+      "code_url": null,
+      "abstract": "Abstract Conventional antiferromagnets (AFMs) exhibit unique advantages for spintronic applications except for the lack of spin splitting. Altermagnets mitigate such limitation with nonrelativistic spin splitting but only in certain directions. Achieving spin splitting across the entire momentum space in AFMs is highly desired. Here, we propose that all-momentum spin splitting with a controllable spin polarization direction in AFMs can be realized by lifting the magnetic sublattice degeneracy of the AFMs via substrate-induced alternating interfacial potentials. The idea is theoretically confirmed by the AFM MnPTe3 monolayer deposited on a nonmagnetic breathing-kagome Nb3TeCl7 substrate. First-principles calculations reveal that the spin splitting within the AFM MnPTe3 layer extends across the entire momenta. Furthermore, the spin polarization direction of band edges can be reversed by activating the breathing transformation of the substrate or by sliding the MnPTe3 layer. Our results establish substrate-engineered interfacial potential as an effective strategy for achieving all-momentum and switchable spin splitting in AFMs.",
+      "tldr": "By placing the conventional antiferromagnet MnPTe₃ on a nonmagnetic breathing-kagome Nb₃TeCl₇ substrate, substrate-induced alternating interfacial potentials lift magnetic sublattice degeneracy to achieve all-momentum spin splitting whose spin orientation can be switched via substrate breathing or layer sliding.",
+      "affiliations": [
+        "University of Science and Technology of China , , , ,"
+      ],
+      "score": 8.3069,
+      "relevance_percentile": 96.41,
+      "score_components": {
+        "top_k": 0.8466,
+        "cluster": 0.8785,
+        "recent": 0.7191
+      },
+      "topics": [
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c05107"
+    },
+    {
+      "title": "Dipole Engineering Enables Barrier-Free n- and p-Type Contacts for 2D Electronics",
+      "authors": [
+        "Chuyao Chen",
+        "Jialin Yang",
+        "Shengli Zhang",
+        "Lain-Jong Li",
+        "Haibo Zeng"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c15577",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsnano.6c15577",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c15577",
+      "code_url": null,
+      "abstract": "Abstract Achieving low-resistance contacts for both n- and p-type two-dimensional (2D) semiconductors remains a major obstacle to complementary 2D electronics because conventional contact engineering is fundamentally constrained by inefficient doping, Fermi-level pinning, and the limited availability of suitable contact materials. Here, through first-principles calculations and quantum transport simulations, we propose a broadly applicable dipole engineering strategy that exploits the intrinsic out-of-plane dipoles of Janus transition metal dichalcogenides (TMDs) as charge-transfer layers to simultaneously modulate carrier density and contact band alignment. The dipole-induced electrostatic potential drop enables degenerate doping and allows a single metal electrode to satisfy the band alignment requirements for both n- and p-type Ohmic contacts without external electric fields or strain. Our theoretical results predict barrier-free electron and hole injection in MoS2 n-type and WSe2 p-type transistors using WTeS and MoSSe Janus layers, respectively, yielding saturation currents of 1131 and 399 μA μm–1 and ultralow contact resistances of 26 and 67 Ω·μm. Notably, the same Au electrode can be transformed into an effective contact for both electron and hole injection through dipole engineering, substantially broadening the design space for complementary 2D transistors. Furthermore, this strategy is applicable beyond MoS2 and WSe2, enabling zero or near-zero Schottky barriers in a wide range of TMD channels and providing a contact design for complementary field-effect transistor (CFET) architectures based on opposite dipole orientations of the same Janus material.",
+      "tldr": "Using Janus TMD interlayers as out-of-plane dipole charge-transfer layers enables degenerate doping and band-alignment tuning, allowing a single metal electrode to form barrier-free n- and p-type Ohmic contacts to 2D semiconductors with ultralow contact resistance for complementary 2D electronics.",
+      "affiliations": [
+        "Nanjing University of Science and Technology , , ,",
+        "National University of Singapore , , ,"
+      ],
+      "score": 8.301,
+      "relevance_percentile": 95.9,
+      "score_components": {
+        "top_k": 0.8435,
+        "cluster": 0.8514,
+        "recent": 0.7647
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c15577"
+    },
+    {
+      "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2",
+      "authors": [
+        "Kengo Oka",
+        "Yusuke Nambu",
+        "Masayuki Ochi",
+        "Naoaki Hayashi",
+        "Yoshihiro Kusano",
+        "Morito Namba",
+        "Akihiro Yamaji",
+        "Shunsuke Kurosawa",
+        "Takuya Aoyama",
+        "Yui Ishii",
+        "Shigeo Mori",
+        "Kazuhiko Kuroki",
+        "Mikio Takano",
+        "Hiroshi Takatsu",
+        "Taka-hisa Arima",
+        "Itaru Oikawa",
+        "Hitoshi Takamura",
+        "Masayuki Murata",
+        "Naoki Noma",
+        "Mitsunobu Iwasaki",
+        "Hiroyuki Asakura",
+        "Hiroshi Kageyama"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79717-w",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1038/s41467-026-79717-w",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79717-w.pdf",
+      "code_url": null,
+      "abstract": "Abstract Control of spin alignment in magnetic materials is crucial for developing switching devices. In molecular magnets, magnetic anisotropy can be rationally changed by varying their ligands, which modify the ligand field splitting energy. Yet, control of magnetic anisotropy by external stimuli has not been achieved. Here, we show that a new anion-ordered layered perovskite oxyfluoride Pb 3 Fe 2 O 5 F 2 exhibits a spin reorientation (SR) transition at 380 K, with the magnetic moments changing from perpendicular to parallel to the c -axis on cooling. Experimental and theoretical results have revealed that the SR is caused by an antiferroelectric-like structural transition, where the magnetic HOMO-LUMO interaction changes upon the structural transition due to the concerted effect of the heteroleptic FeO 5 F coordination and the stereochemical effect of Pb. Our finding demonstrates that the emergence of new functions through manipulation of the local coordination, which is common in molecular magnets, can be extended to solid-state oxides by introducing different anions.",
+      "tldr": "The anion-ordered oxyfluoride perovskite Pb₃Fe₂O₅F₂ exhibits a 380 K spin-reorientation transition—from perpendicular to parallel to the c-axis on cooling—driven by an antiferroelectric-like structural change that alters FeO₅F coordination and magnetic orbital interactions.",
+      "affiliations": [],
+      "score": 8.3148,
+      "relevance_percentile": 96.92,
+      "score_components": {
+        "top_k": 0.8302,
+        "cluster": 0.8833,
+        "recent": 0.757
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79717-w"
+    },
+    {
+      "title": "Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes",
+      "authors": [
+        "Shuai-Qi Wang",
+        "Yi Yang",
+        "Xiang Chen",
+        "Yao-Peng Chen",
+        "Yi-Lin Niu",
+        "Chong Yan",
+        "Han-Bing Zhu",
+        "Zhou-Qing Xue",
+        "Hao Wang",
+        "Jiang-Kui Hu",
+        "Jia-Qi Huang",
+        "Qiang Zhang"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20913",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c20913",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c20913",
+      "code_url": null,
+      "abstract": "Abstract The irreversible consumption of substantial active sodium (Na) in hard carbon (HC) arises from interfacial side reactions and intrinsic defects during the first cycle, severely reducing the initial Coulombic efficiency (ICE) and thereby limiting the energy density of sodium-ion batteries (SIBs). The soft-contact presodiation (SCP) method features safety, operational convenience, and effective compensation for irreversible capacity loss; however, it delivers unsatisfactory presodiation efficiency under long presodiation durations. Herein, a dual-descriptor strategy is proposed for screening presodiation solvents to regulate kinetics at presodiated interfaces and enable efficient presodiation within minutes. First, a Na ion (Na+) dissolution-transport descriptor (ΦDT) is employed to evaluate the ability of solvent molecules to promote the dissolution of compensatory Na+ and their bulk transport in the presodiation solution. Additionally, the uniformity of electrostatic potential (UESP) between solvent molecules and Na+ is introduced as a descriptor to boost the storage capacity of compensatory Na+ on the HC anode side. Accordingly, 1,2-dimethoxyethane (DME) is identified as the optimal solvent, achieving efficient sodium compensation within 10 min, eliminating the limitation of prolonged presodiation duration for the SCP method. The coin cell assembled with a presodiated HC anode (SCP-HC) and a Na4Fe3(PO4)2P2O7 (NFPP) cathode achieves an ICE of 97.5%. Furthermore, a 220 mAh SCP-HC||NFPP pouch cell achieves an ICE of 91.2% (36.5% increase) and maintains 80.0% capacity retention after 900 cycles at 1C. The descriptor-guided solvent screening strategy proposed herein provides theoretical foundations and design guidelines for scaling up the SCP technology.",
+      "tldr": "A dual-descriptor solvent-screening strategy identifies 1,2-dimethoxyethane (DME) as an optimal solvent that enables rapid hard-carbon presodiation within 10 minutes, improving initial Coulombic efficiency and cycling stability in sodium-ion batteries.",
+      "affiliations": [
+        "Tsinghua University , , ,",
+        "Beijing Institute of Technology , , ,",
+        "AI Solid-State Battery Innovation Center , ,"
+      ],
+      "score": 8.2188,
+      "relevance_percentile": 95.38,
+      "score_components": {
+        "top_k": 0.8074,
+        "cluster": 0.8593,
+        "recent": 0.802
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c20913"
+    },
+    {
+      "title": "Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets",
+      "authors": [
+        "Qi Liang",
+        "Baowei Zhang",
+        "Xiaoyu Guo",
+        "Minghua Liu",
+        "Liberato Manna",
+        "Siyu Lu"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c11412",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acsnano.6c11412",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c11412",
+      "code_url": null,
+      "abstract": "Abstract Lead-free double perovskites are an ideal matrix for lanthanide (Ln3+) doping as they offer trivalent lattice sites for direct homovalent substitution. In this work, we reveal that monolayer-thickness-controlled double perovskite nanoplatelets (NPLs) act as anisotropic hosts for regulating Ln3+ optical behavior, as upon self-assembly, these uniform NPLs form highly ordered superlattices yielding robust linearly polarized emission from Ln3+ dopants, with a polarization degree reaching 0.76. The present study establishes thickness-controlled double perovskite NPLs as a versatile platform for engineering Ln3+ optical properties.",
+      "tldr": "Monolayer-thickness-controlled double perovskite nanoplatelets self-assemble into ordered superlattices that act as anisotropic hosts, enabling strongly linearly polarized near-infrared Ln³⁺ emission with a polarization degree of 0.76.",
+      "affiliations": [
+        "Zhengzhou University , , ,",
+        "Institute of Chemistry, Chinese Academy of Sciences , ,",
+        "Istituto Italiano di Tecnologia , , ,"
+      ],
+      "score": 8.2114,
+      "relevance_percentile": 94.87,
+      "score_components": {
+        "top_k": 0.8303,
+        "cluster": 0.8346,
+        "recent": 0.7779
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c11412"
+    },
+    {
+      "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "authors": [
+        "Jian Zhao",
+        "Peixuan Ji",
+        "Yaqi Li",
+        "Rui Li",
+        "Kaimin Zhang",
+        "Hao Tian",
+        "Kaicheng Yu",
+        "Boyue Bian",
+        "Luzhen Hao",
+        "Xue Xiao",
+        "Will Griffin",
+        "Noel Dudeck",
+        "Ramiro Moro",
+        "Lei Ma",
+        "Walt A. de Heer"
+      ],
+      "journal": "Nature",
+      "source": "Crossref",
+      "doi": "10.1038/s41586-026-11528-x",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1038/s41586-026-11528-x",
+      "pdf_url": "https://www.nature.com/articles/s41586-026-11528-x.pdf",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.1336,
+      "relevance_percentile": 93.33,
+      "score_components": {
+        "top_k": 0.8195,
+        "cluster": 0.829,
+        "recent": 0.7745
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41586-026-11528-x"
+    },
+    {
+      "title": "Atomic-scale construction of an artificial quantum device in a two-dimensional semiconductor",
+      "authors": [
+        "Chenmin Liu",
+        "Li Yao",
+        "Yu Wang",
+        "Feng Gao",
+        "Yang Zhan",
+        "Peng Cheng",
+        "Yi-Qi Zhang",
+        "Baojie Feng",
+        "Jin Zhao",
+        "Lan Chen"
+      ],
+      "journal": "Physical Review Letters",
+      "source": "Crossref",
+      "doi": "10.1103/bqcb-wnr4",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1103/bqcb-wnr4",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.1346,
+      "relevance_percentile": 93.85,
+      "score_components": {
+        "top_k": 0.8224,
+        "cluster": 0.8527,
+        "recent": 0.7323
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1103/bqcb-wnr4"
+    },
+    {
+      "title": "The UV Barrier of Lower-Polariton Emission in Organic Microcavities",
+      "authors": [
+        "Michael A. Papachatzakis",
+        "Olli M. Siltanen",
+        "Hassan A. Qureshi",
+        "Henri S. Lyyra",
+        "Oskar A. Tuomi",
+        "Konstantinos S. Daskalakis"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03532",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03532",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03532",
+      "code_url": null,
+      "abstract": "Abstract Organic microcavities in the strong light–matter coupling regime can reshape molecular emission through the formation of polaritons. However, the practical limits of lower-polariton spectral tuning remain unclear. Here, we investigate how cavity detuning, optical outcoupling, and emitter absorption determine the emission spectrum of metal-clad 2,7-Bis[9,9-di(4-methylphenyl)-fluoren-2-yl]-9,9-di(4-methylphenyl)fluorene microcavities. By varying the thickness of MgF2 spacers, we tune the lower-polariton mode from blue to near-ultraviolet while keeping the number of emitting molecules constant. At moderate detunings, the photoluminescence follows the lower-polariton resonance. However, when the lower polariton is pushed further toward ultraviolet, emission no longer follows the optical mode and instead remains limited near 400 nm. Source-term simulations, supported by an analytic photon-recycling model, show that this behavior arises from a competition between radiative pumping, cavity leakage, and reabsorption by the molecular absorption. These results reveal an upper-energy barrier for lower-polariton emission and define practical design rules for polariton-based spectral tuning.",
+      "tldr": "Lower-polariton emission in organic microcavities can be tuned from blue toward the near-UV, but it encounters an upper-energy barrier near 400 nm due to competition among radiative pumping, cavity leakage, and molecular reabsorption, limiting further UV spectral tuning.",
+      "affiliations": [
+        "University of Turku , , ,"
+      ],
+      "score": 8.1018,
+      "relevance_percentile": 90.77,
+      "score_components": {
+        "top_k": 0.8267,
+        "cluster": 0.8166,
+        "recent": 0.7594
+      },
+      "topics": [
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03532"
+    },
+    {
+      "title": "Oxygen-Responsive Pd Dopants in RuO2 Enable Dynamic Oxygen Buffering for Stable Acidic Water Oxidation",
+      "authors": [
+        "Xue Qing Chen",
+        "Miao Yu Lin",
+        "Song Ru Fang",
+        "Kai Wen Xiao",
+        "Huai Qin Fu",
+        "Hai Yang Yuan",
+        "Peng Fei Liu",
+        "Yu Hou",
+        "Hua Gui Yang"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05063",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05063",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c05063",
+      "code_url": null,
+      "abstract": "Abstract For the acidic oxygen evolution reaction (OER) in proton-exchange-membrane water electrolysis (PEMWE), ruthenium oxides (RuOx) offer an active alternative to scarce iridium anodes but suffer overoxidation and dissolution. Here we report a palladium-doped RuOx (PdRuOx) electrocatalyst in which oxygen-responsive Pd sites dynamically buffer oxygen during operation. Theoretical calculations and operando characterizations show that Pd stabilizes the Ru–O framework, promotes preferential Pd redox and oxygen-coordination responses, and buffers Ru valence evolution. This Pd-regulated oxygen buffering modulates surface oxygen and hydroxyl species, thereby suppressing the overoxidation of Ru sites. The hydrated RuO2-derived surface sustains acidic OER while retarding Ru dissolution, which operates for 8000 h at 10 mA cm–2 and for 1000 h at 100 mA cm–2. In a PEMWE electrolyzer, it reaches 3 A cm–2 at 1.694 V, meeting the 2026 DOE stack performance target. This work highlights oxygen-responsive dopant sites as an effective handle to durable non-Ir acidic OER anodes.",
+      "tldr": "Palladium dopants in ruthenium oxide act as oxygen-responsive sites that dynamically buffer oxygen and stabilize the Ru–O framework, suppressing Ru overoxidation and dissolution to enable durable acidic water oxidation with 8000 h stability at 10 mA cm⁻² and high-performance PEMWE operation.",
+      "affiliations": [
+        "East China University of Science and Technology , , ,",
+        "Griffith University , , , ,"
+      ],
+      "score": 8.1378,
+      "relevance_percentile": 94.36,
+      "score_components": {
+        "top_k": 0.8071,
+        "cluster": 0.8358,
+        "recent": 0.7974
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c05063"
+    },
+    {
+      "title": "Operando-Emergent Carbon Active Sites for CO2 Electroreduction on Ni–N–C Single-Atom Catalysts",
+      "authors": [
+        "Suhang Li",
+        "Chong Yan",
+        "Yunfei Cai",
+        "Jiajun Yu",
+        "Shiyan Wang",
+        "Li-Min Liu",
+        "Dongwei Ma"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03495",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03495",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03495",
+      "code_url": null,
+      "abstract": "Abstract Ni–N–C single-atom catalysts (SACs) exhibit remarkable activity and selectivity for electrochemical CO2 reduction to CO, yet the catalytically relevant sites under operating conditions remain unresolved. Here, multiscale simulations reveal an operando-emergent carbon-site mechanism for CO2 reduction on Ni–N–C SACs. Using NiN1C3 as a representative model, we show that neighboring carbon atoms intrinsically enable direct CO2 adsorption and activation. Under reducing conditions, operando-generated bridging hydrogen species progressively suppress CO2 adsorption at the Ni center through coupled steric and electronic effects, whereas unhydrogenated carbon atoms remain catalytically competent and emerge as dominant sites for CO2 activation and reduction. This operando hydrogenation induces a potential-dependent transition from transient Ni-assisted CO2 adsorption followed by migration to carbon sites at mildly reducing potentials to direct carbon-site adsorption under strongly reducing conditions. These findings highlight dynamic active-site evolution as an important factor governing electrocatalytic behavior under operating conditions.",
+      "tldr": "Multiscale simulations reveal that under CO₂ electroreduction conditions, operando hydrogenation suppresses CO₂ adsorption at Ni centers in Ni–N–C single-atom catalysts, causing neighboring carbon sites to emerge as the dominant active sites for CO₂ activation and reduction.",
+      "affiliations": [
+        "Huaibei Normal University , , ,",
+        "Nanjing University of Posts and Telecommunications , , ,",
+        "Southeast University , , ,",
+        "Beihang University , , ,"
+      ],
+      "score": 8.1286,
+      "relevance_percentile": 92.82,
+      "score_components": {
+        "top_k": 0.8055,
+        "cluster": 0.8293,
+        "recent": 0.8067
+      },
+      "topics": [
+        "Electrochemistry",
+        "Spectroscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03495"
+    },
+    {
+      "title": "A Self-Regenerative Biomimetic Selenium Redox Protects Single-Atom Catalysts from Radical-Induced Degradation during Oxygen Reduction",
+      "authors": [
+        "Zihao Li",
+        "Yiyang Lei",
+        "Wen Huang",
+        "Fuhua Li",
+        "Jincheng Zhang",
+        "Sung-Fu Hung",
+        "Xiong Zhang",
+        "Xu Zhang",
+        "Zheye Zhang",
+        "Kaiwen Luo",
+        "Zhonghua Xiang",
+        "Yucheng Wang",
+        "Xuning Li",
+        "Hongbin Yang",
+        "Peng Chen",
+        "Bin Liu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c19738",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c19738",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c19738",
+      "code_url": null,
+      "abstract": "Abstract Oxygen reduction reaction (ORR) electrocatalysts are fundamentally limited by oxidative degradation arising from in situ generated hydroxyl radicals (•OH), posing a major obstacle to the practical deployment of platinum-group-metal-free fuel cells. Single transition-metal atom catalysts offer high ORR activity but are particularly susceptible to radical-induced corrosion. Here, we report a self-regenerative biomimetic selenium redox cycle that contributes to the suppression of in situ generated •OH, thereby protecting single-atom ORR catalysts against oxidative degradation. Selenium (Se) is introduced into an atomically dispersed iron–nitrogen–carbon catalyst (Fe–NC) to obtain Fe–NC/Se. Quasi in situ X-ray photoelectron spectroscopy (XPS), together with electron paramagnetic resonance (EPR) measurements, supports a proposed mechanism in which low-valence Se participates in hydroxyl-radical suppression through oxidation to SeOx species, followed by electrochemical reduction to regenerate low-valence Se. This biomimetic antioxidant mechanism efficiently suppresses radical accumulation while maintaining high ORR activity. As a result, Fe–NC/Se exhibits only a 10 mV decrease in half-wave potential after 10,000 accelerated stress cycles in 0.1 M HClO4. When employed as the cathode catalyst in proton exchange membrane fuel cells (PEMFCs), Fe–NC/Se delivers a peak power density of 1144 mW cm–2 under H2/O2 (2.0 bar) while maintaining excellent long-term durability under H2/air operation. Beyond Fe–N–C catalysts, the durability benefits of Se incorporation are also demonstrated in an FePc-based catalyst, highlighting the potential of this biomimetic redox strategy for protecting ORR catalysts against radical-induced degradation.",
+      "tldr": "A self-regenerating biomimetic selenium redox cycle suppresses hydroxyl radicals and protects single-atom Fe–N–C oxygen-reduction catalysts from oxidative degradation, enabling durable fuel-cell performance.",
+      "affiliations": [
+        "Nanyang Technological University , , ,",
+        "Beijing University of Chemical Technology , , ,",
+        "Xiamen University , , ,",
+        "Southwest Jiaotong University , , ,",
+        "City University of Hong Kong , , , ,",
+        "National Yang Ming Chiao Tung University , , ,",
+        "Dalian Institute of Chemical Physics, Chinese Academy of Sciences , , ,",
+        "Suzhou University of Science and Technology , , ,"
+      ],
+      "score": 8.1276,
+      "relevance_percentile": 92.31,
+      "score_components": {
+        "top_k": 0.8046,
+        "cluster": 0.8343,
+        "recent": 0.8007
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c19738"
+    },
+    {
+      "title": "Laser-induced microbubble-mediated self-diffraction from optically trapped MoS2 particles",
+      "authors": [
+        "Muhammad Khalid",
+        "Muhammad Javed Qasim",
+        "Jeeban Bastola",
+        "Shaohua Tao"
+      ],
+      "journal": "Applied Physics Letters",
+      "source": "Crossref",
+      "doi": "10.1063/5.0354732",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1063/5.0354732",
+      "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/5.0354732/21224949/232703_1_5.0354732.pdf",
+      "code_url": null,
+      "abstract": "Spatial self-phase modulation and self-diffraction phenomena in two-dimensional (2D) materials have attracted considerable attention for investigating nonlinear optical responses and wavefront manipulation. Previous studies have mainly attributed diffraction ring formation in 2D material systems to intrinsic nonlinear refractive index modulation. In this Letter, we demonstrate controllable microbubble-mediated self-diffraction generated from optically trapped molybdenum disulfide (MoS2) particles under continuous-wave laser excitation. The strong optical absorption of MoS2 enables localized photothermal conversion, resulting in the formation of a stable vapor microbubble at the particle–water interface. By axially tuning the laser focus, the microbubble-induced phase modulation produces tunable concentric diffraction rings. A theoretical model based on bubble-induced phase modulation and Fresnel wave propagation describes the experimentally observed diffraction characteristics, and this behavior was verified through theoretical and experimental investigations. Our work demonstrates microbubble-mediated self-diffraction, which is not attributed to a nonlinear optical effect or thermal self-diffraction.",
+      "tldr": "The paper shows that continuous-wave laser heating of optically trapped MoS₂ particles creates a stable vapor microbubble whose phase modulation produces tunable concentric self-diffraction rings, a mechanism distinct from intrinsic nonlinear optical or thermal self-diffraction.",
+      "affiliations": [
+        "School of Physics, Central South University 1 , Changsha 410083,",
+        "Hunan Key Laboratory of Nanophotonics and Devices, Central South University 2 , Changsha 410083,"
+      ],
+      "score": 8.0621,
+      "relevance_percentile": 85.64,
+      "score_components": {
+        "top_k": 0.7966,
+        "cluster": 0.8425,
+        "recent": 0.7758
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1063/5.0354732"
+    },
+    {
+      "title": "Intrinsically Disordered Molecular Solids: Origin, Implications and Rectification in Naphthalenediimide Derived Electron Transporters",
+      "authors": [
+        "Jesslyn John P",
+        "Swati Chakraborty",
+        "Shant Chhetri",
+        "Muhammed Sahal O. T",
+        "Pampi Saha",
+        "Ratheesh K. Vijayaraghavan"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03740",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03740",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03740",
+      "code_url": null,
+      "abstract": "Abstract A thorough investigation on how intrinsic molecular disorder in semiconductors, specifically the common electron-transporter N,N′-bis(n-hexyl)naphthalene-1,4,5,8-tetracarboxylicdiimide (C6Br0), disrupts electronic performance due to the conformational flexibility of its hexyl side chains was conducted. This intrinsic flexibility creates a chaotic free-energy landscape where multiple competing polymorphs coexist, leading to structural heterogeneity, trap states, and inconsistent device operation. To rectify this, we introduced core bromination as a strategic enthalpic lock that suppresses molecular vibrations and forces the side chains into a stable, ordered all-trans arrangement. Extensive analysis─ranging from single-crystal X-ray diffraction to thin-film transistor characterization─confirmed that this molecular engineering approach eliminates structural diversity in favor of a homogeneous crystalline phase. Ultimately, the work proves that dynamic polymorphism and structural heterogeneity in molecular semiconductors are not merely processing artifacts to be minimized through empirical optimization, but are, at least in part, addressable through rational molecular design─positioning core halogenation as a promising, generalizable strategy for achieving more structurally deterministic, and therefore more electronically reproducible, organic semiconductor films.",
+      "tldr": "Core bromination of a naphthalenediimide electron transporter suppresses hexyl-chain conformational disorder and polymorphic heterogeneity, yielding structurally homogeneous and electronically reproducible organic semiconductor films and demonstrating that intrinsic molecular disorder can be addressed through rational molecular design.",
+      "affiliations": [
+        "Indian Institute of Science Education and Research, Kolkata , , , Nadia, ,",
+        "Deutsches Elektronen-Synchrotron DESY , Notkestr. 85 , ,"
+      ],
+      "score": 8.0973,
+      "relevance_percentile": 89.74,
+      "score_components": {
+        "top_k": 0.8101,
+        "cluster": 0.8321,
+        "recent": 0.7753
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03740"
+    },
+    {
+      "title": "Reorganizing Hybrid Lattice Leads to Giant Second-Harmonic Generation in a Hybrid Tin Halide",
+      "authors": [
+        "Congcong Chen",
+        "Mingyu Guo",
+        "Huanwei Fu",
+        "Kejun Bu",
+        "Mengke Zhang",
+        "Dong Wang",
+        "Jun Luo",
+        "Hongli Xuan",
+        "Songhao Guo",
+        "Wei-Xiong Zhang",
+        "Xujie Lü",
+        "Lingling Mao"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c22020",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c22020",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c22020",
+      "code_url": null,
+      "abstract": "Abstract Large second-order nonlinear optical responses are commonly pursued through chemical design, often at the cost of increasingly complex structural motifs. Here we show that pressure provides a composition-preserving route to induce giant second-harmonic generation (SHG) in a hybrid tin halide. At approximately 10 GPa, the SHG intensity increases by about 100-fold relative to ambient pressure, corresponding to an estimated response of ∼150 × KDP (Potassium dihydrogen phosphate). In situ Raman spectroscopy, synchrotron powder X-ray diffraction and high-pressure single-crystal X-ray diffraction show that the enhancement develops beyond a pressure-induced phase transition and accompanies structural evolution, including nearly parallel packing of the organic cations and formation of short Cl···π interactions. First-principles calculations further reveal pressure-driven reorganization of the band-edge electronic structure and support the structural origin of the enhanced χ(2). These results establish pressure as a composition-preserving means to amplify nonlinear optical responses and highlight structural reorganization within a polar phase as a means of tuning nonlinear optical responses in hybrid materials.",
+      "tldr": "Applying ~10 GPa to a hybrid tin halide reorganizes its lattice and drives a ~100-fold increase in second-harmonic generation (to ~150× KDP), showing pressure as a composition-preserving route to giant nonlinear optical responses.",
+      "affiliations": [
+        "Southern University of Science and Technology , , ,",
+        "Sun Yat-Sen University , , ,",
+        "Center for High Pressure Science and Technology Advanced Research (HPSTAR) , ,"
+      ],
+      "score": 8.0826,
+      "relevance_percentile": 87.69,
+      "score_components": {
+        "top_k": 0.8044,
+        "cluster": 0.8476,
+        "recent": 0.7588
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c22020"
+    },
+    {
+      "title": "Exciton–plasmon coupling in BNQDs–AgNP hybrids for efficient photoelectrochemical water splitting and photodetector response",
+      "authors": [
+        "Swapnasagar Sahu",
+        "Laxmi Narayan Tripathi"
+      ],
+      "journal": "Applied Physics Letters",
+      "source": "Crossref",
+      "doi": "10.1063/5.0332607",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1063/5.0332607",
+      "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/5.0332607/21224961/233902_1_5.0332607.pdf",
+      "code_url": null,
+      "abstract": "We demonstrate exciton–plasmon interaction in a boron nitride quantum dots (BNQDs)–silver nanoparticle (Ag NP) hybrid for photoresponse and charge-transfer enhancement in photoelectrochemical water-splitting applications. The hybrid shows strong optical absorption, strong quenching, and photoluminescence redshift compared to pristine BNQDs. The near-field effect due to the role of silver as an optical antenna enhances light–matter interactions, and Schottky barriers at the interface of AgNPs and BNQDs promote efficient electron–hole separation. Furthermore, fluorescence lifetime measurements confirmed faster carrier extraction in the hybrid sample S5 (BN:Ag::4:1, particle ratio) with a decay time of 1.03 ns compared with 1.86 ns in bare BNQDs. A higher photocurrent value of 0.0205 μA was observed in the hybrid S1, containing a BN: Ag::41:1 number of particles, and the Rct value of 515 Ω as opposed to 840 Ω for BNQDs. Furthermore, as AgNP content increases, quenching of current and an increase in charge-transfer resistance are observed. Synergistic effects of plasmon-induced optical absorption, hot-electron transfer, efficient exciton–plasmon-coupled charge separation, faster interfacial charge transport, and better surface catalytic activity lead to enhanced photoelectrochemical performance.",
+      "tldr": "BNQD–AgNP hybrids exploit exciton–plasmon coupling, Ag antenna near-field effects, and Schottky-barrier-assisted charge separation to enhance light absorption, carrier extraction, and interfacial transport, thereby improving photoelectrochemical water splitting and photodetector response at optimized BN:Ag ratios.",
+      "affiliations": [
+        "Department of Physics, School of Advanced Sciences, Vellore Institute of Technology, Vellore, Tamil Nadu 632014,"
+      ],
+      "score": 8.0906,
+      "relevance_percentile": 89.23,
+      "score_components": {
+        "top_k": 0.7995,
+        "cluster": 0.8347,
+        "recent": 0.7946
+      },
+      "topics": [
+        "Electrochemistry",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1063/5.0332607"
+    },
+    {
+      "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+      "authors": [
+        "Jianhua Wu",
+        "Ke Xu",
+        "Tiantian Zhang",
+        "Ningning Sun",
+        "Ye Zhao",
+        "Jinhua Du",
+        "Yong Li",
+        "Pei Han",
+        "Liwen Zhang",
+        "Jiaqi Liu",
+        "Houbing Huang"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80776-2",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80776-2",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.0859,
+      "relevance_percentile": 88.21,
+      "score_components": {
+        "top_k": 0.7925,
+        "cluster": 0.8477,
+        "recent": 0.7902
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80776-2"
+    },
+    {
+      "title": "Atomically Dispersed NiO x -Decorated Rh Metallenes for CO-Tolerant Hydrogen Oxidation Electrocatalysis",
+      "authors": [
+        "Yu Qiu",
+        "Qiwen Su",
+        "Zhipeng Feng",
+        "Dongxu Jiao",
+        "Jiandong Wu",
+        "Ming Gong",
+        "Xiao Zhao",
+        "Xin Ge",
+        "Wei Zhang",
+        "Lei Zhang",
+        "David J. Singh",
+        "Jinchang Fan",
+        "Xiaoqiang Cui"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05619",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05619",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c05619",
+      "code_url": null,
+      "abstract": "Abstract Developing hydrogen oxidation reaction (HOR) catalysts with intrinsic CO tolerance is critical for advanced hydrogen fuel cells. Conventional CO mitigation strategies typically rely on increasing the number of surface hydroxyl species to oxidize adsorbed CO. However, their efficiency is fundamentally limited by discontinuous interfacial hydrogen-bond networks that restrict OH– transport. Here, we report atomically dispersed NiOx-decorated Rh metallenes for highly CO-tolerant HORs. The NiOx-Rh metallenes retain 94.4% of their initial limiting current after 4000 s of chronoamperometry operation in H2/1000 ppm of CO, outperforming most reported Rh-based catalysts. In alkaline hydrogen fuel cells, the catalyst delivers a peak power density of 0.75 W cm–2 under H2/100 ppm of CO-air conditions. In situ spectroscopy and theoretical calculations reveal that NiOx modulates the local electronic structure of Rh metallenes, enhancing their electrophilicity and reinforcing hydrogen-bond networks at the metal/oxide interface. This effect facilitates OH– diffusion and accelerates CO oxidation, thereby preserving the HOR kinetics under CO exposure.",
+      "tldr": "Atomically dispersed NiOₓ-decorated Rh metallenes achieve highly CO-tolerant hydrogen oxidation by strengthening interfacial hydrogen-bond networks and OH⁻ diffusion to accelerate CO oxidation while preserving HOR kinetics.",
+      "affiliations": [
+        "Jilin University , , 2699 Qianjin Street , ,",
+        "University of Missouri , , , ,"
+      ],
+      "score": 8.1145,
+      "relevance_percentile": 91.79,
+      "score_components": {
+        "top_k": 0.8017,
+        "cluster": 0.8324,
+        "recent": 0.8044
+      },
+      "topics": [
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c05619"
+    },
+    {
+      "title": "Gate adjustable MoTe2/Bi2Te3 heterojunction photodetectors",
+      "authors": [
+        "Wenyu Lei",
+        "Baolin Zhao",
+        "Jin Xie",
+        "Jie Yang",
+        "Minyan Liu",
+        "Xiaokun Wen",
+        "Wenfeng Zhang"
+      ],
+      "journal": "Applied Physics Letters",
+      "source": "Crossref",
+      "doi": "10.1063/5.0355706",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1063/5.0355706",
+      "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/5.0355706/21224813/232106_1_5.0355706.pdf",
+      "code_url": null,
+      "abstract": "van der Waals heterojunctions based on two-dimensional (2D) materials have attracted tremendous attention for their potential applications in optoelectronic devices. Herein, we demonstrated a self-driven photodetector device based on MoTe2/Bi2Te3 van der Waals heterojunction. Through electrostatic gating, the MoTe2/Bi2Te3 heterojunction can be dynamically tuned from a P–n to N–n junction, and under zero bias with 900 nm light illumination, the photocurrent transition changes from negative to positive with the corresponding responsivity (R) and specific detectivity (D*) varying from 0.018 to 0.41 A W−1 and from 2.24 × 1011 to 1.08 × 1012 Jones, respectively. Furthermore, the MoTe2/Bi2Te3 heterojunction photodetector exhibits an ultrafast response speed of 24 ns and a high dynamic response bandwidth over 2 MHz. Our investigation enhances the understanding of 2D heterojunctions for designing gate-tunable devices and reveals promising potentials of MoTe2/Bi2Te3 heterojunction in future optoelectronic applications.",
+      "tldr": "A gate-tunable MoTe₂/Bi₂Te₃ van der Waals heterojunction photodetector switches from P–n to N–n behavior under electrostatic gating, enabling zero-bias 900 nm detection with sign-switchable photocurrent, responsivity up to 0.41 A W⁻¹, detectivity up to 1.08 × 10¹² Jones, and an ultrafast 24 ns response over 2 MHz bandwidth.",
+      "affiliations": [
+        "Institute of Electronic Engineering, China Academy of Engineering Physics 1 , Mianyang 621900, Sichuan,",
+        "State Key Laboratory of Material Processing and Die and Mould Technology, School of Materials Science and Engineering, Huazhong University of Science and Technology 2 , Wuhan 430074,"
+      ],
+      "score": 8.0725,
+      "relevance_percentile": 86.67,
+      "score_components": {
+        "top_k": 0.8149,
+        "cluster": 0.84,
+        "recent": 0.739
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1063/5.0355706"
+    },
+    {
+      "title": "Cleavage-Dependent Spectral Weight Constrains Bulk Charge-Order Interpretations in EuAl4",
+      "authors": [
+        "Hao Liu",
+        "Bo Chen",
+        "Chen Zhang",
+        "Qi-Yi Wu",
+        "Sheng-Tao Cui",
+        "Zhe Sun",
+        "Zhong-Tuo Fu",
+        "Ying Zhou",
+        "Yang Luo",
+        "Jun Liu",
+        "Yu-Xia Duan",
+        "Jian-Qiao Meng"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03816",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03816",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03816",
+      "code_url": null,
+      "abstract": "Abstract Surface reconstruction complicates the identification of bulk charge-order signatures in EuAl4. Here we combine photon-energy- and temperature-dependent angle-resolved photoemission spectroscopy with bulk and surface calculations to constrain their interpretation. A surface cleaved at 160 K retains predominantly bulk-like dispersions after cooling to 10 K, whereas low-temperature-cleaved surfaces exhibit additional near-Fermi-level electron pockets, replica-like contours, and an electron-like δ band with a minimum near −0.58 eV. The δ feature is observed at multiple photon energies and on independently prepared surfaces and becomes progressively less discernible during warming. Neither the bulk reference nor the ideal 1 × 1 Eu- or Al-terminated surface calculations contain a corresponding branch before folding. A kinematically folded 2 × 1 surface-state spectrum contains an electron-like branch at a comparable binding energy, making reconstruction-induced folding a plausible, but not uniquely established, origin. Cooling the high-temperature-cleaved surface through the bulk charge-density-wave transition does not reproduce the low-temperature-cleaved spectrum. These observations favor a preparation-dependent surface contribution and constrain assignments of the prominent additional spectral weight solely to bulk charge order.",
+      "tldr": "Low-temperature cleavage of EuAl₄ produces preparation-dependent surface spectral features, indicating that the extra near-Fermi spectral weight cannot be attributed solely to bulk charge order.",
+      "affiliations": [
+        "Central South University , , , ,",
+        "University of Science and Technology of China , , , ,"
+      ],
+      "score": 8.0511,
+      "relevance_percentile": 83.59,
+      "score_components": {
+        "top_k": 0.798,
+        "cluster": 0.8372,
+        "recent": 0.7748
+      },
+      "topics": [
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03816"
+    },
+    {
+      "title": "Precise Synthesis of Medium-Range Ordered Intermetallic Single-Atom Alloy for Practical Water Electrolysis",
+      "authors": [
+        "Lin He",
+        "Longyu Qiu",
+        "Menggang Li",
+        "Xue Ren",
+        "Guanghui Han",
+        "Shuo Geng",
+        "Fenyang Tian",
+        "Fengyu Wu",
+        "Fangxu Lin",
+        "Jie Sheng",
+        "Weiwei Yang",
+        "Yongsheng Yu",
+        "Shaojun Guo"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c17586",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c17586",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c17586",
+      "code_url": null,
+      "abstract": "Abstract Advancing the deployment of long-range ordered intermetallic structures in single-atom alloys (SAAs) holds significant promise for sustainable energy electrocatalysis, yet challenges remain in the precise synthesis of such architectures on practical nanocatalysts. Herein, we report a one-pot kinetically controlled synthesis for constructing an Ir1–Pd SAA catalyst featuring an unconventional medium-range ordered intermetallic (MROI) structure for efficiently boosting hydrogen evolution reaction (HER). The successful synthesis of Ir1–Pd SAA nanosheets stems from strategically manipulating the reduction and diffusion kinetics of Ir metal via precisely adjusting its diffusion concentration gradient on the Pd nanosheet surface. In this structure, periodically arranged single-atom promoters enable electronic modulation for greatly enhancing specific reactivity. The optimal Ir1–Pd MROI SAA nanosheets deliver a significantly low HER overpotential of 7.3 mV at 10 mA cm–2 in neutral electrolyte, along with impressive runnability in the actual pure-water-fed anion-exchange-membrane water electrolysis (AEMWE), achieving a hydrogen generation current density of 3.0 A cm–2 at 1.89 V, and enabling stable operation for over 2100 h at 500 mA cm–2 as well as for another 1900 h at 2.0 A cm–2, being among the best-performing reported state-of-the-art neutral HER catalysts. Mechanism investigations and theoretical calculations reveal that the medium-range ordered Ir single-atom promoters not only optimize the interfacial water organization to facilitate dissociation but also revitalize the Pd matrix to synergistically decouple water dissociation and hydrogen evolution, thereby accelerating HER kinetics.",
+      "tldr": "A one-pot kinetically controlled synthesis creates medium-range ordered intermetallic Ir₁–Pd single-atom alloy nanosheets that enable ultralow neutral hydrogen evolution overpotential and highly durable pure-water AEM water electrolysis by optimizing interfacial water and synergistically decoupling water dissociation from hydrogen evolution.",
+      "affiliations": [
+        "Harbin Institute of Technology , , ,",
+        "Peking University , , ,",
+        "Guizhou University , , ,"
+      ],
+      "score": 8.098,
+      "relevance_percentile": 90.26,
+      "score_components": {
+        "top_k": 0.7983,
+        "cluster": 0.842,
+        "recent": 0.7901
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c17586"
+    },
+    {
+      "title": "Electron Transfer Occurs with Multiple Rates in Strongly Coupled Systems: An Atomistic Simulation of the Creutz–Taube Ion in Solution",
+      "authors": [
+        "Adam Šrut",
+        "Vera Krewald"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c12405",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/jacs.6c12405",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c12405",
+      "code_url": null,
+      "abstract": "Abstract Electron transfer between strongly coupled redox centers has posed several challenges for decades, including the relative time scales of spectroscopic measurements and the electron transfer event itself, and the interplay of a mixed-valent solute and its solvation shell regarding the degree of electronic (de)localization. Using multiscale atomistic simulations of the most prominent example of a strongly coupled mixed-valent transition metal complex, the Creutz–Taube ion, (μ-pyrazine)[Ru(NH3)5]25+, we provide an independent perspective on the roles that intramolecular vibrations and solvent motion play on its electronic structure and electron transfer events. To analyze the explicitly solvated system in atomistic detail, we developed a new methodology that yields a spectrum of electron transfer rates (which can be understood as the frequencies of specific electron transfer events) as a Fourier transform of the cross-correlation function of the spin populations at the redox centers. Surprisingly, the analysis reveals that multiple electron transfer mechanisms are operative, and that solute vibrations and solvent reorganization act independently to drive electron transfer. The methodology presented herein is general and transferrable to other strongly coupled electron transfer systems.",
+      "tldr": "Atomistic simulations of the Creutz–Taube ion in solution show that strongly coupled electron transfer occurs through multiple rates/mechanisms, with solute vibrations and solvent reorganization independently driving electron transfer.",
+      "affiliations": [
+        "Technical University of Darmstadt , , Peter-Grünberg-Straße 4 , ,"
+      ],
+      "score": 8.0623,
+      "relevance_percentile": 86.15,
+      "score_components": {
+        "top_k": 0.7996,
+        "cluster": 0.8198,
+        "recent": 0.8025
+      },
+      "topics": [
+        "Electrochemistry",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c12405"
+    },
+    {
+      "title": "Memristors based on strained CuInP2S6 ferroionic nanoscale junctions",
+      "authors": [
+        "Zishun Li",
+        "Kanghao Xie",
+        "Jiaqi Wang",
+        "Lin Liu",
+        "Yiheng Tang",
+        "Lanxin Xu",
+        "Minghao An",
+        "Haoting Ying",
+        "Zheng Liu",
+        "Chengchen Guo",
+        "Xiaorui Zheng"
+      ],
+      "journal": "Nature Electronics",
+      "source": "Crossref",
+      "doi": "10.1038/s41928-026-01745-7",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1038/s41928-026-01745-7",
+      "pdf_url": "https://www.nature.com/articles/s41928-026-01745-7.pdf",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.058,
+      "relevance_percentile": 84.1,
+      "score_components": {
+        "top_k": 0.8097,
+        "cluster": 0.8328,
+        "recent": 0.7556
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41928-026-01745-7"
+    },
+    {
+      "title": "Fundamental Insights into Inter-Site Distance Effects in Single–Atom Catalysis",
+      "authors": [
+        "Matteo Spotti",
+        "Giovanni Di Liberto",
+        "Gianfranco Pacchioni"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c18106",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1021/jacs.6c18106",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c18106",
+      "code_url": null,
+      "abstract": "Abstract The existence of long–range interactions between single-atom catalytic sites and their influence on activity remains a matter of debate. Here, we investigate this issue by means of density functional theory (DFT) calculations with realistic atomistic models of Fe atoms embedded in N–doped graphene (Fe@N–Gr), using as a reference the experimental study of Jin et al. [Nat. Catal. 4, 615 (2021)], where oxygen reduction reaction (ORR) activity was correlated with Fe loading and Fe–Fe separations spanning 0.5–7.8 nm. We systematically evaluate the dependence of catalytic properties on the distance between Fe sites by considering ORR intermediates and we extend to those of hydrogen evolution reaction (HER) and CO2 reduction reaction (CO2RR). Independent of the computational setup, adsorption free energies, Fe magnetic moments, and net atomic charges become essentially invariant with Fe–Fe separation for distances exceeding approximately 0.5 nm, demonstrating the absence of direct long-range electronic or electrostatic interactions between isolated active sites. These results support the fundamental concept of single-atom catalysis, namely that individual catalytic centers operate independently unless brought into close proximity, where dual-atom catalyst behavior emerges. Reanalysis of the experimental polarization curves reported by Jin et al. further shows that the observed increase in ORR activity with Fe loading can be rationalized by the higher density of catalytically equivalent active sites, without invoking intrinsic inter-site distance effect. More complex cooperative phenomena involving structural dynamics, solvent mediated communication, interfacial electric field or adsorbate effects, rather than direct electronic coupling, may be responsible for residual distance-dependent behavior not included in the present model.",
+      "tldr": "A DFT study of Fe single-atom catalysts in N-doped graphene finds that catalytic properties are essentially independent of Fe–Fe distance beyond ~0.5 nm, supporting independent single-site behavior and explaining apparent loading-dependent ORR activity by a higher density of equivalent active sites rather than long-range inter-site effects.",
+      "affiliations": [
+        "Università di Milano–Bicocca , , via R. Cozzi 55 , ,"
+      ],
+      "score": 8.1077,
+      "relevance_percentile": 91.28,
+      "score_components": {
+        "top_k": 0.8105,
+        "cluster": 0.8192,
+        "recent": 0.7988
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c18106"
+    },
+    {
+      "title": "Toward a Spin‐Magnetic Genome in Water Oxidation Catalysis: A Review",
+      "authors": [
+        "Krishnendu Roy",
+        "Horst‐Günter Rubahn",
+        "Mirabbos Hojamberdiev"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71922",
+      "arxiv_id": null,
+      "published_at": "2026-12-10",
+      "article_url": "https://doi.org/10.1002/aenm.71922",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71922",
+      "code_url": null,
+      "abstract": "ABSTRACT The oxygen evolution reaction (OER) is the kinetic bottleneck in electrochemical (EC) and photoelectrochemical (PEC) water splitting, posing an obstacle to the realization of a hydrogen economy. Emerging evidence demonstrates that spin polarization, magnetic ordering, and external magnetic fields can influence OER through the spin‐selective formation of triplet oxygen. Although research on spin‐ and magnetism‐mediated OER has expanded rapidly, most studies have focused on enhancing catalytic performance, while the underlying physicochemical mechanisms remain insufficiently understood. Furthermore, the absence of standardized experimental protocols has limited reproducibility and hindered comparisons across different studies. This review provides an overview of advances in spin‐dependent EC/PEC‐OER, encompassing fundamental principles, theoretical frameworks, and experimental progress in magnetic catalysts, external magnetic fields, spin polarization, and spin‐magnetism synergistic effects. Particular emphasis is placed on catalyst design and modulation strategies, characterization techniques, newly proposed spin‐related activity descriptors, and critical experimental protocols required for reliable evaluation and comparison. Finally, future perspectives are discussed, including operando spin‐resolved characterization, altermagnetic materials, data‐driven catalyst discovery, and artificial intelligence‐assisted materials design. By integrating existing knowledge with emerging concepts, this review provides a unified framework for understanding spin‐dependent water oxidation. It offers guidance for the rational design of next‐generation catalysts for efficient solar‐driven water splitting.",
+      "tldr": "This review summarizes how spin polarization, magnetic ordering, and external magnetic fields influence electrochemical and photoelectrochemical oxygen evolution, covering mechanisms, catalyst design strategies, characterization, standardized protocols, and future directions toward efficient water splitting.",
+      "affiliations": [
+        "Mads Clausen Institute University of Southern Denmark Sønderborg Denmark"
+      ],
+      "score": 8.0735,
+      "relevance_percentile": 87.18,
+      "score_components": {
+        "top_k": 0.8015,
+        "cluster": 0.8251,
+        "recent": 0.7953
+      },
+      "topics": [
+        "Electrochemistry",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-13",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/aenm.71922"
+    }
+  ]
+}
