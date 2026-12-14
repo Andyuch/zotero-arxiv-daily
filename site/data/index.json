@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-13T00:00:13.968237+00:00",
-  "paper_count": 2087,
+  "generated_at": "2026-12-14T00:00:15.196929+00:00",
+  "paper_count": 2117,
   "days": [
+    {
+      "date": "2026-12-14",
+      "count": 30
+    },
     {
       "date": "2026-12-13",
       "count": 30
@@ -335,6 +339,1559 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "Interfacial Polarization Enhanced Ultrafast Carrier Relaxation in Plasmonic Au/GaN Heterojunctions: Ab Initio Nonadiabatic Molecular Dynamics",
+      "authors": [
+        "Yingjie Li",
+        "Zheng Wei",
+        "Yan Cui",
+        "Haiying Zheng",
+        "Yao Liang",
+        "Qi’an Chen",
+        "Xiang Liu",
+        "Teng-Fei Lu",
+        "Zhihua Zhang"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03687",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03687",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03687",
+      "code_url": null,
+      "abstract": "Abstract Plasmon-induced charge dynamics is particularly important for nanoscale energy conversion and optoelectronic applications. However, their practical applications are largely dictated by the efficiency of hot carrier transfer and collection. Using time-dependent density functional theory (TDDFT) and ab initio nonadiabatic molecular dynamics (NAMD), we demonstrate the relationship between photoexcited hot-carrier relaxation and interfacial polarization in GaN/Au. The results show that the interfacial polarization effect induced by polarity reversal results in markedly faster carrier relaxation in the N-polar system than in the Ga-polar system. Compared with the Ga-polar system, the shorter interfacial distance in the N-polar system exhibits stronger interfacial interactions, thereby enhancing the wave function coupling across the GaN/Au interface, resulting in a reduced Schottky barrier height, which enables more carriers with energies above the Schottky barrier to be injected. The N-polar system introduces higher-frequency phonon modes and strengthens nonadiabatic coupling, thereby accelerating hot carrier relaxation. Our results reveal the regulatory role of interfacial polarization in carrier dynamics and provide guidance for the functional design of plasmonic optoelectronic devices.",
+      "tldr": "Ab initio nonadiabatic molecular dynamics reveals that interfacial polarization in N-polar GaN/Au heterojunctions accelerates hot-carrier relaxation compared with Ga-polar systems by strengthening interfacial coupling, lowering the Schottky barrier, and enhancing nonadiabatic phonon coupling.",
+      "affiliations": [
+        "Dalian Jiaotong University , , , ,"
+      ],
+      "score": 8.3744,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8382,
+        "cluster": 0.8731,
+        "recent": 0.7819
+      },
+      "topics": [
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03687",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
+      "authors": [
+        "Chao He",
+        "Wenxiu He",
+        "Fanyan Zeng",
+        "Zijun Xiao",
+        "Lujia Zhang",
+        "Meilan Xie",
+        "Zhen Hong",
+        "Dui Ma",
+        "Shenglian Luo"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71950",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1002/aenm.71950",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71950",
+      "code_url": null,
+      "abstract": "ABSTRACT To tackle the shuttle effect and sluggish conversion kinetics of lithium polysulfides (LiPSs) in lithium‐sulfur batteries, we propose a crystal‐facet‐induced spin rearrangement strategy using an iron‐based oxide heterojunction embedded in N‐doped hollow carbon spheres (Fe 3 O 4 /Co 3 O 4 @NC) as a functional separator. The Fe 3 O 4 (400)/Co 3 O 4 (400) facet pair creates a pronounced work function difference and drives directional electron transfer from Fe to Co, establishing a built‐in electric field. This charge reconstruction moderates the high‐spin state of Fe octahedral (Oh) sites and induces a low‐to‐high spin transition at Co(Oh) sites, forming spin‐matched Fe‐Co dual active centers. Such spin rearrangement lowers the barriers for Li 2 S 2 decomposition, Li 2 S dissociation, and Li + diffusion, thus accelerating solid‐liquid‐solid bidirectional conversion. The heterointerface combines moderate LiPS adsorption at Fe sites with spin‐regulated catalysis at Co sites, helping optimize adsorption, catalysis, and desorption. The modified separator delivers a high capacity of 753 mAh g −1 at 5C, and retains only 0.023% decay per cycle over 1000 cycles, while achieving 4.9 mAh cm −2 areal capacity under high sulfur loading and lean electrolyte. This work provides insight into how crystal‐facet induction and spin regulation at heterojunctions catalyze bidirectional LiPS conversion and offers guidance for advanced separator design.",
+      "tldr": "A Fe₃O₄(400)/Co₃O₄(400) heterojunction separator induces spin rearrangement to form spin-matched Fe–Co dual active centers, accelerating bidirectional polysulfide conversion and enabling high-rate, long-cycle lithium–sulfur batteries.",
+      "affiliations": [
+        "Key Laboratory of Jiangxi Province For Persistent Pollutants Control and Resources Recycle College of Environmental and Chemical Engineering Nanchang Hangkong University Nanchang Jiangxi People's Republic of China",
+        "School of Materials Science and Engineering Nanchang Hangkong University Nanchang Jiangxi People's Republic of China",
+        "School of Power and Energy Nanchang Hangkong University Nanchang Jiangxi People's Republic of China",
+        "College of Environmental Science and Engineering Hunan University Changsha Hunan People's Republic of China"
+      ],
+      "score": 8.287,
+      "relevance_percentile": 97.56,
+      "score_components": {
+        "top_k": 0.8158,
+        "cluster": 0.8611,
+        "recent": 0.8123
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/aenm.71950",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "authors": [
+        "Yeongyu Kim",
+        "Seungbum Hong"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79757-2",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79757-2",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.2609,
+      "relevance_percentile": 95.12,
+      "score_components": {
+        "top_k": 0.8224,
+        "cluster": 0.8491,
+        "recent": 0.8008
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79757-2",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Physics-Constrained Reconstruction of Cell-Associated Interfacial Responses from Wide-Field NV Measurements",
+      "authors": [
+        "Xiaojiang Wang",
+        "Xin Li",
+        "Wanshan Shen",
+        "Zhitong Yin",
+        "Wen Yuan Hao",
+        "Huan Fei Wen",
+        "Zhong Hao Li",
+        "Hao Guo",
+        "Zongmin Ma",
+        "Jun Tang",
+        "Jun Liu"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02701",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02701",
+      "pdf_url": "https://pubs.acs.org/apchd5/article-pdf/doi/10.1021/acsphotonics.6c02701/69492910/acsphotonics.6c02701.pdf",
+      "code_url": null,
+      "abstract": "Abstract Reconstructing interfacial thermal fields from wide-field nitrogen-vacancy (NV) measurements remains challenging because of optical diffraction, heat diffusion, and measurement noise. In this work, NV resonance shifts are converted into temperature-equivalent response maps using an experimental temperature calibration. We introduce a field diffusion decoupling model (FDDM), which performs regularized inversion under the physical constraints of Fourier heat conduction to estimate a model-consistent spatial response on the diamond side of the cell–diamond interface. The system achieves a continuous-wave electron spin resonance (CW-ESR) noise-equivalent temperature sensitivity of 10.19 mK·Hz−1/2. In live-cell measurements, the framework yields an effective model-reconstructed feature width of 269.8 nm, with a 95% confidence interval of 243.8–295.8 nm, under the defined FDDM assumptions. In live HeLa cells, the reconstructed maps display heterogeneous spatial responses near filopodial regions. Baicalein-induced filopodial collapse coincides with a lower mean reconstructed response and reduced spatial heterogeneity, suggesting an association between cellular morphology and the cell-associated interfacial response under the specified experimental conditions. This work provides a physics-constrained quantum sensing route to estimate spatial thermal details blurred by heat diffusion, enabling submicron interfacial thermal profiling of live cells without improving the fundamental optical diffraction limit.",
+      "tldr": "The authors introduce a physics-constrained field diffusion decoupling model that inverts wide-field NV temperature measurements under Fourier heat-conduction constraints to reconstruct submicron cell–diamond interfacial thermal responses in live cells, revealing heterogeneous filopodial-associated signals without improving the optical diffraction limit.",
+      "affiliations": [
+        "North University of China , , ,",
+        "North University of China , , , ,"
+      ],
+      "score": 8.1727,
+      "relevance_percentile": 92.68,
+      "score_components": {
+        "top_k": 0.8052,
+        "cluster": 0.8526,
+        "recent": 0.7945
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c02701",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Time-Domain Control of Nucleation and Crystal Growth for Perovskite Photovoltaics",
+      "authors": [
+        "Xin Zhao",
+        "Tengfei Pan",
+        "Mengnan Zuo",
+        "Zhipeng Lu",
+        "Shijing Qian",
+        "Biyun Ren",
+        "Kaiyu Wang",
+        "Wangbo Xu",
+        "Wenhui Chen",
+        "Yuncong Wang",
+        "Jianfei Hu",
+        "Lingfeng Chao",
+        "Yonghua Chen"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c02980",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c02980",
+      "pdf_url": "https://pubs.acs.org/aelccp/article-pdf/doi/10.1021/acsenergylett.6c02980/69492830/nz-2026-02980t.pdf",
+      "code_url": null,
+      "abstract": "Abstract Controlling nucleation and crystal growth is central to perovskite film formation, but the two stages remain difficult to regulate separately during solvent removal. Here, we develop a vacuum-assisted time-domain non-equilibrium crystallization (TDC) strategy that programs solvent extraction through a pressure−time profile. Rapid initial extraction induces burst nucleation under high supersaturation, followed by moderated extraction to enable controlled crystal growth. This asymmetric crystallization pathway improves film quality and extends the average photoluminescence lifetime to 8.05 μs. The resulting inverted perovskite solar cells achieve a champion PCE of 26.87%, with uniform film deposition over 5 × 5 cm2 substrates and a 23.48% efficient for mini-module (12.6 cm2 active area). The devices retain 91.6% of their initial efficiency after 1000 h of continuous one-sun MPP tracking. This work establishes pressure-time programming of solvent extraction as a scalable strategy for high performance and durable perovskite photovoltaics.",
+      "tldr": "A vacuum-assisted time-domain crystallization strategy uses a programmed pressure–time profile to separate burst nucleation from controlled crystal growth, enabling high-quality perovskite films with a 26.87% champion PCE, scalable mini-modules, and improved stability.",
+      "affiliations": [
+        "Nanjing Tech University (Nanjing Tech) , , ,"
+      ],
+      "score": 8.0898,
+      "relevance_percentile": 90.24,
+      "score_components": {
+        "top_k": 0.8205,
+        "cluster": 0.8135,
+        "recent": 0.7733
+      },
+      "topics": [
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsenergylett.6c02980",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Topology-Optimized Silicon Nitride Couplers for Enhanced Spontaneous Emission from Single-Layer hBN Emitters: A Scalable Platform for On-Chip Single-Photon Sources",
+      "authors": [
+        "Jenny P. Romero-Castro",
+        "Matteo Mazzola",
+        "Tingting Zhai",
+        "Victor A. Verdugo-Gutiérrez",
+        "Karina Garay-Palmett",
+        "Liudmila Trotsiuk",
+        "Anne-Laure Baudrion",
+        "Rafael Salas-Montiel"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c01939",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c01939",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c01939",
+      "code_url": null,
+      "abstract": "Abstract We experimentally demonstrate a fabrication-compatible platform for enhanced spontaneous emission from hexagonal boron nitride (hBN) emitters integrated with topology-optimized silicon nitride photonic couplers. Using adjoint-based topology optimization, we designed structures to maximize coupling into the fundamental TE mode of an output waveguide (simulated β-factor of 74%) and enhance the radiative decay rate (experimental Purcell factor up to 3.2 at 638 nm). The devices were fabricated via electron-beam lithography and reactive ion etching, followed by the transfer of a CVD-grown hBN monolayer containing fluorescent defects. Fluorescence lifetime imaging microscopy revealed a 3-fold reduction in emitter lifetimes over the optimized couplers compared to a nonoptimized reference, confirming local density of states engineering. While this work focuses on ensemble-averaged emission enhancement as a precursor to single-photon source integration, the inclusion of an output waveguide enables routing of emitted light for future on-chip quantum photonic integrated circuits. These results combine high simulated coupling efficiency with experimental emission enhancement, demonstrating a versatile and scalable platform for integrating solid-state emitters into photonic circuits.",
+      "tldr": "Researchers demonstrate a scalable, fabrication-compatible platform using topology-optimized silicon nitride couplers to enhance spontaneous emission from monolayer hBN emitters, achieving up to 3.2 Purcell factor and 3-fold lifetime reduction for future on-chip single-photon sources.",
+      "affiliations": [
+        "Université de Technologie de Troyes , , ,",
+        "European University of Technology , , , ,",
+        "Centro de Investigación Científica y de Educación Superior de Ensenada—CICESE , , ,"
+      ],
+      "score": 8.0141,
+      "relevance_percentile": 87.8,
+      "score_components": {
+        "top_k": 0.8055,
+        "cluster": 0.8403,
+        "recent": 0.7328
+      },
+      "topics": [
+        "Battery",
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c01939",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Fast and robust memristive cell based on 2D materials for energy-efficient in-memory computing",
+      "authors": [
+        "Yuwan Hong",
+        "Yanming Liu",
+        "Ruoyu Zhao",
+        "Zijun Wang",
+        "Zhongyuan Pang",
+        "Zhibin Wang",
+        "Yuyang Peng",
+        "Peigen Zhang",
+        "Yizhe Guo",
+        "Anhan Liu",
+        "Ao Tian",
+        "Songang Peng",
+        "Hao Guo",
+        "Tian-Ling Ren",
+        "He Tian"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79879-7",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79879-7",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.9481,
+      "relevance_percentile": 85.37,
+      "score_components": {
+        "top_k": 0.7943,
+        "cluster": 0.8217,
+        "recent": 0.7557
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79879-7",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Ga−Cu Interfaces Tune Oxygenated C2-Intermediate Stabilization for Selective C2+ Formation in CO2 Electroreduction",
+      "authors": [
+        "Huan Liu",
+        "Chenghan Yang",
+        "Tong Bian",
+        "Huijun Yu",
+        "Yuming Zhou",
+        "Yiwei Zhang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c18422",
+      "arxiv_id": null,
+      "published_at": "2026-12-14",
+      "article_url": "https://doi.org/10.1021/acsami.6c18422",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c18422/69492821/am-2026-18422f.pdf",
+      "code_url": null,
+      "abstract": "Abstract Steering C2+ hydrocarbon selectivity in electrochemical CO2 reduction (CO2RR) requires coordinated regulation of C−C coupling and oxygenated C2-intermediate stabilization. Here, we report a Ga-modulated Cu2O catalyst in which Ga−Cu interfacial structures correlate with oxygenated C2-intermediate stabilization and enhanced C2+ formation. Moderate Ga incorporation is associated with greater retention of Cu2O sites and the formation of a balanced Ga−Cu interfacial environment. The optimized Ga0.05−Cu2O catalyst delivers a C2+ Faradaic efficiency of 86.0% at −0.6 V vs RHE and sustains C2+ production over 240 h of flow-cell electrolysis. In contrast, excessive Ga loading induces Ga2O3 segregation, disturbs the balanced Ga−Cu interfacial environment, and shifts the reaction toward CH4-dominated C1 products. Operando spectroscopy and density functional theory calculations support an interfacial model in which Ga sites favor O-end anchoring of oxygenated C2 intermediates while adjacent Cu sites retain C-end binding. These results reveal how composition-dependent Ga−Cu interfacial environments correlate with intermediate binding and product selectivity, providing a framework for regulating multicarbon formation on Cu-based CO2RR catalysts.",
+      "tldr": "Moderate Ga incorporation into Cu₂O creates balanced Ga–Cu interfaces that stabilize oxygenated C₂ intermediates via Ga O-end and Cu C-end binding, enabling 86% C₂₊ Faradaic efficiency at −0.6 V vs RHE with 240 h stability, whereas excess Ga segregates Ga₂O₃ and shifts selectivity toward CH₄.",
+      "affiliations": [
+        "Southeast University , , ,",
+        "Chongqing Academy of Science and Technology , ,"
+      ],
+      "score": 7.931,
+      "relevance_percentile": 82.93,
+      "score_components": {
+        "top_k": 0.7835,
+        "cluster": 0.8181,
+        "recent": 0.7797
+      },
+      "topics": [
+        "Electrochemistry",
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c18422",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces",
+      "authors": [
+        "Ting Ma",
+        "Haiming Qiu",
+        "Xianjin Liu",
+        "Qiwen Bao",
+        "Derui Zeng",
+        "Shuji Mo",
+        "Yongkang Dong",
+        "Xuejin Li",
+        "Jun-Jun Xiao",
+        "Jiajun Tian"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80140-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80140-4",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.91,
+      "relevance_percentile": 80.49,
+      "score_components": {
+        "top_k": 0.7755,
+        "cluster": 0.8349,
+        "recent": 0.7638
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80140-4",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Seeing through randomness with topological light",
+      "authors": [
+        "Cade Peters",
+        "Kelsey Everts",
+        "Tatjana Kleine",
+        "Pedro Ornelas",
+        "Andrew Forbes"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79755-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79755-4",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.8869,
+      "relevance_percentile": 78.05,
+      "score_components": {
+        "top_k": 0.7764,
+        "cluster": 0.8311,
+        "recent": 0.7558
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79755-4",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Coupling Reactive Hydrogen Supply with Nitrate Hydrogenation in a Bimetallic Metal−Organic Framework",
+      "authors": [
+        "Jiangkun Guo",
+        "Wenjie Zhang",
+        "Xiaohui Liu",
+        "Dawei Yang",
+        "Haiyang Yu",
+        "Xia Liang",
+        "Jingru Feng",
+        "Jingzhou Wang",
+        "Guosheng Wang",
+        "Wenyue Lin",
+        "Siyu Li",
+        "Nian Liu",
+        "Can Xue",
+        "Zuzeng Qin",
+        "Xiantai Zhou"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c20460",
+      "arxiv_id": null,
+      "published_at": "2026-12-14",
+      "article_url": "https://doi.org/10.1021/acsami.6c20460",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c20460/69493001/am-2026-20460n.pdf",
+      "code_url": null,
+      "abstract": "Abstract Efficient electrochemical nitrate reduction to ammonia (NO3RR) requires coupling nitrate activation with active hydrogen (*H) supply, functions that are difficult to integrate at a single catalytic site. Herein, a bimetallic copper-cobalt metal-organic framework (CuCo-MOF) was constructed using mixed nitrogen/oxygen-donor ligands to spatially differentiate Cu and Co centers while enabling ligand-mediated electronic communication. Co incorporation induces electronic redistribution that enriches the Cu centers, while Co-associated sites exhibit more favorable *H adsorption thermodynamics. CuCo-MOF delivers an NH3 production rate of 663.8 ± 31.0 μmol h−1 cm−2 with a Faradaic efficiency (FE) of 97.6 ± 2.5% at −0.7 V versus the reversible hydrogen electrode (RHE). Under continuous-flow conditions, it achieves approximately 85% nitrate conversion and over 95% NH3 selectivity. Combined electrochemical impedance analysis, spin-trapping electron paramagnetic resonance (EPR), H2O/D2O kinetic isotope effect (KIE) measurements, and in situ attenuated total reflectance Fourier-transform infrared (ATR-FTIR) spectroscopy support a bifunctional mechanism that couples Co-associated *H supply with Cu-mediated hydrogenation of nitrate-derived intermediates. Density functional theory (DFT) calculations further reveal a substantially more favorable *H adsorption free energy at Co sites (0.26 eV) than at Cu sites (1.12 eV), together with distinct nitrate-reduction energetics at the two metal centers. This work establishes ligand-mediated electronic communication as a strategy for coupling hydrogen supply and substrate hydrogenation at spatially differentiated metal sites, offering a design principle for multistep electrocatalysis.",
+      "tldr": "A ligand-mediated bimetallic CuCo-MOF spatially separates Co sites for active hydrogen (*H) supply from Cu sites for nitrate hydrogenation, enabling efficient electrochemical nitrate-to-ammonia conversion with a high NH3 rate of 663.8 μmol h−1 cm−2 and 97.6% Faradaic efficiency.",
+      "affiliations": [
+        "Guangxi University , , ,",
+        "Sun Yat-sen University , , ,"
+      ],
+      "score": 7.8635,
+      "relevance_percentile": 75.61,
+      "score_components": {
+        "top_k": 0.776,
+        "cluster": 0.8124,
+        "recent": 0.7732
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c20460",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Structure−Property Relationship of Guest-Regulated Phonon Transport in Hydroquinone Clathrates",
+      "authors": [
+        "Kaibin Xiong",
+        "Chenxi Guo",
+        "Yongxiao Qu",
+        "Gaoyang Luo",
+        "Yuequn Fu",
+        "Jianyang Wu"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c02188",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c02188",
+      "pdf_url": "https://pubs.acs.org/cmatex/article-pdf/doi/10.1021/acs.chemmater.6c02188/69493113/cm6c02188.pdf",
+      "code_url": null,
+      "abstract": "Abstract Establishing structure−property relationships in hydrogen-bonded molecular crystals is essential for designing host−guest materials with controllable thermal properties. Here, β-hydroquinone clathrates loaded with He, Ne, Ar, Kr, and Xe are used as a chemically simple model series to examine how confined guests regulate phonon transport. Equilibrium molecular dynamics and Green−Kubo calculations show low thermal conductivities of 0.344−0.422 W/(m·K) and a non-monotonic guest dependence. The hydroquinone framework accounts for approximately 96−98% of the total conductivity, whereas the direct noble-gas contribution is below about 1.3%. Anisotropic lattice relaxation, heat-current decomposition, phonon density of states, spectral energy density, phonon lifetime, phonon participation-ratio and local phonon participation-ratio analyses demonstrate that guests alter heat transport indirectly by perturbing low-frequency framework modes and vibrational localization in the O−H···O hydrogen-bond network. The results reveal a framework-controlled structure−property relationship in which weakly interacting guests tune thermal conductivity without becoming heat carriers.",
+      "tldr": "In β-hydroquinone clathrates, weakly interacting noble-gas guests regulate low thermal conductivity indirectly by perturbing low-frequency host-framework phonons and vibrational localization in the hydrogen-bond network rather than by carrying heat themselves.",
+      "affiliations": [
+        "Wuchang College of Technology , , ,",
+        "Xiamen University , , ,",
+        "China BlueChemical Ltd , , ,"
+      ],
+      "score": 7.8077,
+      "relevance_percentile": 73.17,
+      "score_components": {
+        "top_k": 0.7784,
+        "cluster": 0.8111,
+        "recent": 0.7413
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c02188",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Deciphering the Site‐Specific Roles of Dual Additives in Hydrogen‐Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
+      "authors": [
+        "Zhiyan Hu",
+        "Bigui Zhou",
+        "Jianwen Zeng",
+        "Xunbang Wu",
+        "Jiahui Xiang",
+        "Jiangbin Zhang",
+        "Zhiyun Xu",
+        "Ming Liu",
+        "Yingping Zou"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71945",
+      "arxiv_id": null,
+      "published_at": "2026-12-11",
+      "article_url": "https://doi.org/10.1002/aenm.71945",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71945",
+      "code_url": null,
+      "abstract": "ABSTRACT The interactions between processing additives and active‐layer components are critical to the film‐formation kinetics, morphology, and photovoltaic performance of organic solar cells (OSCs). Here, we use a dual‐additive system comprising 1,4‐diiodobenzene (DIB) and 2‐(thiophen‐3‐yl)ethanol (3‐TE) to regulate intermolecular interactions and molecular packing in D18:L8‐BO active layers. The hydroxyl group of 3‐TE forms hydrogen bonds with polar terminal groups of L8‐BO, promoting ordered molecular assembly, while DIB retards excessive aggregation by modulating molecular diffusion during film formation. The combined use of two additives delivers well‐defined nanoscale phase separation and a favorable vertical composition profile with acceptor enrichment near the film surface. Consequently, D18:L8‐BO‐based devices achieve a power conversion efficiency (PCE) of 20.19%. These results deepen the understanding of how coordinated regulation of intermolecular interactions and film‐formation kinetics via a dual‐additive strategy optimizes active‐layer morphology in high‐performance OSCs.",
+      "tldr": "A dual-additive strategy using DIB and 3-TE synergistically promotes hydrogen-bonded ordered assembly while retarding excessive aggregation, enabling optimized morphology and a 20.19% efficiency in D18:L8-BO organic solar cells.",
+      "affiliations": [
+        "College of Chemistry and Chemical Engineering Central South University Changsha Hunan P. R. China",
+        "College of Advanced Interdisciplinary Studies National University of Defense Technology Changsha China"
+      ],
+      "score": 7.7963,
+      "relevance_percentile": 70.73,
+      "score_components": {
+        "top_k": 0.7789,
+        "cluster": 0.7943,
+        "recent": 0.7596
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/aenm.71945",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+      "authors": [
+        "Jihae Lee",
+        "Minsu Jeong",
+        "Jongha Yoon",
+        "Hyunjung Kang",
+        "Chunghwan Jung",
+        "Chanbeom Jeon",
+        "Junsuk Rho"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80827-8",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80827-8",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.7806,
+      "relevance_percentile": 68.29,
+      "score_components": {
+        "top_k": 0.7763,
+        "cluster": 0.8043,
+        "recent": 0.7431
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80827-8",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Electro-Optic Modulation in an Indium Tin Oxide-Integrated Silicon Nitride Photonic Platform",
+      "authors": [
+        "Min Kang",
+        "Minsik Kong",
+        "Soobin An",
+        "Byeongup Gong",
+        "Kyuho Kim",
+        "Sunkyu Yu",
+        "Soo-Yeon Lee"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c01917",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c01917",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c01917",
+      "code_url": null,
+      "abstract": "Abstract Silicon nitride (SiN) photonics is a low-loss platform for telecommunications, sensing, and optical phased arrays, but its insulating nature makes electro-optic phase modulation challenging. Indium tin oxide (ITO) is attractive for this purpose because its near-infrared optical constants can be tuned by gate-controlled free-carrier modulation. However, transferring metal–oxide–semiconductor (MOS) ITO phase shifters to SiN is limited by the insulating SiN waveguide, which cannot serve as an electrode. Moreover, prior ITO MOS phase-shifter studies have largely relied on model-based carrier analyses. Here, we demonstrate a coplanar top-gated ITO electro-optic phase shifter on a SiN ring resonator that enables carrier modulation without using the SiN waveguide as an electrical terminal. Optical measurements under positive gate bias show a resonance blue shift and linewidth broadening, indicating simultaneous refractive-index and loss modulation. Gated Hall measurements on identically processed ITO stacks directly extract bias-dependent carrier concentration, mobility, and resistivity. Mapping these transport properties through the Drude model qualitatively captures the measured decrease in refractive index and increase in optical absorption. This work demonstrates electro-optic modulation on a SiN platform and establishes a transport-property-based framework for carrier-modulated electro-optic devices.",
+      "tldr": "The authors demonstrate a coplanar top-gated indium tin oxide electro-optic phase shifter on a silicon nitride ring resonator that enables carrier modulation without using the SiN waveguide as an electrode, and they use gated Hall measurements with a Drude model to link bias-dependent transport properties to the observed refractive-index and loss changes.",
+      "affiliations": [
+        "Seoul National University , , ,",
+        "Korea Advanced Institute of Science and Technology , , ,"
+      ],
+      "score": 7.7642,
+      "relevance_percentile": 65.85,
+      "score_components": {
+        "top_k": 0.773,
+        "cluster": 0.8051,
+        "recent": 0.7419
+      },
+      "topics": [
+        "Battery",
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c01917",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy",
+      "authors": [
+        "Yanhui Chen",
+        "Shoucai Liu",
+        "Lei Yang",
+        "Danyang Han",
+        "Wenjing Xia",
+        "Lei Kuang",
+        "Shuyang Hu",
+        "Yahui Yang",
+        "Hao Jiang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c20831",
+      "arxiv_id": null,
+      "published_at": "2026-12-14",
+      "article_url": "https://doi.org/10.1021/acsami.6c20831",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c20831/69492077/am-2026-208318.pdf",
+      "code_url": null,
+      "abstract": "Abstract Electrocatalytic furfural oxidative dehydrogenation (FOD) has emerged as a promising strategy for energy-efficient hydrogen (H2) production and high-value biomass valorization. Nevertheless, the industrial translation of FOD technology is severely hindered by the inferior catalytic activity and unsatisfactory stability of conventional copper catalysts. Herein, a self-supported Cu6Sn5 alloy on copper foam (Cu6Sn5/CF) was fabricated via a facile galvanic displacement strategy. The resulting Cu6Sn5/CF demonstrated markedly enhanced FOD performance with improved catalytic activity and operational durability. In 1.0 M KOH containing 50 mM furfural, the optimized Cu6Sn5/CF achieved a peak current density of 201 mA cm−2 at 0.58 V vs RHE. At 0.4 V vs RHE, it delivered 92.2% furfural conversion, 92.7% selectivity toward furoic acid (FA), and nearly 100% Faradaic efficiencies for both FA and H2 generation. Experimental and theoretical studies unveiled that alloying Cu with Sn atoms modulates the electronic structure of neighboring Cu0 active sites, which strengthens furfural adsorption and lowers the energy barrier of the Tafel step (*H + *H → H2). Furthermore, when integrated as a self-supporting anode in a membrane-electrode assembly-based flow cell for bipolar H2 production, the Cu6Sn5/CF electrode reduced the cell voltage to only 0.18 V at 100 mA cm−2, representing a 1.33 V reduction compared to conventional water electrolysis.",
+      "tldr": "A self-supported Cu₆Sn₅ alloy on copper foam enables efficient electrocatalytic furfural oxidative dehydrogenation, co-producing furoic acid and green H₂ with high selectivity, near-100% Faradaic efficiency, and a low 0.18 V cell voltage at 100 mA cm⁻² in a flow cell.",
+      "affiliations": [
+        "Hunan Normal University , , ,",
+        "Yuelushan Center for Industrial Innovation , ,"
+      ],
+      "score": 7.7555,
+      "relevance_percentile": 63.41,
+      "score_components": {
+        "top_k": 0.7672,
+        "cluster": 0.8002,
+        "recent": 0.7596
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c20831",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "authors": [
+        "Virat Tara",
+        "Anna Wirth-Singh",
+        "Johannes E. Fröch",
+        "Arka Majumdar"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79949-w",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79949-w",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.7349,
+      "relevance_percentile": 60.98,
+      "score_components": {
+        "top_k": 0.7658,
+        "cluster": 0.8094,
+        "recent": 0.7388
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79949-w",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Intriguing Electronic Structures of C8 and C12 Carbon Rings",
+      "authors": [
+        "Yi-Fan Yang",
+        "Di Liu",
+        "Xiao-han Yin",
+        "Zhong-hua Cui",
+        "Bing Yan",
+        "Lorenz S. Cederbaum"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c14529",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/jacs.6c14529",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c14529",
+      "code_url": null,
+      "abstract": "Abstract Since the success in synthesizing and characterizing the first carbon ring C18 in 2019, they have attracted great attention both experimentally and computationally. In this work we investigate the electronic and geometric structures of the C4n carbon rings C8 and C12 by employing state-of-the-art coupled cluster and multireference configuration interaction methods. Known is that C12 has been synthesized and characterized and an experiment on C8 has been performed. Computationally, only the global ground states of these rings have been reported in the literature. We report on the global ground and numerous excited electronic states. In the global ground state the C4n rings are closed-shell systems possessing polyynic structures and can be classified as double antiaromatic molecules. In their energetically lowest lying triplet state the rings exhibit aromatic cumulenic structures. The overall change in the electronic structures is rather dramatic upon the found moderate geometric changes from polyynic to cumulenic structure. Among others, Hund′s rule is violated in both C8 and C12 in their cumulenic structures. We mention that until now, no violations of Hund′s rule have been reported in the literature for carbon allotropes or isolated clusters. The reasons for the violation are analyzed. Much effort has been invested to understand the relaxation pathways of the low-lying states leading the C8 from polyynic to cumulenic geometry and vice versa. On its minimum energy path, the first singlet excited state changes from open-shell character in the polyynic structure to a closed-shell state in the cumulenic structure. The singlet state lowest in energy at the cumulenic structure is an open-shell transition state, which relaxes to the closed-shell polyynic global ground state. The lowest triplet polyynic state relaxes to a stable cumulenic structure energetically placed between these two singlets. The found states and interconnecting pathways allow us to construct a scheme to arrive at the cumulenic structure starting from the polyynic global ground state of the ring.",
+      "tldr": "State-of-the-art calculations show that C8 and C12 carbon rings have closed-shell polyynic double-antiaromatic ground states and low-lying aromatic cumulenic triplet states that violate Hund’s rule, with identified relaxation pathways connecting these structures.",
+      "affiliations": [
+        "Jilin University , , ,",
+        "Universität Heidelberg , , ,"
+      ],
+      "score": 7.6547,
+      "relevance_percentile": 58.54,
+      "score_components": {
+        "top_k": 0.7673,
+        "cluster": 0.7788,
+        "recent": 0.7409
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c14529",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Photonic Circuit on a Fiber Tip as Ultraminiaturized Probe for Multiparameter Sensing",
+      "authors": [
+        "Arthur D. Bouamra",
+        "Pieter C. Vijn",
+        "René van Veldhoven",
+        "Ewold Verhagen",
+        "Andrea Fiore"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02509",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02509",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02509",
+      "code_url": null,
+      "abstract": "Abstract Combining the sensing functionality of photonic integrated circuits (PICs) with the footprint, cost, and stability requirements of practical applications remains challenging. We present an approach that combines the exquisite refractive index resolution of PIC-based ring resonators, built-in temperature compensation, and the ultracompact (125 μm diameter) footprint of fiber tips. Our lab-on-fiber architecture integrates an InP dual-ring circuit on a multicore fiber tip and leverages commercial fiber sensor interrogator technology to collect spectral information over tens of ring modes. A two-parameter partial least squares (PLS) regression model allows decoupling refractive index and temperature variations, achieving imprecisions of σn = 1.32 × 10−6 RIU and σT = 0.9 mK.",
+      "tldr": "Researchers integrated an InP dual-ring photonic circuit on a 125-μm multicore fiber tip, enabling ultraminiaturized simultaneous refractive-index and temperature sensing with imprecisions of 1.32×10⁻⁶ RIU and 0.9 mK using PLS regression.",
+      "affiliations": [
+        "Eindhoven University of Technology , , ,",
+        "Center for Nanophotonics, AMOLF , Science Park 104 , ,"
+      ],
+      "score": 7.626,
+      "relevance_percentile": 56.1,
+      "score_components": {
+        "top_k": 0.75,
+        "cluster": 0.7949,
+        "recent": 0.7457
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsphotonics.6c02509",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "A spatially organized dual-metal catalyst enables efficient and long-lived H2-driven enzymatic hydrogenation",
+      "authors": [
+        "Chaosheng Peng",
+        "Heyi Fan",
+        "Yifei Zhang"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80267-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80267-4",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.6205,
+      "relevance_percentile": 53.66,
+      "score_components": {
+        "top_k": 0.7614,
+        "cluster": 0.7696,
+        "recent": 0.7522
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80267-4",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Molecular isomerization drives H-type dimeric π-π stacking and unlocks bright NIR-II emission for efficient photothermal therapy",
+      "authors": [
+        "Heng Li",
+        "Mengying Wang",
+        "Hanjian Lai",
+        "Pengbo Ding",
+        "Shaokuan Gong",
+        "Liang Han",
+        "Ying Gu",
+        "Yujian Zhang",
+        "Xihan Chen",
+        "Liang Guo",
+        "Feng He",
+        "Leilei Tian"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80744-w",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80744-w",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.6042,
+      "relevance_percentile": 51.22,
+      "score_components": {
+        "top_k": 0.7565,
+        "cluster": 0.7779,
+        "recent": 0.7439
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80744-w",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Rheology Regulation of Liquid Metal by Incorporating Polyphenol-Modified Cu Nanowires to Fabricate Elastic Conductive Paste for Electrothermal Fabrics",
+      "authors": [
+        "Haixia Jiang",
+        "Fengyan Ge",
+        "Min Song",
+        "Yiwei Li",
+        "Xin Yan"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c17758",
+      "arxiv_id": null,
+      "published_at": "2026-12-14",
+      "article_url": "https://doi.org/10.1021/acsami.6c17758",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c17758/69492079/am-2026-17758m.pdf",
+      "code_url": null,
+      "abstract": "Abstract Liquid metal (LM), characterized by its intrinsic fluidity and metallic conductivity, has emerged as a promising candidate for stretchable electronics. However, the application of LM on fabrics is severely hindered by its high surface tension (≈600 mN/m) and weak interfacial adhesion, which compromise the mechanical durability and electrical stability of the resulting devices. To address these challenges, this study presents a novel surface modification strategy to generate high-performance elastic conductive paste and LM-based electrothermal fabric (TCuLM fabric). Specifically, Cu nanowires (CuNWs) modified with the natural polyphenol tannic acid (TA) were introduced as functional fillers to regulate the rheological behavior of LM. The phenolic hydroxyl groups in TA coordinated with Cu2+ on the surface of CuNWs, forming a protective layer that enhanced antioxidant properties and dispersion stability while effectively preventing adverse reactions with the LM. The TCuLM fabric exhibited exceptional electrothermal conversion, achieving a maximum temperature of 130.3 °C at a low driving voltage of 1.25 V, while sustaining stable heating capabilities under 100% tensile strain. Furthermore, the conductive paste could be efficiently recovered from the fabric simply by immersing it in a NaOH solution. This work provides a robust technical pathway for developing high-performance, eco-friendly, and stretchable LM electrothermal textiles.",
+      "tldr": "Tannic-acid-modified Cu nanowires regulate liquid metal rheology to create an elastic conductive paste for stretchable electrothermal fabrics that heat efficiently under strain and can be recycled via NaOH.",
+      "affiliations": [
+        "Donghua University , , ,"
+      ],
+      "score": 7.5747,
+      "relevance_percentile": 48.78,
+      "score_components": {
+        "top_k": 0.7495,
+        "cluster": 0.7883,
+        "recent": 0.731
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c17758",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Beyond Crystal Structures: Anion Recognition and Cavity Adaptation in thio-hCB[8]",
+      "authors": [
+        "Carolina Olea-Ulloa"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03524",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03524",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpclett.6c03524",
+      "code_url": null,
+      "abstract": "Abstract Crystallographic structures show how a receptor accommodates different anions but cannot establish how adaptation occurs during inclusion. To address this question, we combine molecular dynamics simulations and electronic structure calculations to investigate the recognition of BF4–, PF6–, and TfO– by thio-hCB[8]. Anion inclusion involves either cavity closure or little change in mean cavity opening, indicating that the receptor does not undergo a uniform conformational response upon binding. Optimizations from different crystallographic conformations yield nearly isoenergetic structures for each anion, with electrostatic interactions accounting for 65.1%–76.8% of the attractive contributions. Independent gradient model (IGM) analysis reveals regions consistent with C–H···F and C–H···O contacts that likely contribute to this stabilization, with more extensive surfaces for PF6– and TfO–. These results connect cavity adaptation with host-anion interactions and show that crystallographic complementarity alone does not determine the conformational response during recognition.",
+      "tldr": "MD and electronic-structure calculations show that thio-hCB[8] adapts to BF4–, PF6–, and TfO– through nonuniform cavity conformational responses, with multiple near-isoenergetic host conformations and electrostatics/CH···F/O contacts dominating recognition, so crystallographic complementarity alone does not determine binding-induced adaptation.",
+      "affiliations": [
+        "Universidad San Sebastián , , Lota 246 , , ,"
+      ],
+      "score": 7.5377,
+      "relevance_percentile": 46.34,
+      "score_components": {
+        "top_k": 0.7518,
+        "cluster": 0.7709,
+        "recent": 0.733
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03524",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Molecular Spectroscopy Insights into Cryoprotection",
+      "authors": [
+        "Giacomo Botti",
+        "Brenda Bracco",
+        "Marco Cazzaniga",
+        "Riccardo Conte",
+        "Paola Sassi",
+        "Marco Paolantoni",
+        "Michele Ceotto"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c12292",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1021/jacs.6c12292",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c12292",
+      "code_url": null,
+      "abstract": "Abstract Cryoprotectants are chemical species whose aqueous solutions are crucial in fields such as transplantation and transfusion medicine. We present a vibrational spectroscopy study involving a known cryoprotectant, namely, dimethyl sulfoxide (DMSO), and a common molecule lacking cryoprotective properties, i.e., acetone. We employ solute-correlated ATR-FTIR spectroscopy to show that, unlike in acetone solution, the OH-stretching vibrations of water molecules in the solvation shell of DMSO are similar to those in neat water. The main changes involve the hydrogen-bonding reorganization of 2–3 water molecules around the S═O group, which inhibits DMSO self-association in solution. In particular, we found that the strength of water–DMSO hydrogen bonds is comparable to that in bulk water, but relatively more hydrogen bonds are formed around DMSO. Experimental findings are corroborated by realistic ab initio calculations of the DMSO and acetone solutions in water. Specifically, DMSO(H2O)n clusters and a box mixture with periodic boundary conditions, able to reproduce long-range interactions, are simulated using plane-wave density functional theory. Our calculations show that the peculiar properties of DMSO solutions arise from its ability to replace water molecules while preserving the liquid-water network and reveal that entropy may be a factor in defining the cryoprotective behavior. In general, this study points out some general features of cryoprotective agents that may lead to a reliable prediction of sensible molecular candidates.",
+      "tldr": "DMSO’s cryoprotective behavior arises from replacing a few water molecules around its S═O group while preserving the bulk-like water hydrogen-bond network—unlike acetone—with entropy likely playing a key role, offering general features for predicting cryoprotectants.",
+      "affiliations": [
+        "Universitá degli Studi di Milano , , via Golgi 19 , ,",
+        "Universitá degli Studi di Perugia , , ,"
+      ],
+      "score": 7.5288,
+      "relevance_percentile": 43.9,
+      "score_components": {
+        "top_k": 0.7525,
+        "cluster": 0.7577,
+        "recent": 0.7466
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c12292",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Programmable hair dyes build on natural aromatic polymers",
+      "authors": [
+        "Xujing Liu",
+        "Shujun Tan",
+        "Jiayi Pan",
+        "Rui Liu",
+        "Jiying Zhang",
+        "Hairong Wang",
+        "Xiang Hao",
+        "Feng Peng"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80405-y",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80405-y",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.4051,
+      "relevance_percentile": 41.46,
+      "score_components": {
+        "top_k": 0.744,
+        "cluster": 0.7402,
+        "recent": 0.7322
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80405-y",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Detection of elusive intermediates reveals the degradation mechanisms of PFAS under combustion-based thermal conditions",
+      "authors": [
+        "Yongqing Yang",
+        "Mengyuan Xiao",
+        "Md Tanim-Al Hassan",
+        "Xuemei Chen",
+        "Mohammad Borna Bahramsari",
+        "Alexei F. Khalizov",
+        "Alireza Arhami Dolatabad",
+        "Feng Xiao",
+        "Hao Chen"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80229-w",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80229-w",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.3043,
+      "relevance_percentile": 39.02,
+      "score_components": {
+        "top_k": 0.7155,
+        "cluster": 0.7645,
+        "recent": 0.7167
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80229-w",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "A hierarchy of spatial confinements governs chromatin dynamics and genomic encounters",
+      "authors": [
+        "Megan Aubrey",
+        "Arpita Prusty",
+        "Olga K. Dudko",
+        "Cornelis Murre"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-81095-2",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-81095-2",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Antibody diversity is generated through stochastic rearrangement of the immunoglobulin heavy chain locus (Igh) involving the recombination of variable (V H ), diversity (D H ) and joining (J H ) gene segments. How coding elements within the Igh locus locate one another in the complex nuclear environment is not understood. Here, we seek to identify the molecular mechanisms and physical principles that govern V H -D H J H genomic encounters. We find that transcription imposes a local confinement that stabilizes interactions between spatially proximal genomic elements. The loop anchor CTCF modestly constrains population-average chromatin motion, whereas cohesin-mediated loops establish large-scale confinement and reinforce self-similarity of V H -D H J H motion across spatial and temporal scales. Quantitative scaling arguments for first-passage times reveal that encounter frequencies between remote V H -D H J H genomic regions are governed by the interplay of diffusivity and spatial proximity. Together, these findings show that the hierarchy of confinements imposed by transcription and loop extrusion provides the balance between stability and mobility required to regulate genomic encounter frequencies.",
+      "tldr": "Transcription and cohesin-mediated loop extrusion impose a hierarchy of spatial confinements that balances chromatin stability and mobility to regulate VH–DHJH genomic encounter frequencies in the immunoglobulin heavy-chain locus.",
+      "affiliations": [],
+      "score": 7.2883,
+      "relevance_percentile": 36.59,
+      "score_components": {
+        "top_k": 0.7234,
+        "cluster": 0.754,
+        "recent": 0.7048
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-81095-2",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Bio-inspired multilevel visual filter for multidimensional and multi-object perception",
+      "authors": [
+        "Biyi Jiang",
+        "Pei-Yu Huang",
+        "Jun Lan",
+        "Liang Ran",
+        "Longyang Lin",
+        "Cheng-Yan Xu",
+        "Jing-Kai Qin",
+        "Feichi Zhou"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80331-z",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-80331-z",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.2175,
+      "relevance_percentile": 34.15,
+      "score_components": {
+        "top_k": 0.7124,
+        "cluster": 0.7584,
+        "recent": 0.6902
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80331-z",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "T cells interacting with their cellular targets form signaling microvillar contacts that locally exclude CD45",
+      "authors": [
+        "Mateusz Kotowski",
+        "Daniel F. Heraghty",
+        "Markus Körbel",
+        "Debasis Banik",
+        "Ziwei Zhang",
+        "Shekhar Kedia",
+        "Bin Fu",
+        "James McColl",
+        "Bing Li",
+        "Joseph Clarke",
+        "Martin Fellermeyer",
+        "Yuan Lui",
+        "Giovanna Bossi",
+        "David K. Cole",
+        "Haoqi Chen",
+        "Ewa Basiarz",
+        "Sumana Sharma",
+        "Evangelia Petsalaki",
+        "Christopher J. Tape",
+        "Ben de Wet",
+        "Steven F. Lee",
+        "Ana Mafalda Santos",
+        "David Klenerman",
+        "Simon J. Davis"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79318-7",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79318-7",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract How cell contact initiates T-cell activation remains unclear. The local exclusion of the receptor-type protein tyrosine phosphatase CD45 at cell contacts is proposed to trigger T-cell receptor (TCR) signaling, but this has yet to be demonstrated for T cells interacting with their cellular targets. Here, quantitative imaging of T cells reveals that they form multiple sub-micron-sized ‘close contacts’ with tumor-cell targets presenting bispecific T-cell engagers and conventional TCR ligands. The contacts are stabilized by the adhesion protein CD2, but efficient ligand detection requires both CD2 and integrin ligation. CD45 is excluded from individual close contacts up to an apparent limit of ~80% (~40% on average) at the time of ZAP70 recruitment and T-cell signaling. Single-cell mass cytometric analysis reveals that close-contact formation is accompanied by only modest changes in global signaling fluxes, despite inducing robust T-cell activation and potent cytotoxicity. Spatial stochastic simulations suggest that limited CD45 exclusion may help preserve antigen discrimination by preventing ligand-independent receptor triggering. Our work reframes early T-cell activation as a process initiated by relatively small changes in the local balance of kinase and phosphatase activities acting on limited numbers of signaling effectors at minute cellular contacts.",
+      "tldr": "T cells form small, CD2- and integrin-stabilized microvillar contacts with target cells where partial CD45 exclusion locally shifts kinase–phosphatase balance to initiate TCR signaling while preserving antigen discrimination.",
+      "affiliations": [],
+      "score": 7.2112,
+      "relevance_percentile": 31.71,
+      "score_components": {
+        "top_k": 0.724,
+        "cluster": 0.7348,
+        "recent": 0.6935
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79318-7",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Structural insights into late-stage photosystem II assembly by Psb32",
+      "authors": [
+        "Stefan Bohn",
+        "Yat Kei Lo",
+        "Jan Lambertz",
+        "Gyana Prakash Mahapatra",
+        "Jakob Meier-Credo",
+        "Torben Fürtges",
+        "Pasqual Liauw",
+        "Raphael Gasper",
+        "Dennis Wiens",
+        "Julian D. Langer",
+        "Georg Hochberg",
+        "Eckhard Hofmann",
+        "Till Rudack",
+        "Marc M. Nowaczyk",
+        "Jan M. Schuller"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79774-1",
+      "arxiv_id": null,
+      "published_at": "2026-12-12",
+      "article_url": "https://doi.org/10.1038/s41467-026-79774-1",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79774-1.pdf",
+      "code_url": null,
+      "abstract": "Abstract Photosystem II (PSII) assembly is a stepwise process in which intermediate complexes with auxiliary proteins are transiently formed to allow efficient de novo biogenesis or repair of damaged PSII. In particular, the role of extrinsic PSII subunits (PsbO, PsbU, PsbV) and auxiliary proteins such as Psb27 for the formation and photoactivation of the Mn 4 O 5 Ca cluster, which catalyzes the unique water splitting reaction in mature PSII, remains unclear. In this work, we have determined the cryo-EM structure of two late-stage PSII assembly intermediates from Thermosynechococcus vestitus BP-1. In contrast to previous studies, the resulting monomeric PSII complexes contain both PsbJ and Psb27 and exhibit a fully mature acceptor side, while the oxygen evolving complex (OEC) is still in an immature state. The second complex additionally associates with the late-acting assembly factor Psb32 and the extrinsic subunit PsbV. While Psb32 has received little attention, its proposed role in the complex challenges the previous assumption that all extrinsic subunits associate spontaneously, as well as the notion that PsbO initiates binding and solely drives OEC formation. Our structures of the Psb27-PSII and Psb32-PSII intermediates provide novel insights into how structural changes of C-termini of the D1 and D2 core proteins regulate maturation of the OEC and how the catalytic side is prepared for binding of the Mn 4 O 5 Ca cluster. The Psb32-PSII complex potentially represents the final PSII assembly intermediate that precedes the incorporation and photoactivation of the Mn 4 O 5 Ca cluster, allowing us to explain the final steps in the PSII biogenesis and assembly pipeline in great detail, as only the two extrinsic subunits PsbO and PsbU are missing.",
+      "tldr": "Cryo-EM structures of late-stage Psb27- and Psb32-bound photosystem II intermediates reveal how D1/D2 C-terminal changes prepare the oxygen-evolving complex for Mn₄O₅Ca cluster incorporation, refining the final steps of PSII assembly.",
+      "affiliations": [],
+      "score": 7.1713,
+      "relevance_percentile": 29.27,
+      "score_components": {
+        "top_k": 0.7174,
+        "cluster": 0.7272,
+        "recent": 0.7013
+      },
+      "topics": [
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-14",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79774-1",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "seen_dates": [
+        "2026-12-14"
+      ],
+      "recommendations_by_date": {
+        "2026-12-14": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
     {
       "title": "Homogeneous Surface Reconstruction and Lattice Anchoring Stabilizes Ni-Rich Cathodes for High-Performance Lithium-Ion Batteries",
       "authors": [
