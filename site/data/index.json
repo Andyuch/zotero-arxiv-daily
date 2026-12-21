@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-20T00:00:15.425437+00:00",
-  "paper_count": 2297,
+  "generated_at": "2026-12-21T00:00:14.839153+00:00",
+  "paper_count": 2327,
   "days": [
+    {
+      "date": "2026-12-21",
+      "count": 30
+    },
     {
       "date": "2026-12-20",
       "count": 30
@@ -363,6 +367,1655 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "Molecular Anchoring-Driven Stable Interphase Construction for Highly Reversible Aqueous Zinc-Ion Batteries",
+      "authors": [
+        "Xinning Liang",
+        "Zhiqiang Huang",
+        "Mengyu Zhu",
+        "Danling Chen",
+        "Jidao Li",
+        "Shuang Li",
+        "Wenjing Cheng",
+        "Zhengshuai Bai",
+        "Shi Chen",
+        "Jin Yang",
+        "Yanyan Zhang",
+        "Yuxin Tang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c23797",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c23797",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c23797",
+      "code_url": null,
+      "abstract": "Abstract The reversibility of aqueous Zn metal anodes is limited by water-induced side reactions and nonuniform Zn deposition. Herein, we propose a molecular anchoring-directed interphase stabilization strategy using adipic acid (AA) to regulate the Zn/electrolyte interface. AA molecules preferentially adsorb onto the Zn anode surface, blocking the direct contact of H2O with the electrode and thereby inhibiting H2 generation. Such molecular anchoring also regulates Zn nucleation and growth, promoting compact and homogeneous Zn deposition while mitigating dendritic growth. Furthermore, AA-associated organic species contribute to the in situ formation of a protective solid electrolyte interphase during cycling, providing sustained interfacial stabilization. Benefiting from these synergistic effects, Zn//Zn symmetric cells exhibit stable cycling for over 5600 h at 1.0 mA cm−2/1.0 mAh cm−2, whereas Zn//Cu cells maintain an average Coulombic efficiency of 99.96% over 1000 cycles. Zn//Na2V6O16·3H2O full cells deliver 134.7 mAh g−1 at 5 A g−1 with 86.6% capacity retention after 1200 cycles. Furthermore, pouch cells retain 82.4% of initial capacity over 150 cycles. This work establishes molecular anchoring-mediated interphase regulation as a promising strategy for developing durable aqueous Zn batteries.",
+      "tldr": "Adipic acid molecular anchoring stabilizes the Zn/electrolyte interphase by blocking water-induced side reactions and promoting uniform Zn deposition, enabling highly reversible aqueous zinc-ion batteries with long cycling life and high capacity retention.",
+      "affiliations": [
+        "Fuzhou University , , ,",
+        "Institute of Applied Physics and Materials Engineering, University of Macau , ,",
+        "Qingyuan Innovation Laboratory , ,"
+      ],
+      "score": 8.3439,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8256,
+        "cluster": 0.8523,
+        "recent": 0.8296
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c23797",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+      "authors": [
+        "Yoonjae Park",
+        "Dongjin Kim",
+        "Daniel S. King",
+        "Nam H. Đáo",
+        "Roya Savoj",
+        "Sebastien Hamel",
+        "Xiaoyu Wang",
+        "Bingqing Cheng"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79891-x",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-79891-x",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Long-range electrostatics and polarization remain central obstacles to extending machine learning interatomic potentials to ionic, polar, and interfacial systems. Here we introduce a semi-local framework for learning electrostatics from energies and forces using polarizable atomic multipoles. Local equivariant descriptors predict latent monopoles, dipoles, and quadrupoles, while residual non-local charge transfer and polarization are captured by non-self-consistent linear response. Across four diverse benchmarks and four short-range machine learning interatomic potential architectures, the multipole hierarchy and response terms generally improve potential energy surface accuracy, particularly where long-range effects are essential. More importantly, physically meaningful electrical responses emerge without direct supervision. The learned latent multipoles yield accurate Born effective charge tensors and infrared spectra in close agreement with experiments. The induced-dipole extension enables inferring polarizabilities and thereby produces semi-quantitative Raman spectra for bulk water and hybrid MAPbI 3 perovskite, and the vibrational sum-frequency generation spectrum at the water-air interface. In ferroelectric HfO 2 , the predicted electrical response captures longitudinal optical–transverse optical splitting and polarization switching. This systematically improvable, physically transparent framework enables machine learning interatomic potentials trained on standard labels to predict polarization-sensitive observables.",
+      "tldr": "This paper introduces a semi-local, physically transparent framework using polarizable atomic multipoles to learn long-range electrostatics and polarization in machine learning interatomic potentials, improving energy-surface accuracy and enabling prediction of polarization-sensitive observables such as Born charges, IR/Raman spectra, and ferroelectric responses without direct supervision.",
+      "affiliations": [],
+      "score": 8.3022,
+      "relevance_percentile": 98.15,
+      "score_components": {
+        "top_k": 0.8253,
+        "cluster": 0.8602,
+        "recent": 0.7974
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-79891-x",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Discovery of Hydroromarchite-Derived Tin Dioxide Molecules for Inorganic EUV Resists, Transistor Channels, and Lithium−Ion Battery Anodes",
+      "authors": [
+        "Wonchul Kee",
+        "Hayun Kim",
+        "Soyeong Heo",
+        "Jiyoung Bang",
+        "Hyun−Sung Yoon",
+        "Gahyun Lee",
+        "Seungyong Baek",
+        "Hyeok Yun",
+        "Eun-Seok Choe",
+        "Ju Yeon Kim",
+        "Hong Seok Kang",
+        "Jung-Hyung Kim",
+        "Hyun-Dam Jeong"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c02274",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c02274",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemmater.6c02274",
+      "code_url": null,
+      "abstract": "Abstract Group 14 dioxides exhibit fundamentally different structural chemistries, ranging from molecular CO2 to network-forming SiO2, yet accessing intermediate molecular oxide systems with emergent functionalities remains a challenge. Here, we report hydroromarchite-derived tin dioxide molecular systems formed through the chemical transformation of a phase-pure Sn6O8 oxyhydroxide precursor. The resulting species exhibit mixed SnO2/Sn(OH)2 motifs stabilized by coordination with carboxylic acid/carboxylate ligands, yielding discrete, solution−processable complexes. Thin films derived from these molecular systems display pronounced chemical contrast under extreme ultraviolet (EUV) irradiation, enabling high-resolution patterning without photoacid generation or conventional solubility switching. Concomitantly, field-effect measurements reveal the emergence of charge transport within the oxide network, while thermal conversion produces SnO2-rich structures with reversible electrochemical activity as lithium-ion battery anodes. These results indicate that hydroromarchite-derived tin dioxide molecules provide a molecularly defined route to oxide systems in which lithographic, electronic, and electrochemical functionalities arise from a common structural origin. This work establishes a pathway for designing multifunctional oxide materials for next-generation lithography, electronics, and energy storage.",
+      "tldr": "Hydroromarchite-derived, ligand-stabilized SnO₂/Sn(OH)₂ molecular complexes prepared from a phase-pure Sn₆O₈ oxyhydroxide precursor enable solution-processable thin films with EUV lithographic patterning, charge transport, and reversible lithium-ion anode activity from a common oxide structural origin.",
+      "affiliations": [
+        "Chonnam National University , , ,",
+        "Korea Research Institute of Standards and Science (KRISS) , ,",
+        "H2Green LLC , ,"
+      ],
+      "score": 8.2736,
+      "relevance_percentile": 96.3,
+      "score_components": {
+        "top_k": 0.812,
+        "cluster": 0.8662,
+        "recent": 0.8075
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c02274",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Direct Visualization of Polarity‐Driven Carrier Redistribution in Two‐Dimensional In/CdS (Adv. Mater. 71/2026)",
+      "authors": [
+        "Ming Zhou",
+        "Keng Chen",
+        "Ruijie Zheng",
+        "Zixin Yao",
+        "Shaokuan Gong",
+        "Kaizhen Liu",
+        "Niu Xu",
+        "Mingxiang Zhang",
+        "Longji Lyu",
+        "Lihan Pang",
+        "Baomin Xu",
+        "Xihan Chen",
+        "Ye Yang",
+        "Changjian Li",
+        "Fei Wang",
+        "Teng‐Xiang Huang",
+        "Ning Fang",
+        "Panwang Zhou",
+        "Jin‐Hui Zhong"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76050",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1002/adma.76050",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76050",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [
+        "State Key Laboratory of Quantum Functional Materials Shenzhen Key Laboratory of Phononics and Intelligent Thermal Materials Department of Materials Science and Engineering Southern University of Science and Technology Shenzhen China",
+        "Guangdong Provincial Key Laboratory of Sustainable Biomimetic Materials and Green Energy Institute of Innovative Materials Southern University of Science and Technology Shenzhen China",
+        "MOE Key Laboratory of Spectrochemical Analysis and Instrumentation Department of Chemistry College of Chemistry and Chemical Engineering Xiamen University Xiamen China",
+        "State Key Laboratory of Physical Chemistry of Solid Surfaces Department of Chemistry College of Chemistry and Chemical Engineering Xiamen University Xiamen China",
+        "Department of Mechanical and Energy Engineering Southern University of Science and Technology Shenzhen Guangdong China",
+        "School of Microelectronics Southern University of Science and Technology Shenzhen China",
+        "Department of Materials Science and Engineering and Guangdong Provincial Key Laboratory of Functional Oxide Materials and Devices Southern University of Science and Technology Shenzhen Guangdong China",
+        "Department of Materials Science and Engineering, Key University Laboratory of Highly Efficient Utilization of Solar Energy and Sustainable Development of Guangdong Southern University of Science and Technology Shenzhen China",
+        "State Key Laboratory of Catalysis Dalian Institute of Chemical Physics Dalian National Laboratory For Clean Energy Chinese Academy of Sciences Dalian Liaoning China"
+      ],
+      "score": 8.2611,
+      "relevance_percentile": 94.44,
+      "score_components": {
+        "top_k": 0.821,
+        "cluster": 0.8612,
+        "recent": 0.7862
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.76050",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Size-Controlled Intermetallic Nanoparticles at High Metal Loadings for Durable Fuel-Cell Electrocatalysis",
+      "authors": [
+        "Jongmin Lee",
+        "Hosung Choi",
+        "Hongmin An",
+        "Jongsu Noh",
+        "Arashdeep S. Thind",
+        "Jinyeop Kim",
+        "Dayun Kim",
+        "Robert F. Klie",
+        "Yung-Eun Sung",
+        "Dong Young Chung"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c03068",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c03068",
+      "pdf_url": "https://pubs.acs.org/aelccp/article-pdf/doi/10.1021/acsenergylett.6c03068/69567199/nz-2026-030684.pdf",
+      "code_url": null,
+      "abstract": "Abstract Ordered Pt-alloy intermetallics are promising cathode catalysts for durable fuel cells, yet controlling their particle size at high metal loadings remains a major challenge because the high-temperature annealing required for atomic ordering inevitably promotes particle coarsening. Here, we demonstrate that precise control of particle size at high metal loadings can be achieved by combining urea-assisted precursor deposition with vacuum annealing. In situ X-ray scattering and X-ray photoelectron spectroscopy reveal that vacuum accelerates precursor conversion and favors nucleation over particle growth, enabling alloying and atomic ordering while suppressing particle coarsening. This strategy yields highly dispersed, ordered PtCo nanoparticles with a narrow size distribution at a Pt loading of approximately 50 wt % and is further applicable to multicomponent Pt alloys. The resulting structural characteristics enable durable electrocatalysis under demanding fuel cell operating conditions. These findings establish a synthetic strategy for overcoming the long-standing challenge of particle size control in highly loaded intermetallic electrocatalysts.",
+      "tldr": "Combining urea-assisted precursor deposition with vacuum annealing enables size-controlled, highly dispersed ordered PtCo and multicomponent Pt-alloy intermetallic nanoparticles at ~50 wt% Pt loading by favoring nucleation over growth during atomic ordering, yielding durable fuel-cell electrocatalysts.",
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST) , , ,",
+        "Institute for Basic Science (IBS) , , ,",
+        "Seoul National University , , ,",
+        "University of Illinois Chicago , , , ,"
+      ],
+      "score": 8.2368,
+      "relevance_percentile": 92.59,
+      "score_components": {
+        "top_k": 0.8095,
+        "cluster": 0.8593,
+        "recent": 0.8055
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsenergylett.6c03068",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Bifunctional Zincophilic−Hydrophobic Poly(triarylamine) Interface for Stable Zinc Metal Anodes",
+      "authors": [
+        "Debin Luo",
+        "Chundong Dong",
+        "Jinglin Xian",
+        "Xiaowei Lv",
+        "Panpan Sun",
+        "Xiaohua Sun",
+        "Peihua Yang"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c20427",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c20427",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c20427",
+      "code_url": null,
+      "abstract": "Abstract Aqueous zinc-ion batteries are attractive for safe and cost-effective energy storage, yet dendritic Zn growth and hydrogen evolution severely compromise anode reversibility and cycling stability. Here, we construct a porous poly[bis(4-phenyl)(2,4,6-trimethylphenyl)amine] (PTAA) interfacial layer on Zn (PTAA@Zn) that integrates zincophilicity, hydrophobicity, and strong interfacial adhesion. The aromatic amine groups coordinate with Zn to anchor the polymer and provide Zn2+-affine sites, promoting uniform nucleation and deposition. Meanwhile, the hydrophobic phenyl and methyl groups impede water access, suppressing hydrogen evolution and parasitic byproduct formation. This synergistic interfacial regulation enables PTAA@Zn to cycle stably for 1300 h at 1 mA cm−2 and 0.5 mAh cm−2. Coupled with the MnO2 cathode, the PTAA@Zn full cell delivers 144.1 mAh g−1 at 2 A g−1 and retains 93.8% of its capacity after 2500 cycles. This work establishes a simple and effective strategy for stabilizing Zn anodes through multifunctional polymeric interfaces.",
+      "tldr": "A zincophilic, hydrophobic PTAA interfacial layer on Zn promotes uniform Zn deposition while blocking water, suppressing dendrites and hydrogen evolution and enabling highly stable Zn-anode and MnO₂ full-cell cycling.",
+      "affiliations": [
+        "China Three Gorges University , , ,",
+        "The Institute of Technological Sciences, Wuhan University , , ,",
+        "Hubei Three Gorges Laboratory , , ,"
+      ],
+      "score": 8.2198,
+      "relevance_percentile": 90.74,
+      "score_components": {
+        "top_k": 0.8125,
+        "cluster": 0.8406,
+        "recent": 0.8177
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c20427",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems",
+      "authors": [
+        "Heiko Mager",
+        "Andrey Butkevich",
+        "Sophia Klubertz",
+        "Shyamkumar V. Haridas",
+        "Oleksandr Shyshov",
+        "Vivek Chandrakant Wakchaure",
+        "Jan Borstelmann",
+        "Ina Michalsky",
+        "Miguel García-Iglesias",
+        "Víktor Baudru",
+        "David González-Rodríguez",
+        "Anja Palmans",
+        "Milan Kivala",
+        "Max von Delius",
+        "Martijn Kemerink"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80693-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-80693-4",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-80693-4.pdf",
+      "code_url": null,
+      "abstract": "Abstract Electronic conductivity in organic materials is well-established and is applied in a wide range of commercial devices. These materials typically comprise either extended π-systems (organic semiconductors) or radical centers (redox polymers) as the building blocks enabling conductivity. Here, we present a class of organic molecular materials that, despite the absence of extended π-systems or radical centers, exhibit a distinct direct current conductivity in quasi-1D supramolecular stacks of small organic molecules. Long-range conductivity takes place by redox hopping. Kelvin probe force microscopy (KPFM) on thin-film devices shows that charge injection from the contacts is made possible by interfacial dipoles that shift the relevant molecular orbital levels by up to 2 eV. Supramolecular organization into fibers with lengths exceeding several micrometers enhances the macroscopic conductivity, but is not essential. While current densities are moderate, this work establishes highly polar motifs such as all- cis fluorinated cyclohexanes as enablers of conductivity beyond conventional molecular design.",
+      "tldr": "Highly polar small organic molecules lacking extended π-systems or radical centers can achieve long-range direct-current conductivity via redox hopping in quasi-1D supramolecular stacks, with interfacial dipoles enabling charge injection and supramolecular fiber order enhancing macroscopic conductivity.",
+      "affiliations": [],
+      "score": 8.1637,
+      "relevance_percentile": 88.89,
+      "score_components": {
+        "top_k": 0.8145,
+        "cluster": 0.8339,
+        "recent": 0.7949
+      },
+      "topics": [
+        "Electrochemistry",
+        "Microscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80693-4",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "High-Pressure−High-Temperature Stabilization and Physical Properties of the Triclinic Phase of VO2",
+      "authors": [
+        "Abhradeep Karmakar",
+        "Nishit Patel",
+        "François Fauth",
+        "Athinarayanan Sundaresan"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c02277",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c02277",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemmater.6c02277",
+      "code_url": null,
+      "abstract": "Abstract Vanadium dioxide (VO2) undergoes a first-order metal−insulator transition (MIT) near 340 K, accompanied by a structural transformation between the metallic rutile (R) and insulating monoclinic (M1) phases. Another insulating polymorph, the triclinic (T) phase, contains two inequivalently dimerized V−V chains, but its intrinsic properties remain largely unexplored because stabilizing undoped bulk T phase VO2 is challenging. Here, we demonstrate that the high-pressure−high-temperature (HPHT) synthesis provides a direct route to stabilizing undoped bulk T phase VO2. Temperature-dependent synchrotron X-ray diffraction reveals a sequential structural transformation T → M2 → R across the MI transition. Compared with the M1 phase, T phase VO2 exhibits enhanced low-temperature paramagnetism and a pronounced field-dependent Schottky anomaly. The deviation of the isothermal magnetization from the Brillouin function further indicates interactions among the localized magnetic moments. These observations suggest a close connection between the inequivalent V−V dimerization characteristic of the T phase and its distinct low-temperature magnetic response. Bulk T phase VO2, therefore, provides a platform for investigating the interplay among metal−metal bonding, structural distortion, and electronic correlations in correlated oxides.",
+      "tldr": "High-pressure–high-temperature synthesis stabilizes undoped bulk triclinic VO₂, which shows a T→M2→R transition and distinct low-temperature magnetic behavior linked to its inequivalent V–V dimerization, offering a platform to study metal–metal bonding, structural distortion, and electronic correlations.",
+      "affiliations": [
+        "Jawaharlal Nehru Centre for Advanced Scientific Research , , ,",
+        "CELLS-ALBA Synchrotron , Cerdanyola del Vallès , ,"
+      ],
+      "score": 8.0628,
+      "relevance_percentile": 87.04,
+      "score_components": {
+        "top_k": 0.8181,
+        "cluster": 0.8238,
+        "recent": 0.7505
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c02277",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Dynamic Evolution of the Surface Chemical State of the Rh/Cu(111) Single-Atom Alloy under Ambient Pressure of CO",
+      "authors": [
+        "Hojoon Lim",
+        "Gunnar Sly",
+        "Raphael Adewale",
+        "Maggie Rickman",
+        "Grace Miller",
+        "Adrian Hunt",
+        "E. Charles H. Sykes",
+        "Jean-Sabin McEwen",
+        "Iradwikanari Waluyo"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c14945",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c14945",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c14945",
+      "code_url": null,
+      "abstract": "Abstract The dynamic nature of single-atom alloy (SAA) catalysts under reaction conditions is critical to their function, yet often poorly understood. Here, we combine in situ ambient pressure X-ray photoelectron spectroscopy (AP-XPS) and density functional theory (DFT) to reveal how surface morphology governs the changes in the surface composition of a Rh/Cu(111) SAA model system in an ambient pressure of CO. On a defective surface rich in step edges, we observe the pressure-dependent formation of stable di- and tricarbonyl species, which drives the near-complete segregation of subsurface Rh atoms to the surface. In contrast, on a pristine, flat terrace-dominated surface, multi-carbonyl formation is suppressed, and only a partial Rh segregation is observed. DFT calculations provide the underlying thermodynamic rationale, confirming that low-coordination step sites are energetically favorable for binding multiple CO molecules, creating a strong driving force that stabilizes Rh atoms in the surface. This work demonstrates that surface defects in SAA are not necessarily passive spectators, but can be active participants that dictate the dynamic formation and chemical state of active sites in SAA catalysts.",
+      "tldr": "In situ AP-XPS and DFT show that step-edge defects on a Rh/Cu(111) single-atom alloy promote stable di- and tricarbonyl formation under CO, driving near-complete Rh segregation to the surface, whereas flat terraces suppress multi-carbonyl formation and allow only partial segregation—demonstrating that surface defects actively govern the dynamic chemical state of SAA active sites.",
+      "affiliations": [
+        "Brookhaven National Laboratory , , , ,",
+        "Myongji University , , ,",
+        "Washington State University , , , ,",
+        "Tufts University , , , ,",
+        "Pacific Northwest National Laboratory , , , ,"
+      ],
+      "score": 8.0329,
+      "relevance_percentile": 85.19,
+      "score_components": {
+        "top_k": 0.8034,
+        "cluster": 0.8136,
+        "recent": 0.7875
+      },
+      "topics": [
+        "Spectroscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c14945",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "A Strategy for High-Performance Third-Order Nonlinear Optics via Modulating Dipole Moment Components in Azine-Linked Two-Dimensional Covalent Organic Frameworks",
+      "authors": [
+        "Ziqi Li",
+        "Xiangxiang Zhou",
+        "Jiahui Chu",
+        "Ran Yao",
+        "Mingyan Li",
+        "Endian Su",
+        "Jianhong Jia"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c03036",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c03036",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemmater.6c03036",
+      "code_url": null,
+      "abstract": "Abstract Excessive in-plane π-conjugation in covalent organic frameworks (COFs) leads to increased exciton generation, thereby weakening the nonlinear optical response of COFs. Current optimization strategies primarily focus on the regulation of donor−acceptor (D−A) units and the expansion of conjugated systems, yet they generally overlook the key regulatory role of the spatial arrangement of intrinsic molecular dipole moments in the dynamic response to intense light. Two common COFsHZ-Tp and PDA-Tp were synthesized in this work. 4f phase-coherent imaging tests indicate that the HZ-Tp exhibits significantly enhanced third-order nonlinear optical properties, with a third-order nonlinear polarizability (χ(3)) as high as 94.6 × 10−6 esu and a nonlinear absorption coefficient (|β|) of 4.14 × 10−4 m/W; its overall performance is approximately 2.7 times that of the PDA-Tp. First-principles calculations indicate that, although the total dipole moments of the two COFs differ only slightly, the inherently strong polarity of the azine bond in HZ-Tp induces a spatial co-directional superposition of intralayer dipole moments, promotes intramolecular charge transfer and effectively suppresses electron−hole recombination. This results in a significant enhancement of dynamic polarization efficiency under strong light fields, which also provides an alternative approach to microscopic control strategy for the targeted design of high-performance COF nonlinear optical materials.",
+      "tldr": "Azine-linked HZ-Tp COF achieves ~2.7-fold stronger third-order nonlinear optical response than PDA-Tp by spatially co-aligning intralayer dipole moments, promoting charge transfer, and suppressing electron–hole recombination.",
+      "affiliations": [
+        "Zhejiang University of Technology , , ,"
+      ],
+      "score": 8.0272,
+      "relevance_percentile": 83.33,
+      "score_components": {
+        "top_k": 0.8055,
+        "cluster": 0.815,
+        "recent": 0.7774
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.chemmater.6c03036",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Collective Variables for Sampling Slow Hydrated-Electron Reactions. The Reduction of Urea",
+      "authors": [
+        "Wilberth A. Narvaez",
+        "Pauf Neupane",
+        "David M. Bartels",
+        "Ward H. Thompson"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03814",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03814",
+      "pdf_url": "https://pubs.acs.org/jpclcd/article-pdf/doi/10.1021/acs.jpclett.6c03814/69567579/acs.jpclett.6c03814.pdf",
+      "code_url": null,
+      "abstract": "Abstract Hydrated electrons can reduce many chemical species in the aqueous phase with these reactions exhibiting a wide range of rate constants. The intrinsically quantum-mechanical nature of the hydrated electron makes ab initio molecular dynamics a key tool for computer simulations of these processes that can complement experimental measurements and provide mechanistic insight. However, many of these reduction reactions occur on time scales that cannot be accessed by direct simulation. Here, we demonstrate that nuclear degrees of freedom can be used to define collective variables capable of describing the progress of these quantum-mechanical electron transfer reactions. Namely, we use two collective variables that capture solvent polarization and molecular distortion to identify tentative transition-state configurations for the reduction of urea via umbrella sampling and subsequently generate an ensemble of reactive trajectories.",
+      "tldr": "Using solvent polarization and molecular distortion as collective variables enables umbrella sampling and ab initio molecular dynamics to access the slow hydrated-electron reduction of urea and generate reactive trajectories.",
+      "affiliations": [
+        "University of Kansas , , , ,",
+        "University of Notre Dame , , , ,"
+      ],
+      "score": 8.009,
+      "relevance_percentile": 81.48,
+      "score_components": {
+        "top_k": 0.796,
+        "cluster": 0.8123,
+        "recent": 0.796
+      },
+      "topics": [
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03814",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Sub‐nm 2 Ferroelectric Domains via Charged 180° Walls in ZrO 2 (Adv. Mater. 71/2026)",
+      "authors": [
+        "Nashrah Afroze",
+        "Hamoon Fahrvandi",
+        "Guodong Ren",
+        "Pawan Kumar",
+        "Christopher Nelson",
+        "Sarah Lombardo",
+        "Mengkun Tian",
+        "Ping‐Che Lee",
+        "Jiayi Chen",
+        "Manifa Noor",
+        "Kisung Chae",
+        "Sanghyun Kang",
+        "Prasanna Venkat Ravindran",
+        "Matthew Bergschneider",
+        "Gwan Yeong Jung",
+        "Pravan Omprakash",
+        "Gardy K. Ligonde",
+        "Nujhat Tasneem",
+        "Dina Triyoso",
+        "Steven Consiglio",
+        "Kanda Tapily",
+        "Robert Clark",
+        "Gert Leusink",
+        "Jayakanth Ravichandran",
+        "Shimeng Yu",
+        "Andrew R Lupini",
+        "Andrew C Kummel",
+        "Kyeongjae Cho",
+        "Duk‐Hyun Choe",
+        "Nazanin Bassiri‐Gharb",
+        "Josh Kacher",
+        "Rohan Mishra",
+        "Jun Hee Lee",
+        "Asif Khan"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76051",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1002/adma.76051",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76051",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [
+        "School of Electrical and Computer Engineering Georgia Institute of Technology Atlanta Georgia USA",
+        "Department of Physics Ulsan National Institute of Science and Technology Ulsan Republic of Korea",
+        "Department of Energy Engineering School of Energy and Chemical Engineering Ulsan National Institute of Science and Technology Ulsan Republic of Korea",
+        "Institute of Materials Science and Engineering Washington University in St. Louis St. Louis Missouri USA",
+        "Center for Nanophase Materials Sciences Oak Ridge National Laboratory Oak Ridge Tennessee USA",
+        "School of Materials Science and Engineering Georgia Institute of Technology Atlanta Georgia USA",
+        "Institute of Matter and Systems Georgia Institute of Technology Atlanta Georgia USA",
+        "Department of Chemistry and Biochemistry University of California San Diego La Jolla California USA",
+        "Department of Materials Science and Engineering University of Texas Dallas Richardson Texas USA",
+        "Department of Mechanical Engineering and Material Science Washington University in St. Louis St. Louis Missouri USA",
+        "G.W.Woodruff School of Mechanical Engineering Georgia Institute of Technology Atlanta Georgia USA",
+        "TEL Technology Center America, LLC Albany New York USA",
+        "Mork Family Department of Chemical Engineering and Materials Science University of Southern California Los Angeles California USA",
+        "Samsung Advanced Institute of Technology Gyeonggi‐do Republic of Korea",
+        "Graduate School of Semiconductor Materials and Devices Engineering Ulsan National Institute of Science and Technology Ulsan Republic of Korea"
+      ],
+      "score": 7.9693,
+      "relevance_percentile": 79.63,
+      "score_components": {
+        "top_k": 0.7958,
+        "cluster": 0.82,
+        "recent": 0.7651
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.76051",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "13C and 35Cl Nuclear Magnetic Resonance Crystallography of Chlorine-Terminated MXenes",
+      "authors": [
+        "Akila M.S. Karapitiye Pathiranage",
+        "Abu Rashed Md. Shawon",
+        "Young-Hwan Kim",
+        "Yinan Yang",
+        "Lukman Yunusa",
+        "Noah L. Mason",
+        "De-en Jiang",
+        "Frédéric A. Perras",
+        "Dmitri V. Talapin",
+        "Aaron J. Rossini"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c17891",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/jacs.6c17891",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c17891",
+      "code_url": null,
+      "abstract": "Abstract MXenes are a family of two-dimensional (2D) transition metal carbides and nitrides with unique chemical and physical properties. Halide-terminated MXenes are of particular interest due to their regular surface structures and high reactivity. Here we characterize Ti3C2Cl2, Ti2CCl2, Nb2CCl2, and Zr2CCl2 MXenes with a combination of 13C and 35Cl solid-state Nuclear Magnetic Resonance (SSNMR) spectroscopy and density functional theory (DFT) computational studies. 35Cl SSNMR spectra of Ti3C2Cl2 and Ti2CCl2 reveal well-defined central transition powder patterns, with relatively small quadrupolar coupling constants, consistent with μ3 coordination of Cl to three surface Ti atoms. Planewave DFT calculations of the electric field gradient (EFG) tensors reproduce the experimentally observed 35Cl SSNMR spectra. Nb2CCl2 and Zr2CCl2 exhibit broadened 35Cl central transition powder patterns suggestive of disordered surface terminations. Distinct 13C chemical shifts are observed for the MXenes and are accurately reproduced by DFT calculations that account for coupling interactions with conduction band electrons. 2D 13C{35Cl} SSNMR experiments were performed on Ti3C2Cl2, Ti2CCl2, and Zr2CCl2 to probe the distance between 35Cl and 13C atoms of the MXenes. Notably, 13C{35Cl} spin-echo double resonance (SEDOR) dephasing curves can be measured. The 13C{35Cl} SEDOR curves can be accurately simulated by using DFT-optimized structural models as inputs to the INTERFACES computer program. These results establish the combination of SSNMR spectroscopy and DFT as a powerful approach for determining the atomic-level structures of halide-terminated MXenes and other functionalized two-dimensional materials.",
+      "tldr": "Combining 13C and 35Cl solid-state NMR with DFT calculations determines the atomic-level structure of chlorine-terminated MXenes, confirming μ3 Cl coordination and enabling Cl–C distance measurements.",
+      "affiliations": [
+        "Ames National Laboratory , , , ,",
+        "Iowa State University , , , ,",
+        "University of Chicago , , , ,",
+        "Vanderbilt University , , , ,",
+        "Argonne National Laboratory , , , ,"
+      ],
+      "score": 7.9592,
+      "relevance_percentile": 77.78,
+      "score_components": {
+        "top_k": 0.7954,
+        "cluster": 0.8091,
+        "recent": 0.7775
+      },
+      "topics": [
+        "Battery",
+        "Spectroscopy",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c17891",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Molecular Controls of Doping-Induced Chain Stiffness in Conjugated Polymers",
+      "authors": [
+        "Hang Zhang",
+        "Nicholas E. Jackson"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.jpclett.6c03812",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.jpclett.6c03812",
+      "pdf_url": "https://pubs.acs.org/jpclcd/article-pdf/doi/10.1021/acs.jpclett.6c03812/69567556/acs.jpclett.6c03812.pdf",
+      "code_url": null,
+      "abstract": "Abstract Electronic doping planarizes conjugated polymer backbones and enhances quinoidal character, but its effects on chain-scale conformations relevant to packing, orientation, and charge transport remain poorly understood. Predicting these effects is challenging because electronic delocalization and backbone rotation are nonlocally coupled. Here, we develop a coarse-grained tight-binding molecular dynamics model that incorporates nonlocal electronic contributions to backbone rotational forces to predict doping-dependent conjugation and persistence lengths. Parametrized using density functional theory for polythiophene derivatives, the model captures charged-state conformational energetics more accurately than independent torsional potentials. Simulations and systematic parameter scans reveal distinct molecular controls at the single-chain level: electronic coupling and neutral-state torsional minima govern conjugation, whereas backbone deflection angles and relative stabilities of planar conformers determine chain persistence. Consequently, doping increases conjugation while producing strongly chemistry-dependent changes in chain stiffness, including persistence-length increases approaching 500%. These findings establish molecular design principles for controlling the chain-scale structural response to doping.",
+      "tldr": "A coarse-grained tight-binding molecular dynamics model reveals that doping conjugated polymers increases conjugation while producing strongly chemistry-dependent changes in chain stiffness—persistence lengths can increase by up to 500%—governed by electronic coupling, torsional minima, backbone deflection angles, and planar-conformer stability.",
+      "affiliations": [
+        "University of Illinois at Urbana−Champaign , , , ,"
+      ],
+      "score": 7.8632,
+      "relevance_percentile": 75.93,
+      "score_components": {
+        "top_k": 0.7829,
+        "cluster": 0.8068,
+        "recent": 0.7642
+      },
+      "topics": [
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.jpclett.6c03812",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+      "authors": [
+        "Minghao Fan",
+        "Conghui Wang",
+        "Zhuoya Fang",
+        "Junjun Pei",
+        "Shenglian Luo",
+        "Kai Yin",
+        "Jinming Luo"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80998-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-80998-4",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.8306,
+      "relevance_percentile": 74.07,
+      "score_components": {
+        "top_k": 0.7759,
+        "cluster": 0.7999,
+        "recent": 0.7758
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80998-4",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Nanoconfinement Redefines Oxygen Solvation in Water",
+      "authors": [
+        "Ziyao Liu",
+        "Wanyi Fu",
+        "Gengshan Huang",
+        "Hongjun Zhang",
+        "Wei Li",
+        "Lizhe Liu",
+        "Bingcai Pan"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c18779",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/jacs.6c18779",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c18779",
+      "code_url": null,
+      "abstract": "Abstract Oxygen solubility in water is conventionally regarded as an intrinsic property of bulk water, limited by the energetic cost of accommodating nonpolar O2 within water’s cohesive hydrogen-bonded network. Yet in natural and engineered systems, water is ubiquitously confined within nanopores, where its structure and properties differ from those of bulk water, leaving the intrinsic O2 solvation behavior of confined water unresolved. Here we demonstrate that nanoconfinement redefines the oxygen solvation thermodynamics of water. At 20 °C and 0.21 atm O2, oxygen solubility in water confined within 2.1 nm hydrophilic mesoporous silica reaches 456 mg L–1, approximately 50 times the bulk-water value predicted by Henry’s law (9.1 mg L–1). Spectroscopic analyses and molecular dynamics simulations reveal that nanoconfinement reorganizes the hydrogen-bond network, weakens water–water cohesion, and lowers the free-energy cost of forming cavities for O2 accommodation. These findings establish oxygen solubility as a solvent-state-dependent property that can be modulated through nanoconfinement, rather than a fixed thermodynamic characteristic of bulk water. This work offers a conceptual framework for understanding oxygen-dependent processes in nanoscale environments across geochemistry, energy conversion, and aerobic ecosystems.",
+      "tldr": "Nanoconfinement of water in 2.1 nm hydrophilic mesoporous silica reorganizes its hydrogen-bond network and lowers the free-energy cost of O₂ cavity formation, increasing oxygen solubility to about 50 times the bulk-water value and showing that O₂ solubility is a solvent-state-dependent property rather than a fixed bulk-water constant.",
+      "affiliations": [
+        "Nanjing University , , ,",
+        "University of Science and Technology of China , , ,"
+      ],
+      "score": 7.8031,
+      "relevance_percentile": 72.22,
+      "score_components": {
+        "top_k": 0.7703,
+        "cluster": 0.8046,
+        "recent": 0.769
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/jacs.6c18779",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Dual-Band Biomimetic Optical Tactile Sensing System Based on Triboelectrification-Induced Electroluminescence for Material Recognition",
+      "authors": [
+        "Hui Yu",
+        "Zheng Tan",
+        "Yun Liu",
+        "Wei Peng"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c14399",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c14399",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c14399",
+      "code_url": null,
+      "abstract": "Abstract Tactile material recognition is important for embodied intelligence, human−machine interaction, and intelligent manufacturing. Yet existing optical tactile sensors remain limited in their ability to directly and reliably resolve material-dependent differences. Here, we report a three-channel, dual-band biomimetic optical tactile sensing system based on triboelectrification-induced electroluminescence (TIEL). The system integrates two material-sensing channels and one pressure-reference channel, enabling material-dependent triboelectric differences generated during sliding contact to be converted into reproducible dual-band optical responses. By combining pressure-compensated feature extraction from static images and video windows with a LightGBM-based multiclass classifier evaluated on held-out videos under a source-group-stratified splitting strategy, followed by confidence-weighted cross-window voting, the system achieved video-level recognition of 12 material classes with an overall accuracy of 93.27%, while maintaining consistent performance within the present sample sources across different sample sizes and acquisition batches. The device also exhibits stable optical responses under the tested operating conditions and after more than 2.7 × 105 cycles, highlighting its potential as a compact material-perception module for robotic end effectors.",
+      "tldr": "This paper presents a three-channel dual-band biomimetic optical tactile sensing system based on triboelectrification-induced electroluminescence that converts sliding-contact triboelectric differences into reproducible optical responses and, using pressure-compensated features and a LightGBM classifier, achieves 93.27% video-level recognition across 12 material classes with stable operation over 2.7×10^5 cycles.",
+      "affiliations": [
+        "Dalian University of Technology , , ,"
+      ],
+      "score": 7.724,
+      "relevance_percentile": 70.37,
+      "score_components": {
+        "top_k": 0.7621,
+        "cluster": 0.804,
+        "recent": 0.7507
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c14399",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Over 95% Optical Reflectance From Structurally Modulated All‐Biopolymer Multilayers (Adv. Mater. 71/2026)",
+      "authors": [
+        "Takaaki Kasuga",
+        "Ami Mizui",
+        "Shun Ishioka",
+        "Yintong Huang",
+        "Yuto Kaku",
+        "Tsuguyuki Saito",
+        "Tatsuya Namba",
+        "Yohsuke Goi",
+        "Hirotaka Koga",
+        "Masaya Nogi"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76053",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1002/adma.76053",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76053",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [
+        "SANKEN (The Institute of Scientific and Industrial Research) The University of Osaka Osaka Japan",
+        "Environmental Substances and Materials Research Program (ESMR), Institute for Earth and Material Sciences (EMS) Japan Agency for Marine‐Earth Science and Technology (JAMSTEC) Kanagawa Japan",
+        "Graduate School of Agricultural and Life Sciences The University of Tokyo Tokyo Japan",
+        "DKS Co. Ltd. Kyoto Japan"
+      ],
+      "score": 7.7222,
+      "relevance_percentile": 68.52,
+      "score_components": {
+        "top_k": 0.7609,
+        "cluster": 0.8011,
+        "recent": 0.7572
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.76053",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+      "authors": [
+        "Xin Cheng",
+        "Wenjie Liu",
+        "Yiqing Niu",
+        "Deao Xu",
+        "Hai Qian"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80814-z",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-80814-z",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.6458,
+      "relevance_percentile": 66.67,
+      "score_components": {
+        "top_k": 0.7636,
+        "cluster": 0.7753,
+        "recent": 0.7511
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80814-z",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Magnesium Ion Gradient-Encoded Spatiotemporal DNA Polymerization and Depolymerization in a Hydrogel Microchip",
+      "authors": [
+        "Nandha Kumar Ettikkan",
+        "Ekta Shandilya",
+        "Subhabrata Maiti"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05665",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05665",
+      "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c05665/69567632/acs.nanolett.6c05665.pdf",
+      "code_url": null,
+      "abstract": "Abstract Morphogen gradients generate spatial patterns in biological systems by converting chemical concentrations into positional information through reaction-diffusion processes. Spatially programmable biomaterials capable of autonomously responding to chemical gradients are highly desirable for adaptive materials and bioinspired systems. Here, we show that Mg2+, beyond its role as an enzymatic cofactor, functions as an information-bearing chemical signal that spatially programs DNA synthesis and degradation by DNA polymerase I (DNAP-I) in a hydrogel microfluidic device. A diffusing Mg2+ gradient transforms the intrinsic bifunctionality of a single enzyme into a morphogen-responsive reaction-diffusion system, translating an enzymatic threshold into positional information. Simulations and DNA-incorporated agarose hydrogel microfluidic experiments consistently show localized polymerization at a 1 mM Mg2+ source, whereas higher source concentrations (10 and 50 mM) generate proximal depolymerization and distal polymerization. This chemically encoded strategy establishes a general design principle for programmable reaction-diffusion biomaterials to DNA nanotechnology.",
+      "tldr": "This paper shows that a diffusing Mg²⁺ gradient acts as a morphogen-like chemical signal in a hydrogel microfluidic device, spatially programming DNA polymerase I activity to produce localized DNA polymerization at low source concentration and proximal depolymerization with distal polymerization at higher concentrations.",
+      "affiliations": [
+        "Indian Institute of Science Education and Research (IISER) Mohali , , , - ,",
+        "Johns Hopkins University , , , ,"
+      ],
+      "score": 7.6384,
+      "relevance_percentile": 64.81,
+      "score_components": {
+        "top_k": 0.7539,
+        "cluster": 0.7889,
+        "recent": 0.7511
+      },
+      "topics": [
+        "Battery",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acs.nanolett.6c05665",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Scalable nanoengineering of large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton",
+      "authors": [
+        "Yuhang Guo",
+        "Yanhui Zhang",
+        "Yingjian Guo",
+        "Peter Müller-Buschbaum",
+        "Stephan V. Roth",
+        "Jianli Wang",
+        "Hong Wu",
+        "Shaoyun Guo"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-81291-0",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-81291-0",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Translating the exceptional thermal conductivity of individual polymer nanofibers into large-area films with uniform in-plane heat dissipation remains a formidable challenge, primarily due to the difficulty in pre-constructing a homogeneous precursor that dictates final morphology. A scalable nanoengineering strategy is proposed to directly fabricate a homogeneous, isotropically oriented crystal network precursor via orchestrating in-plane isotropic chain alignment in a three-dimensional combined force field (3D-CFF) during gel casting. This designed precursor ensures uniform stress transmission during subsequent biaxial stretching, yielding a homogeneous macroscopic nanocrystalline skeleton composed of aligned 25-60 nm nanofibrils with uniform in-plane orientation in polyethylene. The resulting film exhibits a directionally uniform in-plane thermal diffusion and a high model-derived effective in-plane thermal conductivity of approximately 30 W m⁻¹ K⁻¹. Multiscale characterization links this high and directionally uniform thermal response to the homogeneous fibril diameter, spacing, and in-plane orientation inherited from the precursor structure. The demonstrated 3D-CFF strategy thus provides a general and scalable pathway to flexible, lightweight, electrically insulating, and chemically stable thermal management materials for next-generation electronics.",
+      "tldr": "A scalable 3D combined-force-field gel-casting and biaxial-stretching strategy creates a homogeneous nanocrystalline skeleton in polyethylene films, enabling uniform in-plane thermal conductivity of ~30 W m⁻¹ K⁻¹ over large areas.",
+      "affiliations": [],
+      "score": 7.6321,
+      "relevance_percentile": 62.96,
+      "score_components": {
+        "top_k": 0.7548,
+        "cluster": 0.7909,
+        "recent": 0.7429
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-81291-0",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Hypoxia‐Tolerant Supramolecular Nanomicelles for Pyroptosis‐Enhanced NIR‐II Phototheranostics (Adv. Mater. 71/2026)",
+      "authors": [
+        "Xing Wang",
+        "Kunyan Dong",
+        "Zhichao Wang",
+        "Yuqi Tang",
+        "Quan Li"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76049",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1002/adma.76049",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76049",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [
+        "Institute of Intelligent Materials Southeast University Nanjing China",
+        "School of Intelligent Science and Engineering Southeast University Wuxi China"
+      ],
+      "score": 7.5912,
+      "relevance_percentile": 61.11,
+      "score_components": {
+        "top_k": 0.7516,
+        "cluster": 0.785,
+        "recent": 0.7391
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.76049",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Cu2+-mediated Pt1Cu nanocluster alloy for anaerobic photoconversion of propane",
+      "authors": [
+        "Xiaomin Lao",
+        "Xinyu Song",
+        "Huanmin Liu",
+        "Zhuizhui Su",
+        "Chen Yang",
+        "Peng Zhou",
+        "Shaojun Guo"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-81157-5",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-81157-5",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Photocatalytic anaerobic propane dehydrogenation can theoretically co-produce propylene and hydrogen with an atom utilization efficiency of 100% under ambient condition, yet its practical implementation is limited by the lack of strategies to construct structurally robust active centers for inert methyl-group activation. In this work, we report an aqueous Cu 2+ -mediated strategy to activate and stabilize an atomically dispersed Pt-decorated Cu nanocluster alloy supported on TiO 2 (Pt 1 /Cu NC -TiO 2 ) for boosting propane activation. Detailed spectroscopy combined with first-principles simulations reveals that aqueous-Cu 2+ -derived Pt-Cu active center accelerates propane C( sp 3 )–H cleavage by lowering its reaction energy from 1.45 eV to 0.26 eV. Consequently, Cu 2+ -mediated Pt 1 /Cu NC -TiO 2 achieves a stable propylene production rate of 1267.4 μmol g −1 h −1 with a selectivity of 92.8%, accompanied by hydrogen co-production, while the Cu 2+ -free system loses 98% activity within 12 h. Here, we show the use of aqueous metal ions to engineer and stabilize highly active sites for photocatalytic methyl-group activation.",
+      "tldr": "A Cu²⁺-mediated strategy stabilizes atomically dispersed Pt on Cu nanocluster alloy supported on TiO₂, enabling efficient and durable anaerobic photocatalytic propane dehydrogenation to propylene and hydrogen by markedly lowering the C(sp³)–H cleavage energy.",
+      "affiliations": [],
+      "score": 7.5391,
+      "relevance_percentile": 59.26,
+      "score_components": {
+        "top_k": 0.7468,
+        "cluster": 0.7735,
+        "recent": 0.7421
+      },
+      "topics": [
+        "Spectroscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-81157-5",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Remote‐Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation (Adv. Mater. 71/2026)",
+      "authors": [
+        "Xinming Yu",
+        "Yi Lu",
+        "Xiaomiao Yu",
+        "Shang Jia",
+        "Yuru Ma",
+        "Ruicun Liu",
+        "Xin Mu",
+        "Yanfang Su",
+        "Xingwen Sun",
+        "Yefeng Shen",
+        "Xin Li",
+        "Xiuyun Liu",
+        "Zhiyuan Shi"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76052",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1002/adma.76052",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76052",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [
+        "School of Pharmaceutical Science and Technology Faculty of Medicine Tianjin University Tianjin China",
+        "State Key Laboratory of Advanced Medical Materials and Devices Medical School Tianjin University Tianjin China",
+        "Neurocritical Care Medicine Innovation Center Ministry of Education Tianjin University Tianjin China",
+        "DWI‐Leibniz Institute for Interactive Materials Aachen Germany",
+        "Global R&amp;D Innovation Center Inner Mongolia Mengniu Dairy (Group) Co. Ltd. Hohhot China",
+        "Department of Radiology Peking University Third Hospital Beijing China",
+        "Department of Thoracic Surgery Beijing Friendship Hospital Capital Medical University Beijing China",
+        "Department of Coloproctology The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University Wenzhou Zhejiang China",
+        "State Key Laboratory of Transvascular Implantation Devices The Second Affiliated Hospital Zhejiang University School of Medicine Hangzhou China"
+      ],
+      "score": 7.4937,
+      "relevance_percentile": 57.41,
+      "score_components": {
+        "top_k": 0.741,
+        "cluster": 0.7712,
+        "recent": 0.7375
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1002/adma.76052",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Polyzwitterionic Bottle-Brush Architecture Combining Excellent Antifouling and Permeability in Ultrafiltration Membranes for Advanced Wastewater Treatment",
+      "authors": [
+        "Mingrui Yang",
+        "Mahaveer A. Halakarni",
+        "Kefan Zhang",
+        "Muhammad Y. Bashouti",
+        "Roy Bernstein"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c19764",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c19764",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c19764",
+      "code_url": null,
+      "abstract": "Abstract Membrane fouling limits the long-term performance of ultrafiltration systems in wastewater treatment applications. Grafting polyzwitterionic brushes mitigates fouling through hydration and steric repulsion; however, this often reduces permeability and impairs the selectivity−permeability trade-off. In addition, certain architectures lack chemical stability under the harsh chemical cleaning conditions required for practical membrane operation. Here, we demonstrate that bottle-brush polyzwitterionic architectures with amide-based backbone brushes maintain excellent antifouling properties while overcoming both permeability and stability limitations for long-term wastewater treatment applications. Poly(2-hydroxyethyl methacrylate)-g-poly(sulfobetaine methacrylate) [poly(HEMA-g-SBMA)] bottle brushes were grafted onto polyethersulfone ultrafiltration membranes via two-step surface-initiated atom transfer radical polymerization. Bottle-brush-modified membranes exhibited superior antifouling performance compared with linear polySBMA brushes at similar grafting degrees and excellent antifouling resistance and molecular-weight cut-off comparable to pseudo-bottle-brush architectures, but with twofold higher water permeance. To enhance acid chemical stability, the ester-containing polyHEMA backbone was replaced with amide-based poly(N-(3-aminopropyl)methacrylamide), yielding poly(APMA-g-SBMA) bottle-brush membranes with improved acid resistance. Filtration experiments using a real secondary effluent for 5−7 days at a realistic 95% water recovery demonstrated sustained permeability, significantly reduced fouling accumulation, high water quality, and stability during repeated acid cleaning. Surface analyses and quartz crystal microbalance measurements revealed substantially reduced bacterial and organic deposition. Kelvin probe and electrostatic force microscopy provided mechanistic insights into relationships among brush architecture, surface hydration, electrostatic properties, and fouling resistance. This work demonstrates that bottle-brush polyzwitterionic architectures effectively achieve a favorable permeance−selectivity balance while improving antifouling performance and chemical stability for advanced wastewater treatment.",
+      "tldr": "Grafting amide-based bottle-brush polyzwitterionic architectures onto ultrafiltration membranes achieves high antifouling performance, doubled water permeance relative to comparable pseudo-bottle-brush designs, and improved acid-cleaning stability, enabling sustained performance in real wastewater treatment.",
+      "affiliations": [
+        "Ben-Gurion University of the Negev , , Campus Sde Boker , ,"
+      ],
+      "score": 7.4929,
+      "relevance_percentile": 55.56,
+      "score_components": {
+        "top_k": 0.741,
+        "cluster": 0.7706,
+        "recent": 0.738
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c19764",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+      "authors": [
+        "Haechan Park",
+        "Donghyung Shin",
+        "Hyegyeong Hwang",
+        "Kihyun Sim",
+        "Minji Kim",
+        "Yerin Kim",
+        "Jihyeon Jang",
+        "Jiwoo Kim",
+        "Juyeong Lee",
+        "Jinyeong Park",
+        "Sehyun Kim",
+        "Junmin Lee",
+        "Seunguk Yang",
+        "Kyoseung Sim"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80566-w",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-80566-w",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 7.4531,
+      "relevance_percentile": 53.7,
+      "score_components": {
+        "top_k": 0.7349,
+        "cluster": 0.7772,
+        "recent": 0.7236
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80566-w",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Preparing Uniform Ionic Liquid Nanodroplets via Solute-Induced Phase Separation",
+      "authors": [
+        "Wanwan Cao",
+        "Enlin Xi",
+        "Yuying Yang",
+        "Ruoxu Wang",
+        "Xueyang Liu",
+        "Hongyu Chen"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c17561",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c17561",
+      "pdf_url": "https://pubs.acs.org/aamick/article-pdf/doi/10.1021/acsami.6c17561/69567177/am-2026-17561a.pdf",
+      "code_url": null,
+      "abstract": "Abstract Ionic liquids (ILs) feature high viscosity and surface tension, which present a substantial obstacle to the fabrication of nanoscale droplets. To overcome this bottleneck, we adapted a solute-induced phase separation (SIPS) strategy for IL systems. In this route, IL species are produced through salt metathesis, and subsequently undergo nucleation and growth to form IL nanodroplets, a process analogous to the synthesis of solid nanoparticles. The resulting IL nanodroplets are then encapsulated via in situ silane hydrolysis and condensation, affording IL@silica nanocapsules with an average diameter of 360 nm. Their liquid core volume (d = 310 nm) is about 6−9 orders of magnitude lower than that of conventional micrometer-sized IL droplets. By systematically investigating the compatibility between silane precursors and the ILs, we show that the interfacial packing of the IL alkyl chains is a critical factor, thereby establishing a general design principle for diverse ILs. We further incorporate Candida antarctica lipase B (CALB) into IL nanodroplets to give CALB@IL@silica nanoreactors. They show excellent enzymatic activity, enhanced stability against thermal stress and denaturants, and improved recyclability. This work establishes a facile route toward the nanosizing, stabilization, and functionalization of ILs and provides insights into the rational design of IL-derived nanoreactors.",
+      "tldr": "The paper reports a solute-induced phase separation route to fabricate uniform ionic liquid@silica nanocapsules (~360 nm) via salt metathesis and in situ silica encapsulation, identifies IL alkyl-chain interfacial packing as a key design factor, and demonstrates their use as enzyme nanoreactors with enhanced stability and recyclability.",
+      "affiliations": [
+        "Nanjing Tech University , , , ,",
+        "Westlake University , , 600 Dunyu Road , , ,",
+        "Westlake Institute for Advanced Study , , 18 Shilongshan Road , , ,"
+      ],
+      "score": 7.4125,
+      "relevance_percentile": 51.85,
+      "score_components": {
+        "top_k": 0.7343,
+        "cluster": 0.7715,
+        "recent": 0.7132
+      },
+      "topics": [
+        "Electrochemistry"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsami.6c17561",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Partial Floating-Gate-Controlled WSe2 Negative-Differential-Transconductance Device for Programmable Complete Ternary Logic",
+      "authors": [
+        "Juncheol Kang",
+        "Taehyuk Jang",
+        "Jeong-Ick Cho",
+        "Hyeonsik Park",
+        "Sungsoo Lee",
+        "Hojin Choi",
+        "Sehee Lee",
+        "Jaeyun Kou",
+        "Dongsoo Kim",
+        "Ji Hwan Lee",
+        "Maksim Andreev",
+        "Byeongchan Kim",
+        "Oh Yeong Gong",
+        "Saeroonter Oh",
+        "Jeehwan Kim",
+        "Jin-Hong Park"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c18191",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acsnano.6c18191",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c18191",
+      "code_url": null,
+      "abstract": "Abstract Negative differential transconductance (NDT) enables ternary logic by forming a stable intermediate state through matching with a load. Building a functionally complete gate set, however, requires tuning the NDT characteristic and matching it to different loads without distorting the slope that sets the intermediate state. This tunability can be sought within a single ambipolar WSe2 channel as a homojunction, but existing approaches fix the NDT irreversibly at fabrication or add a separate control electrode. Here, a partial floating gate (PFG) is placed beneath a WSe2 channel. Charge stored in the PFG induces a potential step that forms an internal homojunction within the channel, giving W-shaped NDT with no compositional interface. Because the step is set electrically, the operating voltage window and polarity of the NDT are reconfigured after fabrication while the branch steepness needed for the intermediate state is preserved. The full-floating-gate load is likewise programmed in threshold voltage and polarity. Circuit simulations based on measured transfer curves verify the gates required for a functionally complete ternary logic set: the negative, standard, and positive ternary inverters together with the ternary NAND and NOR. Electrically reconfigurable homojunction NDT thus offers a versatile basis for multivalued logic.",
+      "tldr": "A partial floating gate beneath a WSe₂ channel electrically induces an internal homojunction that enables reconfigurable W-shaped negative-differential-transconductance behavior, allowing post-fabrication programming of complete ternary logic gates.",
+      "affiliations": [
+        "Sungkyunkwan University , , ,",
+        "Massachusetts Institute of Technology , , , ,"
+      ],
+      "score": 7.3665,
+      "relevance_percentile": 50.0,
+      "score_components": {
+        "top_k": 0.7391,
+        "cluster": 0.7564,
+        "recent": 0.7008
+      },
+      "topics": [
+        "Battery",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c18191",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
+      "authors": [
+        "Zixin Yang",
+        "Xueyu Wang",
+        "Shan Wang",
+        "Zhirui He",
+        "Weiwei Tan",
+        "Qinyu Duan",
+        "Ping Ji",
+        "Shanshan Hu",
+        "Tao Chen"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80714-2",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1038/s41467-026-80714-2",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Abstract Hydrogels are promising soft materials for applications that require strong interfacial interactions and mechanical robustness; however, simultaneously achieving high adhesion, strength, and toughness remains a fundamental material challenge. In this study, we introduce a reversible molecular zipper design strategy in which integrates catechol–metal coordination is integrated with adaptable hydrogen-bond networks to regulate the balance between interfacial adhesion and bulk mechanical reinforcement. Inspired by mussel byssal structures, this strategy involves the use of catechol grafting to modulate intermolecular interactions within a polyvinyl alcohol (PVA) matrix, whereas vanadium coordination promotes network reconstruction and mechanical reinforcement. Catechol grafting transforms the PVA model matrix, which is initially in a zipped state, into an unzipped, adhesive network. This network can then be strategically rezipped through vanadium coordination and pH regulation, thereby restoring cohesion and toughness. Catechol–vanadium coordination can be repeatedly regulated, thereby enabling the reversible reorganization of intermolecular interactions. Here, the term reversible refers specifically to molecular coordination/decoordination within the molecular zipper, rather than to complete recovery of the initial macroscopic properties over repeated cycles. The design principle is further demonstrated to be generalizable across polymers, catechols, and metal ions. This work establishes a mechanistic framework for designing hydrogels that overcome the long-standing adhesion–mechanics trade-off.",
+      "tldr": "This paper introduces a reversible molecular zipper strategy that combines catechol–metal coordination with adaptable hydrogen-bond networks in PVA hydrogels, using catechol grafting to “unzip” the network for adhesion and vanadium coordination/pH regulation to “rezip” it for cohesion and toughness, thereby overcoming the adhesion–mechanics trade-off.",
+      "affiliations": [],
+      "score": 7.3484,
+      "relevance_percentile": 48.15,
+      "score_components": {
+        "top_k": 0.7293,
+        "cluster": 0.7533,
+        "recent": 0.721
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1038/s41467-026-80714-2",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
+    {
+      "title": "Rheologically Programmed Liquid Crystal Elastomer Fiber for Multimodal Biomimetic Actuation",
+      "authors": [
+        "Lei Fu",
+        "Shengzhao Li",
+        "Yuxuan Wu",
+        "Wenhao Liu",
+        "Shen Yuan",
+        "Shuang Xia",
+        "Qianzuo Liu",
+        "Ju Bai",
+        "Yongjiang Wang",
+        "Ting Zhang",
+        "Tie Li"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c21303",
+      "arxiv_id": null,
+      "published_at": "2026-12-19",
+      "article_url": "https://doi.org/10.1021/acsnano.6c21303",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c21303/69567673/acsnano.6c21303.pdf",
+      "code_url": null,
+      "abstract": "Abstract Precisely programming internal orientation fields during continuous fiber fabrication remains a fundamental challenge for realizing programmable multimodal actuation in liquid crystal elastomers. Here, a scalable rheological programming strategy was developed to manufacture liquid crystal elastomer fibers in bulk with distinct symmetry-breaking actuation behaviors. A unified continuum framework links the programmed orientational fields to active strain distributions and the resulting force and moment resultants governing axial contraction, phototropic bending, and helical coiling. In addition, it was demonstrated that weaving these programmed fibers into braided architectures enables substantial macroscopic mechanical output, allowing the actuator to lift an absolute payload of 10 g, corresponding to approximately 1748 times its self-weight. Furthermore, the intrinsic photothermal-mechanical coupling facilitates versatile practical applications, evidenced by autonomous, omnidirectional phototropic tracking and biomimetic spiral climbing behaviors. Crucially, the fibers retain over 90% of their NIR-induced actuation performance under combined cryogenic and UV exposure, following 24 h of liquid nitrogen immersion at −196 °C and UV aging. A space-inspired active hinge demonstration further illustrates their potential for structural integration. This work provides a scalable processing framework for programmable LCE fiber actuators toward next-generation soft robotics and integrated active structures.",
+      "tldr": "This paper presents a scalable rheological programming strategy for fabricating liquid crystal elastomer fibers with programmable orientation fields, enabling multimodal actuation—including axial contraction, phototropic bending, and helical coiling—as well as high-load braided actuators (~1748× self-weight), autonomous phototropic tracking and spiral climbing, and robust performance under cryogenic and UV exposure.",
+      "affiliations": [
+        "University of Science and Technology of China (USTC) , , , ,",
+        "i-Lab, Suzhou Institute of Nano-Tech and Nano-Bionics (SINANO), Chinese Academy of Sciences (CAS) , , ,",
+        "Gusu Laboratory for Materials Science , , ,",
+        "Jiangnan University , , , ,"
+      ],
+      "score": 7.3121,
+      "relevance_percentile": 46.3,
+      "score_components": {
+        "top_k": 0.7266,
+        "cluster": 0.7575,
+        "recent": 0.7033
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-21",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "key": "doi:10.1021/acsnano.6c21303",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "seen_dates": [
+        "2026-12-21"
+      ],
+      "recommendations_by_date": {
+        "2026-12-21": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null
+        }
+      }
+    },
     {
       "title": "Real-space visualization of concerted electron-nuclear motion in Rydberg-state charge transfer via ultrafast electron diffraction",
       "authors": [
