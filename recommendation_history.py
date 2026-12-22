@@ -82,7 +82,11 @@ def select_recommendations(ranked: list, history: dict[str, str], max_papers: in
         paper.previous_recommended_at = previous
         paper.recommendation_status = "repeat_highlight" if cooling else "revisit" if previous else "new"
         (recent if cooling else fresh).append(paper)
-    ordered = fresh + recent
+    followed = [paper for paper in fresh
+                if getattr(paper, "followed_authors", []) and paper.recommendation_status == "new"]
+    ordinary = [paper for paper in fresh
+                if not (getattr(paper, "followed_authors", []) and paper.recommendation_status == "new")]
+    ordered = followed + ordinary + recent
     return ordered if max_papers == -1 else ordered[:max_papers]
 
 

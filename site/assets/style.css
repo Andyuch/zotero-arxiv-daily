@@ -736,3 +736,7 @@ a { color: inherit; }
 }
 
 /* Mobile viewport overflow guard: keep all archive content inside iOS Safari. */
+
+/* Followed-author metadata is separate from relevance and reading state. */
+.followed-chip { background: #fff2d6; color: #855100; border-color: #e6c789; }
+.followed-filter { display: inline-flex; align-items: center; gap: .45rem; margin: .3rem 0 .7rem; font-size: .85rem; }

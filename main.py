@@ -1,5 +1,5 @@
 import argparse
-from datetime import date
+from datetime import date, datetime, timezone
 import os
 import random
 import re
@@ -24,7 +24,8 @@ from daily_digest import prepare_digest, prepare_empty
 from llm import set_global_llm
 from paper import ArxivPaper
 from recommender import rerank_paper
-from sources import deduplicate_papers, fetch_crossref_papers
+from sources import deduplicate_papers, fetch_crossref_papers, fetch_followed_papers
+from followed_authors import load_followed, annotate_followed, new_followed
 from site_builder import update_site_archive
 from recommendation_history import load_history, select_recommendations, save_history
 from crossref_ingestion import (
@@ -447,6 +448,19 @@ if __name__ == "__main__":
     papers = get_arxiv_paper(args.arxiv_query, args.debug)
     logger.info("arXiv candidates: {}", len(papers))
 
+    # The tracked-author catalog is public, optional and independent of the
+    # Zotero corpus. Debug runs do not make the extra network requests.
+    catalog = []
+    if not args.debug:
+        try:
+            catalog = load_followed()
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            logger.warning("Optional followed-author catalog unavailable ({}); continuing.", type(exc).__name__)
+    crossref_now = datetime.now(timezone.utc)
+    followed_status = None
+    if catalog:
+        followed_status = {"total": len(catalog), "checked": 0, "new_matches": 0, "shown": 0}
+
     observed_journal_papers = []
     crossref_failed = False
     crossref_ingestion_history = (
@@ -465,6 +479,7 @@ if __name__ == "__main__":
                 groups=args.journal_groups,
                 rows_per_journal=args.crossref_rows_per_journal,
                 mailto=args.crossref_mailto,
+                now=crossref_now,
             )
             observed_journal_papers = list(journal_papers)
             journal_papers, overlap_repeats = partition_unseen_crossref(
@@ -483,6 +498,19 @@ if __name__ == "__main__":
                 "Crossref retrieval failed; continuing with arXiv candidates only: {}",
                 exc,
             )
+
+    if catalog:
+        if args.enable_crossref:
+            try:
+                extra, checked = fetch_followed_papers(catalog, mailto=args.crossref_mailto, now=crossref_now)
+                followed_status["checked"] = checked
+                observed_journal_papers.extend(extra)
+                unseen_extra, _ = partition_unseen_crossref(extra, crossref_ingestion_history)
+                papers.extend(unseen_extra)
+            except Exception as exc:
+                logger.warning("Optional followed-author retrieval failed ({}); continuing.",
+                               type(exc).__name__)
+        annotate_followed(papers, catalog)
 
     before_dedup = len(papers)
     papers = deduplicate_papers(papers)
@@ -506,10 +534,17 @@ if __name__ == "__main__":
     else:
         logger.info("Reranking unified paper pool...")
         papers = rerank_paper(papers, corpus)
+        ranked = papers
         papers = select_recommendations(
-            papers, history, args.max_paper_num, args.recommendation_cooldown_days,
+            ranked, history, args.max_paper_num, args.recommendation_cooldown_days,
             today=digest_day,
         )
+        if followed_status is not None:
+            followed_status["new_matches"] = sum(new_followed(p) for p in ranked)
+            followed_status["shown"] = sum(new_followed(p) for p in papers)
+            logger.info("Followed authors: {}/{} Crossref searches complete; {} new matches, {} selected.",
+                        followed_status["checked"], followed_status["total"],
+                        followed_status["new_matches"], followed_status["shown"])
         logger.info("Selected {} papers ({} repeat highlights).", len(papers),
                     sum(p.recommendation_status == "repeat_highlight" for p in papers))
         if args.use_llm_api:
@@ -524,9 +559,10 @@ if __name__ == "__main__":
             logger.info("Using Local LLM as global LLM.")
             set_global_llm(lang=args.language)
 
-    html = render_email(papers)
+    html = render_email(papers, followed_status=followed_status)
     if args.prepare_dir:
-        prepare_digest(args.prepare_dir, digest_day, papers, observed_journal_papers, html)
+        prepare_digest(args.prepare_dir, digest_day, papers, observed_journal_papers, html,
+                       followed_status=followed_status)
         logger.success("Prepared digest for {}; no SMTP or live archive changes.", digest_day)
         sys.exit(0)
 
@@ -555,7 +591,7 @@ if __name__ == "__main__":
     save_history(papers, args.site_output_dir)
     if args.publish_site:
         try:
-            archive_path = update_site_archive(papers, args.site_output_dir)
+            archive_path = update_site_archive(papers, args.site_output_dir, followed_status=followed_status)
             logger.info("Updated research archive at {}.", archive_path)
         except Exception as exc:
             logger.warning(

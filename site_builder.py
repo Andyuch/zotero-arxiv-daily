@@ -104,6 +104,7 @@ def _record_from_paper(paper, seen_date: str) -> dict:
         "seen_date": seen_date,
         "recommendation_status": getattr(paper, "recommendation_status", "new"),
         "previous_recommended_at": getattr(paper, "previous_recommended_at", None),
+        "followed_authors": list(getattr(paper, "followed_authors", [])),
     }
     record["key"] = _paper_key(record)
     return record
@@ -122,7 +123,10 @@ def _rebuild_index(data_dir: Path) -> dict:
 
         date = payload.get("date") or path.stem
         records = payload.get("papers", [])
-        day_counts.append({"date": date, "count": len(records)})
+        day_info = {"date": date, "count": len(records)}
+        if "followed_status" in payload:
+            day_info["followed_status"] = payload["followed_status"]
+        day_counts.append(day_info)
 
         for record in records:
             key = record.get("key") or _paper_key(record)
@@ -139,15 +143,19 @@ def _rebuild_index(data_dir: Path) -> dict:
                 existing["last_seen"] = max(existing["last_seen"], date)
                 if date not in existing["seen_dates"]:
                     existing["seen_dates"].append(date)
-            by_key[key]["recommendations_by_date"][date] = {
+            day_recommendation = {
                 "recommendation_status": record.get("recommendation_status", "new"),
                 "previous_recommended_at": record.get("previous_recommended_at"),
             }
+            if "followed_authors" in record:
+                day_recommendation["followed_authors"] = record["followed_authors"]
+            by_key[key]["recommendations_by_date"][date] = day_recommendation
 
     papers = sorted(
         by_key.values(),
         key=lambda p: (
             p.get("last_seen", ""),
+            bool(p.get("followed_authors") and p.get("recommendation_status", "new") == "new"),
             p.get("relevance_percentile", 0),
             p.get("score", 0),
         ),
@@ -169,7 +177,7 @@ def _rebuild_index(data_dir: Path) -> dict:
     }
 
 
-def build_daily_payload(papers: list, day: date | None = None) -> dict:
+def build_daily_payload(papers: list, day: date | None = None, *, followed_status=None) -> dict:
     """Create a serializable digest without writing the published archive."""
     today = (day or datetime.now(timezone.utc).date()).isoformat()
     records = [_record_from_paper(paper, today) for paper in papers]
@@ -178,6 +186,7 @@ def build_daily_payload(papers: list, day: date | None = None) -> dict:
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(records),
         "papers": records,
+        **({"followed_status": followed_status} if followed_status is not None else {}),
     }
 
 
@@ -207,6 +216,6 @@ def publish_daily_payload(daily_payload: dict, output_dir: str = "site") -> Path
     return index_path
 
 
-def update_site_archive(papers: list, output_dir: str = "site") -> Path:
+def update_site_archive(papers: list, output_dir: str = "site", *, followed_status=None) -> Path:
     """Persist today's selected recommendations and rebuild the site index."""
-    return publish_daily_payload(build_daily_payload(papers), output_dir)
+    return publish_daily_payload(build_daily_payload(papers, followed_status=followed_status), output_dir)
