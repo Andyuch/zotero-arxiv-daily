@@ -1,0 +1,1233 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T18:47:34.717535+00:00",
+  "count": 30,
+  "papers": [
+    {
+      "title": "Imaging Molecular Interactions on the Gas/Water Interface of an Electrogenerated Hydrogen Nanobubble",
+      "authors": [
+        "Isaac K. Araki",
+        "Wes R. Leininger",
+        "Nicholas K. Wong",
+        "Bo Zhang"
+      ],
+      "journal": "Langmuir",
+      "source": "Crossref",
+      "doi": "10.1021/acs.langmuir.6c05767",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acs.langmuir.6c05767",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.langmuir.6c05767",
+      "code_url": null,
+      "abstract": "Abstract Herein, we report the study of electrostatic interactions between two charged fluorophores on the surface of a hydrogen nanobubble supported on a transparent indium tin oxide (ITO) electrode. We use single-molecule fluorescence microscopy to image how charged fluorophore molecules adsorb and interact with each other on the nanoscale gas–water interface of a H2 nanobubble. Our results show that the charged fluorophores generally exclude coadsorption on the same nanobubble surface when they carry the same type of charge. When oppositely charged molecules are used in the same solution, different fluorophores can work collaboratively and colabel surface nanobubbles resulting in enhanced fluorescence intensity and prolonged residence time. Our results suggest that the enhanced colabeling rate originates from the electrostatic interaction between oppositely charged fluorophores. Our results also suggest that charged fluorophores may form ion pairs in solution and on the nanobubble surface. This study opens potential avenues for studying molecular interactions and reactions on the surface of a nanobubble, which may be viewed as a model system for a nanoscale gas–water interface.",
+      "tldr": "Single-molecule fluorescence microscopy shows that like-charged fluorophores exclude coadsorption on an electrogenerated H₂ nanobubble surface, whereas oppositely charged fluorophores interact electrostatically, form ion pairs, and colabel the gas–water interface, enhancing fluorescence intensity and residence time.",
+      "affiliations": [
+        "University of Washington , , , ,"
+      ],
+      "score": 8.1965,
+      "relevance_percentile": 96.45,
+      "score_components": {
+        "top_k": 0.8118,
+        "cluster": 0.8431,
+        "recent": 0.8042
+      },
+      "topics": [
+        "Battery",
+        "Microscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [
+        "Bo Zhang (University of Washington)"
+      ],
+      "key": "doi:10.1021/acs.langmuir.6c05767"
+    },
+    {
+      "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+      "authors": [
+        "Xiaodong Hu",
+        "Xiaoxiao Peng",
+        "Feifei Wang",
+        "Sanwan Liu",
+        "Chaoyue Zhao",
+        "Lingyuan Wang",
+        "Yu Zhao",
+        "Jian-An Li",
+        "Yaoyao Zhang",
+        "Xinsheng Tang",
+        "Yangyang Liu",
+        "Xiaoyu Shi",
+        "Tianxiao Liu",
+        "Siwei Luo",
+        "Ze-Fan Yao",
+        "Wei Wang",
+        "Qingdong Zheng",
+        "Tian Wang",
+        "Shangshang Chen",
+        "Nam-Gyu Park"
+      ],
+      "journal": "Nature Energy",
+      "source": "Crossref",
+      "doi": "10.1038/s41560-026-02140-4",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1038/s41560-026-02140-4",
+      "pdf_url": "https://www.nature.com/articles/s41560-026-02140-4.pdf",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.1506,
+      "relevance_percentile": 95.79,
+      "score_components": {
+        "top_k": 0.8184,
+        "cluster": 0.8197,
+        "recent": 0.7998
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [
+        "Wei Wang (Nanjing University)"
+      ],
+      "key": "doi:10.1038/s41560-026-02140-4"
+    },
+    {
+      "title": "Motion-Based Self-Normalization Enables Precision Nanoparticle Sizing",
+      "authors": [
+        "D-Dré K. J. M. J. Braam",
+        "Daan Wolters",
+        "Matz Liebel"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c01894",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c01894",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c01894",
+      "code_url": null,
+      "abstract": "Abstract Label-free all-optical nanosizing based on interferometric or darkfield imaging infers particle size, composition, or shape from single-particle scattering signals. These signals are, however, scaled by a spatially varying normalization profile that combines the nonuniform illumination with position-dependent detection and data-processing effects. Common normalization strategies estimate this profile from a direct measurement of the illumination field or background. This is not possible in background-free geometries, such as side- or light-sheet-type illumination, where the illumination does not reach the detector. Here we introduce a self-normalization method that reconstructs the normalization profile from the scattering signals of freely diffusing nanoparticles, without additional hardware or calibration samples. To remove the bias caused by particle-to-particle heterogeneity, single-particle trajectories are normalized against each other in regions of spatial overlap, where distinct particles sample the same normalization profile. In a transmission geometry, the reconstructed profile agrees qualitatively with a direct illumination measurement and reduces signal variations within single trajectories from 6.5 to 2.0% (one sigma), corresponding to a diameter uncertainty of about 0.7%. Under 90° side illumination, where the illumination field cannot be measured through the detection path, normalization with the reconstructed 3D profile reduces within-trajectory signal variations from about 30 to 4–10% across most of the sampled volume. As the method solely relies on the scattering signal already acquired, our approach is directly compatible with existing interferometric and darkfield nanoscopy platforms and extendable to other scattering or fluorescent modalities, including light-sheet microscopy.",
+      "tldr": "The authors introduce a hardware-free self-normalization method that reconstructs the spatially varying normalization profile from the scattering signals of freely diffusing nanoparticles by comparing overlapping single-particle trajectories, enabling precise label-free nanoparticle sizing even in background-free illumination geometries such as side or light-sheet illumination.",
+      "affiliations": [
+        "Vrije Universiteit Amsterdam , , De Boelelaan 1100 , ,",
+        "Laserlab Amsterdam , De Boelelaan 1100 , ,"
+      ],
+      "score": 8.7654,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8819,
+        "cluster": 0.886,
+        "recent": 0.8489
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c01894"
+    },
+    {
+      "title": "Spatially Resolved Nanoscale Irreversibility in Formation-Cycled NCM811 Cathode Particles via Atomic Force Microscopy",
+      "authors": [
+        "Seonggon Han",
+        "Manasi Mwemezi",
+        "Seungbum Hong"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c17301",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c17301",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c17301",
+      "code_url": null,
+      "abstract": "Abstract Ni-rich layered oxides such as NCM811 develop intergranular cracks and a surface reconstruction layer (SRL) during the initial formation cycle, yet the nanoscale footprint that different formation conditions leave has not been resolved. Here, we use the upper cut-off voltage (UCV) of a formation cycle as a model variable and apply a multimodal atomic force microscopy (AFM) framework, comprising cross-sectional conductive AFM (C-AFM), C-AFM tomography, and electrochemical strain microscopy (ESM) combined with Kelvin probe force microscopy (KPFM), to discharged NCM811 cathodes formed at 4.3, 4.5, and 4.8 V. Although bulk X-ray diffraction and first-cycle capacity loss are indistinguishable across the three UCVs, C-AFM resolves a systematically increasing fraction of current-active sites along grain boundaries, and ESM co-registered with KPFM resolves a progressively suppressed local ionic response. These particle-resolved signatures are consistent with a growing SRL along grain-boundary networks and provide nanoscale metrics that discriminate formation protocols after a single cycle.",
+      "tldr": "Multimodal AFM reveals that increasing the formation-cycle upper cut-off voltage for NCM811 cathodes produces nanoscale irreversibility—more current-active grain-boundary sites and suppressed local ionic response linked to surface reconstruction—even when bulk diffraction and first-cycle capacity loss appear unchanged.",
+      "affiliations": [
+        "Korea Advanced Institute of Science and Technology (KAIST) , , ,",
+        "Merck Application & Experience Lab at KAIST , ,",
+        "Merck KGaA , , ,"
+      ],
+      "score": 8.6761,
+      "relevance_percentile": 99.95,
+      "score_components": {
+        "top_k": 0.8607,
+        "cluster": 0.8856,
+        "recent": 0.858
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Microscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c17301"
+    },
+    {
+      "title": "Lattice Expansion Drives Type-II Band Alignment and Interlayer Excitons in WSe2 Homostructures",
+      "authors": [
+        "Chujie Zhou",
+        "Xian Zhang",
+        "Junying Chen",
+        "Shikun Hou",
+        "Yixuan Chen",
+        "Jun He",
+        "Zongwen Liu",
+        "Jian-Tao Wang",
+        "Hongfei Liu",
+        "Yanping Liu"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02401",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02401",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02401",
+      "code_url": null,
+      "abstract": "Abstract Interlayer excitons in van der Waals semiconductors combine spatially separated charges with spin, valley and layer degrees of freedom, enabling dipolar transport and excitonic optoelectronics. Efficient interlayer exciton formation typically relies on compositionally distinct heterostructures, but achieving charge separation remains challenging in chemically uniform homostructures without external electric fields or specially engineered stacking configurations. Here we report pronounced interlayer exciton emission from a composition-preserving WSe2 homostructure assembled by stacking mechanically exfoliated (EXF) WSe2 with physical-vapor-deposition-grown (PVD-grown) WSe2. Raman and photoluminescence measurements reveal that the PVD-grown monolayer retains ~1% biaxial tensile strain, producing a 59 meV redshift of the excitonic transition and rendering it electronically inequivalent to the exfoliated WSe2 layer. This asymmetry drives layer-selective band-edge shifts and produces a type-II alignment that separates electrons and holes across chemically identical WSe2 layers. Low-temperature photoluminescence measurements reveal interlayer exciton resonances peaks at ~1.55 eV and ~1.42 eV, with corresponding lifetimes of 1.18 ns and 1.35 ns, respectively, as determined by time-resolved photoluminescence. Excitation-power-dependent measurements reveal pronounced blueshifts and sublinear intensity of both low-energy emission peaks scaling characteristic of out-of-plane dipolar interactions. Magneto-photoluminescence further gives large effective g factors of −15.6 and −10.1, reflecting spin–valley and orbital configurations distinct from intralayer excitons. First-principles calculations support lattice expansion as the microscopic origin of the band offsets. This work identifies synthesis-induced electronic inequivalence as a scalable route to interlayer excitons in compositionally uniform van der Waals semiconductors.",
+      "tldr": "Lattice expansion from ~1% biaxial tensile strain in PVD-grown WSe2 creates electronic inequivalence and type-II band alignment with exfoliated WSe2, enabling interlayer excitons in chemically uniform WSe2 homostructures.",
+      "affiliations": [
+        "Central South University , , 932 South Lushan Road , , ,",
+        "The University of Sydney , , , ,",
+        "The University of Sydney Nano Institute, The University of Sydney , , ,",
+        "Institute of Physics, Chinese Academy of Sciences , , ,",
+        "University of Chinese Academy of Sciences , , ,",
+        "Aoptics, Building 7, Tianjing International , Tianxin District , , ,",
+        "Shenzhen Research Institute of Central South University , ,"
+      ],
+      "score": 8.648,
+      "relevance_percentile": 99.85,
+      "score_components": {
+        "top_k": 0.8879,
+        "cluster": 0.8918,
+        "recent": 0.7665
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c02401"
+    },
+    {
+      "title": "From image shape to photon counts: efficient adaptive optics across fluorescence microscopy",
+      "authors": [
+        "Juli\\'an G. Maloberti, Eva Ernst, Anna Gaugutz, Elisa Gabassi, Simon Moser, Frank Edenhofer, Monika Ritsch-Marte, Gerhard J. Sch\\\"utz, Alexander Jesacher"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.35435",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.35435",
+      "pdf_url": "https://arxiv.org/pdf/2612.35435.pdf",
+      "code_url": null,
+      "abstract": "Adaptive optics can extend high-resolution fluorescence microscopy deep into aberrating tissue. While wavefront-shaping hardware has matured, fast and robust wavefront sensing remains a key challenge, compounded by the diversity of microscopy modalities and their underlying image-formation physics. Here we approach indirect wavefront sensing from the perspective of Fisher information, explicitly accounting for nonlinear excitation. We show that the aberration information contained in an image separates exactly into two contributions: one carried by the spatial distribution of photons, the image shape, and one carried by the total photon count. The order of the excitation nonlinearity plays a major role in which contribution dominates, and with it the optimal sensing strategy. In single-molecule localization microscopy, the information resides almost entirely in the shape of individual molecule images. We therefore use model-based phase diversity, which retrieves aberrations from about ten single-molecule images recorded with optimised phase biases, more than two orders of magnitude fewer than an established modal approach requires. In three-photon microscopy, by contrast, much of the information is carried by the photon count. Here we dispense with image acquisition altogether and instead maximise signal flux by collecting the fluorescence from multiple simultaneously excited foci, thereby accelerating the measurement. We validate both strategies in simulations and experiments.",
+      "tldr": "The paper shows that the aberration information in fluorescence microscopy separates into contributions from image shape and total photon count—dictated by excitation nonlinearity—enabling an optimal Fisher-information-guided adaptive-optics strategy for each modality: model-based phase diversity from about ten single-molecule images in SMLM, and image-free multi-focus photon-count maximization in three-photon microscopy.",
+      "affiliations": [
+        "University of Innsbruck",
+        "Medical University of Innsbruck",
+        "TU Wien"
+      ],
+      "score": 8.6505,
+      "relevance_percentile": 99.9,
+      "score_components": {
+        "top_k": 0.8534,
+        "cluster": 0.9022,
+        "recent": 0.8382
+      },
+      "topics": [
+        "Microscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.35435"
+    },
+    {
+      "title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
+      "authors": [
+        "Zoya Sadighi",
+        "Ramesh Chandra Sahoo",
+        "Emma G. Magee",
+        "Aiman Quadiri",
+        "Kevin J. Sanders",
+        "Jing Gao",
+        "Insun Yoon",
+        "Brian Koch",
+        "Gillian R. Goward"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c02977",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c02977",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.6c02977",
+      "code_url": null,
+      "abstract": "Abstract This work represents the first investigation that simultaneously uses both operando 7Li nuclear magnetic resonance (NMR) spectroscopy and a three-electrode (3E) electrochemical analysis in real time to observe anodes experiencing lithium plating during fast charge. NMR has the unparalleled ability to distinguish plated lithium metal, alloyed lithium-silicon, or intercalated lithium-graphite compounds. The newly designed 3E cartridge cell optimized for our parallel-plate resonator adds a new experimental dimension to operando NMR reported to date. Establishing correlation between lithium detected in various forms by NMR and anode potential is valuable to the development of battery management systems. The operando 7Li NMR results shown here validate the GM-patented 3E method and provide additional insight into the speciation of lithium after plating has occurred, allowing for a clear analysis of the fraction of lithium metal that is spontaneously re-dissolved and taken up by the anode (reversible lithium plating).",
+      "tldr": "This study combines operando ⁷Li NMR with three-electrode electrochemistry to show that anode potential alone does not fully reveal fast-charge lithium plating, while NMR distinguishes plated lithium from intercalated or alloyed lithium and quantifies the reversible re-dissolution of plated lithium.",
+      "affiliations": [
+        "McMaster University , , , ,",
+        "General Motors Research and Development , , ,"
+      ],
+      "score": 8.6411,
+      "relevance_percentile": 99.79,
+      "score_components": {
+        "top_k": 0.8552,
+        "cluster": 0.8833,
+        "recent": 0.8576
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsenergylett.6c02977"
+    },
+    {
+      "title": "Controlling Terahertz Spintronic Photocurrents in 2D-Semiconductor|Ferromagnet Heterostructures through a Functional Hybrid Interface",
+      "authors": [
+        "Afnan Alostaz",
+        "Reza Rouzegar",
+        "Eddie Harris-Lee",
+        "Genaro Bierhance",
+        "Xinhou Chen",
+        "Shijie Wang",
+        "Kuan Eng Johnson Goh",
+        "Daniel E. Bürgler",
+        "Claus M. Schneider",
+        "Hyunsoo Yang",
+        "Elbert E. M. Chia",
+        "Sangeeta Sharma",
+        "Tobias Kampfrath",
+        "Tom S. Seifert"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c05330",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c05330",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c05330",
+      "code_url": null,
+      "abstract": "Abstract A profound understanding of terahertz (THz) spin and charge currents in heterostructures involving ferromagnets and two-dimensional (2D) materials promises emerging applications in high-speed sensing and data processing. Yet, ultrafast experimental insights remain limited. Here, we study the efficient photogeneration of THz spin and charge currents in bilayers made from the transition-metal dichalcogenide (TMD) MoS2 and the ferromagnetic metal (FM) Co. We find that the photocurrent amplitude strongly depends on the pump-photon energy, as previously reported. Surprisingly, however, the current dynamics remains nearly identical for pump-photon energies above and below the MoS2 band gap. Supported by ab initio calculations, we conclude that an interfacial hybrid metallic layer forms at the MoS2/Co boundary with pronounced photon-energy-dependent absorptance that acts like a pump-energy transducer, increasing the spin current in the nearby Co. Our results uncover interfacial hybridization as a yet unexplored route for efficient ultrafast photocurrent generation in 2D-TMD|FM structures.",
+      "tldr": "In MoS₂/Co heterostructures, an interfacial hybrid metallic layer acts as a pump-energy transducer that enhances terahertz spin-current generation in Co, making interfacial hybridization a route to efficient ultrafast photocurrents in 2D-semiconductor/ferromagnet systems.",
+      "affiliations": [
+        "Freie Universität Berlin , , ,",
+        "Forschungszentrum Jülich , , ,",
+        "Max Planck Institute of Microstructure Physics , Weinberg 2 , ,",
+        "Max-Born-Institute for Non-Linear Optics , Max-Born Strasse 2A , ,",
+        "National University of Singapore , , ,",
+        "A*STAR (Agency for Science, Technology and Research) , , ,",
+        "Nanyang Technological University , , ,",
+        "National University of Singapore , , 3 Science Drive 2 , ,"
+      ],
+      "score": 8.6326,
+      "relevance_percentile": 99.74,
+      "score_components": {
+        "top_k": 0.8735,
+        "cluster": 0.9017,
+        "recent": 0.78
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acs.nanolett.6c05330"
+    },
+    {
+      "title": "Using Lithium–Silver Alloys to Suppress Contact Loss at the Lithium Metal–Solid Electrolyte Interface in Solid State Batteries",
+      "authors": [
+        "Shomaz Ul Haq",
+        "Shawn K. Reeves",
+        "Andrew M. Ullman",
+        "Md Salman Rabbi Limon",
+        "Muhammad Zain Sarwar",
+        "Robert L. Sacci",
+        "Ritu Sahore",
+        "Zeeshan Ahmad",
+        "Michael J. Zachman",
+        "Andrew S. Westover"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c01820",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c01820",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.6c01820",
+      "code_url": null,
+      "abstract": "Abstract Lithium (Li) metal is promising as an anode to increase the energy density of all solid-state batteries. However, during cycling, Li anodes lose contact with the solid electrolyte (SE), forming electrochemically inactive voids and accelerating dendritic shorts. This work systematically investigates the role of Ag additions to lithium anodes on void suppression with Li6.6La3Zr1.6Ta0.4O12 SE at room temperature (20 °C) and &amp;lt;0.1 MPa of stack pressure. Unidirectional Li stripping shows that runaway void formation occurs at 0.5 mA/cm2 in Li symmetric cells but is suppressed until 0.8 mA/cm2 and 1.2 mA/cm2 for Li20Ag and Li10Ag asymmetric cells, respectively. Cross-sectional cryogenic plasma focused ion beam/scanning electron microscopy (cryo-PFIB/SEM) along with 7Li pulsed field gradient nuclear magnetic resonance spectroscopy reveals that higher Li diffusion coefficients in LixAg alloys and the presence of a Ag-rich phase at the interface enable LixAg alloys to mitigate interfacial contact loss at SE|Li interfaces.",
+      "tldr": "Alloying lithium anodes with silver suppresses void formation and interfacial contact loss with the solid electrolyte at low stack pressure and enables higher stripping current densities by increasing Li diffusion and forming an Ag-rich interfacial phase.",
+      "affiliations": [
+        "Oak Ridge National Laboratory , , , ,",
+        "University of Tennessee , , , ,",
+        "Oak Ridge National Laboratory , , ,",
+        "Texas Tech University , , , ,"
+      ],
+      "score": 8.5988,
+      "relevance_percentile": 99.69,
+      "score_components": {
+        "top_k": 0.8588,
+        "cluster": 0.8655,
+        "recent": 0.8543
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsenergylett.6c01820"
+    },
+    {
+      "title": "Page-Wootters mechanism in spontaneous free-electron-photon interactions",
+      "authors": [
+        "Tom Fraysse, Adrien Teurtrie, Axel Lubk, Mathieu Kociak, Florent Houdellier, Hugo Louren\\c{c}o-Martins"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.32291",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.32291",
+      "pdf_url": "https://arxiv.org/pdf/2612.32291.pdf",
+      "code_url": null,
+      "abstract": "Spontaneous electron-photon interactions in electron microscopy provide an internal clock for light via the Page-Wootters mechanism. Despite the global state being stationary, the electron position and the photonic phase evolve relationally, as visualized in phase space. We harness the resulting dynamics to engineer Kerr and cross-Kerr nonlinearities in cavities, without the need for an external clock provided by a laser.",
+      "tldr": "The paper shows that spontaneous free-electron–photon interactions in electron microscopy intrinsically realize the Page–Wootters mechanism, using the electron as an internal quantum clock to enable relational electron–photon dynamics and engineer cavity Kerr and cross-Kerr nonlinearities without an external laser clock.",
+      "affiliations": [
+        "Technische Universität Dresden",
+        "Université Paris-Saclay and CNRS",
+        "Leibniz Institute for Solid State and Materials Research Dresden",
+        "University of Toulouse and CNRS"
+      ],
+      "score": 8.5552,
+      "relevance_percentile": 99.64,
+      "score_components": {
+        "top_k": 0.8639,
+        "cluster": 0.8829,
+        "recent": 0.7933
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.32291"
+    },
+    {
+      "title": "Mapping Molecular Vibrations to Composition-Dependent Properties of Concentrated Electrolytes",
+      "authors": [
+        "Daniel M. Markiewitz, Dhyllan A. Skiba, Martin Z. Bazant, Betar M. Gallant"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.33641",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.33641",
+      "pdf_url": "https://arxiv.org/pdf/2612.33641.pdf",
+      "code_url": null,
+      "abstract": "Electrolyte engineering has been a key contributor to the development of state-of-the-art Li-ion and Li-metal batteries. While much research has focused on local structuring, especially in concentrated electrolytes, there is relatively limited understanding of how microscopic structure connects to emergent properties such as diffusivity and dielectric permittivity, which are essential to battery design. Here, we introduce a mathematical framework combining mean-field associating site thermodynamics (MFAST) and cluster effective medium (CEM) theory for the analysis of vibrational spectra of concentrated electrolytes---mapping local molecular structuring to compositional variations of several engineering-relevant electrolyte properties. For a representative set of solvent-in-salt electrolytes, we are able to accurately predict molecular diffusivities and dielectric permittivity across a wide range of concentrations, given only the limiting values for dilute and super-concentrated solutions and no adjustable parameters. Going beyond CEM theory, we demonstrate through the use of dilute-electrolyte theories with effective bulk properties that we achieve semi-quantitative prediction of ionic conductivity and viscosity up to nearly saturated concentrations. The mapping of vibrational spectra to the composition-dependent macroscopic properties enables rational design of electrolyte functionality, unlocking the ability to predict performance based on streamlined data inputs.",
+      "tldr": "This paper introduces an MFAST–CEM framework that maps experimentally measured molecular vibrational spectra and short-range association probabilities to composition-dependent macroscopic properties of concentrated electrolytes, accurately predicting diffusivity and dielectric permittivity and semi-quantitatively predicting conductivity and viscosity without adjustable parameters.",
+      "affiliations": [
+        "Massachusetts Institute of Technology"
+      ],
+      "score": 8.5307,
+      "relevance_percentile": 99.59,
+      "score_components": {
+        "top_k": 0.8425,
+        "cluster": 0.8758,
+        "recent": 0.8453
+      },
+      "topics": [
+        "Battery",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.33641"
+    },
+    {
+      "title": "Surface Engineering Prolongs Hot-Carrier Lifetimes in Tin Halide Perovskite Nanocrystals via Density-Dependent Energy Recycling",
+      "authors": [
+        "Chao Ding",
+        "Shota Yajima",
+        "Hua Li",
+        "Dong Liu",
+        "Dandan Wang",
+        "Yusheng Li"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02331",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02331",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02331",
+      "code_url": null,
+      "abstract": "Abstract Rapid hot-carrier thermalization inherently limits energy conversion efficiency in next-generation optoelectronic devices. Tin halide perovskites offer a promising lead-free platform, yet their ultrafast carrier dynamics are severely constrained by tin-vacancy defects and p-type self-doping. Here, we demonstrate that SnF2-assisted suppression of Sn2+ oxidation and self-doping unlocks density-dependent many-body energy recycling in colloidal FASnI3 nanocrystals. Optimal 5 mol% SnF2 treatment lowers the Sn4+ fraction from 16.5 to 11.0%, ensures operational photostability throughout ultrafast measurements, and extends the carrier lifetime nearly 5-fold (0.42 to 1.96 ns), enabling clear resolution of the moderate spin–orbit–split conduction sub-bands (PB1/PB2) alongside higher-lying excited states (PB3). Excitation-wavelength- and fluence-dependent femtosecond transient absorption spectroscopy reveals a distinct threshold behavior under multiexciton injection. Under 470 nm excitation, band-edge carriers undergo a transient reheating rebound peaking at ~2180 K (1.8 ps), remain above 1100 K at 10 ps, and sustain a nonequilibrium quasi-plateau near ~830 K up to 100 ps, contrasting sharply with monotonic cooling to ~400 K under 580 nm excitation. Concurrently, model-free spectral weight and global decay-associated spectral analyses of the PB2 manifold uncover delayed repopulation and a long-lived high-energy bleach component (~236 ps), consistent with Auger-assisted energy recycling. These findings clarify how suppressing defect- and self-doping-induced losses activates prolonged hot-carrier states under high-density excitation, providing photophysical guidance for concentrated hot-carrier photovoltaics and high-intensity lead-free optoelectronics.",
+      "tldr": "SnF₂-assisted surface engineering in FASnI₃ nanocrystals suppresses Sn²⁺ oxidation and self-doping, enabling density-dependent Auger energy recycling that substantially prolongs hot-carrier lifetimes and sustains nonequilibrium high-temperature carriers under high-density excitation.",
+      "affiliations": [
+        "Sichuan University , , ,",
+        "The University of Electro-Communications , , 1-5-1 Chofugaoka , , ,",
+        "Yan’an University , , ,"
+      ],
+      "score": 8.5227,
+      "relevance_percentile": 99.54,
+      "score_components": {
+        "top_k": 0.8567,
+        "cluster": 0.8669,
+        "recent": 0.8193
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c02331"
+    },
+    {
+      "title": "Unraveling the Roles of Shallow, Deep, and Auger Trapping in Charge Carrier Recombination in Triple‐Cation Perovskites",
+      "authors": [
+        "Jitendra Kumar",
+        "Thomas Kirchartz",
+        "Alexandr Marunchenko",
+        "Alexander Kiligaridis",
+        "Shraddha M. Rao",
+        "Shivam Singh",
+        "Ankur Yadav",
+        "Monojit Bag",
+        "Yana Vaynzof",
+        "Ivan G. Scheblykin"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71898",
+      "arxiv_id": null,
+      "published_at": "2026-12-20",
+      "article_url": "https://doi.org/10.1002/aenm.71898",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71898",
+      "code_url": null,
+      "abstract": "ABSTRACT Understanding charge‐carrier recombination in metal halide perovskites is essential for accurately identifying the factors limiting solar cell efficiency, yet it remains challenging due to the interplay of multiple competing processes. Here, we combine time‐resolved photoluminescence and excitation‐dependent photoluminescence quantum yield measurements over a wide range of fluences and repetition rates to investigate recombination dynamics in triple‐cation perovskite thin films. By jointly analyzing these multidimensional datasets, we develop a unified model that quantitatively reproduces both photoluminescence decays and absolute quantum yields across all excitation conditions. Our results reveal the coexistence of deep and shallow traps, as well as a second‐order nonradiative recombination pathway attributed to Auger‐assisted trapping. Importantly, this mechanism dominates under one‐sun illumination, making it a critical limiting factor for photovoltaic performance. These findings provide a comprehensive framework for understanding recombination in perovskites and highlight the importance of higher‐order defect‐mediated processes in determining their efficiency.",
+      "tldr": "By jointly analyzing time-resolved and excitation-dependent photoluminescence data, the authors develop a unified recombination model for triple-cation perovskite films that reveals coexisting shallow and deep traps plus an Auger-assisted trapping pathway, which dominates under one-sun illumination and critically limits photovoltaic efficiency.",
+      "affiliations": [
+        "Chemical Physics and NanoLund Lund University Lund Sweden",
+        "IMD‐3 Photovoltaics Forschungszentrum Jülich Jülich Germany",
+        "Faculty of Engineering and CENIDE University of Duisburg‐Essen Duisburg Germany",
+        "Leibniz Institute for Solid State and Materials Research Dresden Dresden Germany",
+        "Chair for Emerging Electronic Technologies Technical University of Dresden Dresden Germany",
+        "Advanced Research in Electrochemical Impedance Spectroscopy Laboratory Indian Institute of Technology Roorkee Roorkee India"
+      ],
+      "score": 8.5162,
+      "relevance_percentile": 99.49,
+      "score_components": {
+        "top_k": 0.8603,
+        "cluster": 0.8537,
+        "recent": 0.8267
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.71898"
+    },
+    {
+      "title": "Bioinspired Lithiophilic Molecular Interface Enables Synergistic Morphological and Crystallographic Regulation for Stable Lithium Metal Batteries",
+      "authors": [
+        "Ziqi Dang",
+        "Yuan Wang",
+        "Shan He",
+        "Xunwei Ma",
+        "Fengkai Zuo",
+        "Zhouhong Ren",
+        "Mingwei Chang",
+        "Wenyi Lu",
+        "Qinhua Xu",
+        "Hongjun Wu",
+        "Yongshuai Liu",
+        "Shaochong Cao",
+        "Mingfeng Xie",
+        "Lingxuan Yi",
+        "Junping Li",
+        "Jianfeng Shen",
+        "Chuming Ye"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c21176",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsami.6c21176",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c21176",
+      "code_url": null,
+      "abstract": "Abstract Lithium metal batteries (LMBs) hold great promise for next-generation high-energy-density energy storage, yet their practical implementation is severely hindered by uncontrolled lithium deposition and unstable solid electrolyte interphases (SEIs). Herein, inspired by the adhesive and capturing characteristics of sea anemones, a lithiophilic molecular interface is constructed on lithium metal using 3-aminopropyltrimethoxysilane (APS) to simultaneously regulate the morphology and crystallographic orientation of lithium deposition. The terminal –NH2 groups enhance interfacial lithiophilicity and facilitate Li+ transport, while the self-assembled Si–O–Si network effectively suppresses unwanted side reactions and reinforces interfacial stability. The synergistic interfacial regulation homogenizes Li+ deposition and promotes favorable (110) crystallographic orientation, thereby transforming irregular dendritic growth into dense and granular lithium deposition with a smooth surface. Consequently, the APS-regulated Li||Li symmetric cell exhibits excellent cycling stability of over 1800 h at a current density of 1 mA cm−2 and a capacity of 1 mAh cm−2. Moreover, the lithium–sulfur battery achieved remarkable cycling life of over 400 cycles at a current density of 1 C with high specific capacity retention of 89.2%. This study establishes a molecular-level strategy that couples morphological regulation with crystallographic control of lithium deposition, giving a guide on the design of high-performance lithium anode with high stability.",
+      "tldr": "A bioinspired 3-aminopropyltrimethoxysilane (APS) molecular interface on lithium metal synergistically regulates Li deposition morphology and (110) crystallographic orientation, suppressing dendrites and stabilizing the SEI to enable long-life lithium metal and lithium–sulfur batteries.",
+      "affiliations": [
+        "Fudan University , , ,"
+      ],
+      "score": 8.5063,
+      "relevance_percentile": 99.43,
+      "score_components": {
+        "top_k": 0.8433,
+        "cluster": 0.8737,
+        "recent": 0.8344
+      },
+      "topics": [
+        "Battery",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c21176"
+    },
+    {
+      "title": "Resolving Polysulfide Dynamics in Lithium-Sulfur Pouch Cells Using Integrated Fiber-Optic Evanescent Wave Sensors",
+      "authors": [
+        "Laurin Rademacher",
+        "Vivek Kathiriya",
+        "Philipp Dörle",
+        "K. Andreas Friedrich",
+        "Maryam Nojabaee"
+      ],
+      "journal": "ACS Energy Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acsenergylett.6c02572",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsenergylett.6c02572",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.6c02572",
+      "code_url": null,
+      "abstract": "Abstract Lithium−sulfur batteries offer high theoretical energy density but face significant challenges when transitioning toward practical, lean-electrolyte cell configurations, where polysulfide dissolution and transport strongly influence performance. Understanding dissolved-polysulfide dynamics under these conditions is therefore critical. Here, we integrate coreless fiber-optic evanescent-wave sensors (FOEWS) into lithium−sulfur pouch cells for real-time operando monitoring of local polysulfide dynamics. Calibration against conventional UV−Vis spectroscopy, combined with principal component analysis/regression (PCA/PCR), enables the quantitative tracking of effective concentration changes relative to the equilibrated OCV state. Complementary ex-situ high-performance liquid chromatography (HPLC) provides semi-quantitative, species-resolved bulk information. FOEWS and HPLC show good agreement in the major trends of dissolved-polysulfide evolution, while FOEWS additionally resolve transient local changes. In particular, the non-monotonic local evolution reveals a dynamic balance between the generation and consumption of dissolved species, establishing FOEWS as an operando diagnostic for lithium−sulfur pouch cells.",
+      "tldr": "Integrated fiber-optic evanescent-wave sensors enable real-time operando monitoring of local polysulfide dynamics in lithium–sulfur pouch cells, revealing transient non-monotonic concentration changes that reflect a dynamic balance between dissolved-species generation and consumption.",
+      "affiliations": [
+        "German Aerospace Center (DLR) , , ,",
+        "University of Stuttgart , , ,"
+      ],
+      "score": 8.4858,
+      "relevance_percentile": 99.38,
+      "score_components": {
+        "top_k": 0.8381,
+        "cluster": 0.8706,
+        "recent": 0.8419
+      },
+      "topics": [
+        "Battery",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsenergylett.6c02572"
+    },
+    {
+      "title": "Optical excitations in twisted bilayer MoTe$_2$: from exciton-polarons in Chern bands to topological excitons",
+      "authors": [
+        "Zheng Liu, Haydn S. Adlong, Olivier Huber, Kilian Kuhlbrodt, Ning Mao, Yang Zhang, Arthur Christianen, Ata\\c{c} \\.Imamo\\u{g}lu"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.31720",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.31720",
+      "pdf_url": "https://arxiv.org/pdf/2612.31720.pdf",
+      "code_url": null,
+      "abstract": "The discovery of fractional Chern insulators in twisted bilayer MoTe$_2$ (tMoTe$_2$) established this material system as a unique platform for exploring the interplay between topology and strong correlations. Although excitonic excitations have been used to identify correlated states in tMoTe$_2$, the striking features of optical resonances as a function of displacement field and filling factor were previously not identified. Here, we develop a theoretical framework that accounts for the complex optical excitation spectrum of tMoTe$_2$, by solving the interacting two-body problem in the electron and hole moir\\'e bands. We find that the hybridization between intralayer and interlayer excitons is key to explaining the displacement-field dependence of the exciton resonances at charge neutrality. Using the Chevy ansatz to describe the dressing of excitons by particle-hole excitations out of the integer Chern insulator state, we obtain qualitative agreement with the experimentally observed exciton-polaron spectra. Moreover, we predict that the application of a displacement field that tunes the interlayer exciton into resonance with the intralayer exciton leads to the formation of topological exciton bands. Our calculations show that the lowest exciton band at a twist angle $\\theta\\approx 3.0^\\circ$ exhibits a bandwidth less than 1 meV and a smooth Berry curvature distribution throughout the moir\\'e Brillouin zone. Our findings suggest that tMoTe$_2$ is also an ideal platform for exploring correlated excitonic states such as bosonic fractional Chern insulators.",
+      "tldr": "This paper develops a theoretical framework showing that intralayer–interlayer exciton hybridization and exciton–hole dressing explain the displacement-field- and filling-dependent optical spectra of twisted bilayer MoTe₂, and predicts flat topological exciton Chern bands that make the system a promising platform for correlated excitonic states such as bosonic fractional Chern insulators.",
+      "affiliations": [
+        "Max Planck Institute for the Physics of Complex Systems",
+        "ETH Zurich",
+        "University of Tennessee"
+      ],
+      "score": 8.4728,
+      "relevance_percentile": 99.33,
+      "score_components": {
+        "top_k": 0.8533,
+        "cluster": 0.8888,
+        "recent": 0.7701
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.31720"
+    },
+    {
+      "title": "Antiferromagnetic skyrmions trap interlayer excitons at commensurate van der Waals interfaces",
+      "authors": [
+        "Selcuk S\\\"ozeri, Karim Rezouali, Samir Lounis"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.31626",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.31626",
+      "pdf_url": "https://arxiv.org/pdf/2612.31626.pdf",
+      "code_url": null,
+      "abstract": "Antiferromagnetic (AFM) skyrmions produce no stray field and carry no net topological charge, which makes them attractive for data storage but difficult to detect. We show that they can trap interlayer excitons in an adjacent transition-metal dichalcogenide (TMD) heterobilayer, provided that the magnetic and semiconductor lattices are commensurate. At an incommensurate interface the two sublattices compensate each other, and the exciton is bound by only about 15\\,$\\mu$eV. At a commensurate interface, such as a $\\sqrt3\\times\\sqrt3$ registry, the staggered exchange field couples the $K$ and $K'$ valleys of the semiconductor directly. The skyrmion wall then becomes a ring-shaped trap, about 1\\,meV deep for a valley mixing of a few meV, as expected from proximity exchange. The trapped excitons carry a fingerprint of the skyrmion. Because the valley mixing transfers one unit of angular momentum between $K$ and $K'$, their angular momentum is half-integer and their levels form symmetry-protected doublets. In absorption with light carrying orbital angular momentum, the two circular polarizations then give mirror images of each other, which distinguishes a compensated skyrmion from a ferromagnetic one and from a trap of nonmagnetic origin. We translate these results into design rules for the heterostructure and the antiferromagnet: skyrmion radii of 10--30\\,nm, an effective lattice mismatch below 0.3\\%, and exciton linewidths of about 0.1\\,meV.",
+      "tldr": "At a commensurate van der Waals interface, an antiferromagnetic skyrmion’s staggered exchange field mixes the TMD valleys and creates a ring-shaped trap about 1 meV deep for interlayer excitons, whose half-integer angular-momentum doublets provide an optical fingerprint that distinguishes compensated skyrmions from ferromagnetic or nonmagnetic traps.",
+      "affiliations": [
+        "Martin-Luther-University Halle-Wittenberg",
+        "Université de Bejaia",
+        "University of Duisburg-Essen"
+      ],
+      "score": 8.469,
+      "relevance_percentile": 99.28,
+      "score_components": {
+        "top_k": 0.8648,
+        "cluster": 0.8798,
+        "recent": 0.7527
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.31626"
+    },
+    {
+      "title": "Correction to “Twisted Light-Driven Exciton Dissociation for Enhanced Photoresponse in Monolayer MoS2 Transistors”",
+      "authors": [
+        "Ye-Ru Chen",
+        "Kristan Bryan Simbulan",
+        "Guan-Hao Peng",
+        "Yu-Chen Chang",
+        "I-Tong Chen",
+        "Han-Chieh Lo",
+        "Shao-Yu Chen",
+        "Shun-Jen Cheng",
+        "Ting-Hua Lu",
+        "Yann-Wen Lan"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c07811",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsnano.6c07811",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c07811",
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.4298,
+      "relevance_percentile": 99.23,
+      "score_components": {
+        "top_k": 0.8452,
+        "cluster": 0.8783,
+        "recent": 0.7845
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c07811"
+    },
+    {
+      "title": "Charting the electronic structure of experimentally known inorganic crystals",
+      "authors": [
+        "Junfeng Qiao, Giovanni Pizzi, Nicola Marzari"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.34988",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.34988",
+      "pdf_url": "https://arxiv.org/pdf/2612.34988.pdf",
+      "code_url": null,
+      "abstract": "Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.",
+      "tldr": "This paper systematically computes and openly distributes Wannier-based electronic-structure data for 22,085 experimentally known inorganic crystals, enabling precise property calculations and applications in thermoelectrics, nonlinear Hall materials, and two-dimensional electron gas heterostructures.",
+      "affiliations": [
+        "University of Cambridge",
+        "Paul Scherrer Institute"
+      ],
+      "score": 8.4247,
+      "relevance_percentile": 99.02,
+      "score_components": {
+        "top_k": 0.8413,
+        "cluster": 0.8794,
+        "recent": 0.7899
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.34988"
+    },
+    {
+      "title": "Temperature-dependent exciton binding energies of halide perovskites from first principles",
+      "authors": [
+        "Kostas Fykouras, Linn Leppert"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.32269",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.32269",
+      "pdf_url": "https://arxiv.org/pdf/2612.32269.pdf",
+      "code_url": null,
+      "abstract": "How strongly electron-hole pairs, excitons, are bound in lead-halide perovskites, and how their binding energy changes with temperature, remains under debate: reported exciton binding energies span a wide range, and depending on how optical spectra are analyzed, experiments find them to increase, remain constant or decrease with temperature. First-principles calculations that include screening of excitons by polar phonons have so far relied on a single, harmonic reference structure, and therefore miss how the large anharmonic fluctuations of these soft materials and, in hybrid perovskites, the motion of the organic cations affect the electronic structure. Here, we compute the band gaps and exciton binding energies of CsPbBr$_3$ and MAPbBr$_3$ with many-body perturbation theory using the $GW$ and Bethe-Salpeter equation approaches on structures sampled from molecular dynamics with machine-learned force fields, including phonon-screening effects. Once finite-size effects are corrected, the calculated increase of the band gap with temperature agrees well with experiment. For the exciton binding energy, we disentangle three competing contributions: thermally increased carrier effective masses raise it slightly, phonon screening from a static lattice compensates this increase, whereas the screening by thermally occupied phonons leads to a decrease. The resulting binding energies and their temperature dependence fall within the broad range of experimental data and provide a physically grounded reference for its interpretation.",
+      "tldr": "Using first-principles GW-BSE calculations on molecular-dynamics-sampled structures with phonon screening, the paper computes temperature-dependent band gaps and exciton binding energies of CsPbBr₃ and MAPbBr₃ and shows that competing effects of effective-mass increases, static-lattice phonon screening, and thermal phonon screening produce binding energies and trends consistent with the broad range of experimental data.",
+      "affiliations": [
+        "University of Birmingham",
+        "University of Twente"
+      ],
+      "score": 8.4268,
+      "relevance_percentile": 99.13,
+      "score_components": {
+        "top_k": 0.847,
+        "cluster": 0.8617,
+        "recent": 0.8035
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.32269"
+    },
+    {
+      "title": "Quantum theory of spontaneous parametric down-conversion in micron-scale periodically poled layered semiconductors",
+      "authors": [
+        "Andrea Alessandrini, Benjamin Braun, Leone Di Mauro Villari, Simone Paganelli, Josip Bajo, Philip Walther, Chiara Trovatello, Lee A. Rozema Andrea Marini"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.33144",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.33144",
+      "pdf_url": "https://arxiv.org/pdf/2612.33144.pdf",
+      "code_url": null,
+      "abstract": "Non-centrosymmetric van der Waals crystals, such as rhombohedral transition metal dichalcogenides (3R-TMDs), offer a promising platform for nonlinear quantum optics thanks to their strong second-order nonlinearity and crystal symmetry, enabling the generation of polarization-entangled photon pairs via spontaneous parametric down-conversion (SPDC). However, their brightness is limited by the intrinsic coherence length. Periodically-poled stacks of 3R-TMDs overcome this limitation, enabling quasi-phase-matched SPDC in micron-thick structures. Here, we develop a quantum-optical theory of SPDC in finite periodically poled stacks that accounts for multiple reflections of the pump and generated photons, pump absorption, the full nonlinear susceptibility tensor, and realistic collection optics. We derive closed-form two-photon amplitudes for forward, backward, and counter-propagating emission. Applied to 3R-MoS$_2$, our model reveals that optimal poling restores the quadratic scaling of the photon-pair generation rate with the number of slabs, $N$, while Fabry--P\\'erot resonances can strongly enhance or suppress emission relative to the conventional $N^2$ quasi-phase-matching scaling within nanometer-scale thickness windows. Remarkably, pump reflections enable quasi-phase-matched backward generation, allowing counter-propagating photon pairs to outnumber forward-emitted pairs. We further show that the emitted polarization state is governed by the pump polarization, yielding maximal entanglement for linearly polarized excitation, while high state purity can be maintained under realistic collection into a single-mode fiber. These results establish practical design principles and fabrication tolerances for compact sources of polarization-entangled photons based on periodically-poled van der Waals semiconductors.",
+      "tldr": "This paper develops a quantum-optical theory of spontaneous parametric down-conversion in finite periodically poled van der Waals semiconductors—accounting for multiple reflections, pump absorption, the full nonlinear susceptibility tensor, and realistic collection optics—and, applied to 3R-MoS₂, shows how optimal poling restores quadratic thickness scaling, Fabry–Pérot resonances and backward/counter-propagating emission can strongly modify photon-pair rates, and pump polarization governs entanglement, thereby providing design principles and tolerances for compact polarization-entangled photon-pair sources.",
+      "affiliations": [
+        "University of L'Aquila",
+        "CNR-SPIN",
+        "University of Vienna",
+        "Politecnico di Milano"
+      ],
+      "score": 8.4259,
+      "relevance_percentile": 99.08,
+      "score_components": {
+        "top_k": 0.85,
+        "cluster": 0.8769,
+        "recent": 0.7724
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.33144"
+    },
+    {
+      "title": "Shared-Hardware Frequency-Domain FLIM and SRS in a Single Laser Multimodal Nonlinear Microscope",
+      "authors": [
+        "Gabriel Giardina",
+        "Caterina Sturtzel",
+        "Wolfgang Drexler",
+        "Martin Distel",
+        "Angelika Unterhuber",
+        "Marco Andreana"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02036",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02036",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02036",
+      "code_url": null,
+      "abstract": "Abstract Stimulated Raman scattering (SRS) and two-photon fluorescence lifetime imaging microscopy (FLIM) provide complementary biochemical and functional contrast at subcellular resolution. However, most combined SRS-FLIM implementations rely on time-domain FLIM, requiring dedicated photon-counting hardware or high-speed digitizers that increase system complexity and cost. Here, we present a single laser nonlinear optical microscope that integrates two-photon frequency-domain FLIM and SRS within a shared all-frequency domain architecture. The system uses one electro-optic modulator driven at 20 MHz and a shared lock-in-based detection strategy to enable simultaneous, intrinsically coregistered acquisition of fluorescence intensity, fluorescence lifetime, and SRS contrast. The platform achieves submicrometer lateral and 1.5 μm axial resolution with a 64 μs pixel dwell time. Using spectral focusing in the C–H symmetric stretching region, it provides hyperspectral SRS with a measured spectral resolution of 36 cm−1, sufficient to resolve the clinically relevant C–H2 and C–H3 vibrational bands associated with protein- and lipid-rich biological structures. We validate the system in fluorescent polystyrene bead phantoms and live zebrafish embryos. Frequency-domain FLIM improves contrast where fluorescence intensity alone is weak, revealing vascular structures from low eGFP signal, while hyperspectral SRS provides complementary molecular contrast and C–H3/C–H2 ratio mapping in an oncogenic zebrafish model. These results establish frequency-domain FLIM as a practical and cost-effective route for multimodal integration with SRS and support its use in biomedical nonlinear microscopy.",
+      "tldr": "The authors present a single-laser, shared all-frequency-domain nonlinear microscope that integrates two-photon frequency-domain FLIM and hyperspectral SRS for simultaneous, intrinsically coregistered biochemical and lifetime imaging, demonstrating a practical, cost-effective multimodal platform validated in bead phantoms and live zebrafish embryos.",
+      "affiliations": [
+        "Medical University of Vienna , , ,",
+        "St. Anna Children’s Cancer Research Institute , , ,",
+        "Spencer Fox Eccles School of Medicine at the University of Utah , , , ,"
+      ],
+      "score": 8.4284,
+      "relevance_percentile": 99.18,
+      "score_components": {
+        "top_k": 0.8375,
+        "cluster": 0.8727,
+        "recent": 0.8114
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c02036"
+    },
+    {
+      "title": "Optical Signatures of Charge-Density-Wave Depinning and Sliding in Quasi-One-Dimensional Nanowires",
+      "authors": [
+        "Zahra Ebrahim Nataj, Maedeh Taheri, Subhajit Ghosh, Nicholas Sesing, Tina T. Salguero, Roger K. Lake, Alexander A. Balandin"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.33483",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.33483",
+      "pdf_url": "https://arxiv.org/pdf/2612.33483.pdf",
+      "code_url": null,
+      "abstract": "Charge-density-wave materials exhibit complex nonequilibrium dynamics under applied electric fields, and their lattice-level response at the depinning transition remains incompletely understood. We combine electrical transport measurements with in situ Raman spectroscopy to investigate the bias-dependent phonon response of quasi-one-dimensional van der Waals nanowires of three representative materials: o-TaS3, (TaSe4)2I, and NbSe3. All three exhibit similar non-linear current-voltage characteristics, but their Raman responses are markedly different. In o-TaS3 nanowires, the optical phonons reveal a non-monotonic evolution, characterized by pronounced hardening above the depinning threshold followed by softening in the sliding electron-phonon condensate state. In contrast, NbSe3 and (TaSe4)2I exhibit negligible changes in phonon frequency but pronounced bias-dependent Raman intensity modulation. The intensity response reflects a combination of bias-dependent optical coupling and material-specific changes in the Raman response associated with the electric-field-driven charge-density-wave state. The contrasting behavior across the three systems highlights the interplay of lattice dynamics, electronic screening, and Raman susceptibility in electron-phonon condensate dynamics near the depinning threshold.",
+      "tldr": "In situ Raman spectroscopy of quasi-one-dimensional charge-density-wave nanowires reveals material-specific lattice signatures of depinning and sliding—phonon hardening/softening in o-TaS₃ versus bias-dependent intensity modulation in NbSe₃ and (TaSe₄)₂I—demonstrating that similar nonlinear transport can arise from distinct electron–phonon condensate dynamics.",
+      "affiliations": [],
+      "score": 8.4131,
+      "relevance_percentile": 98.97,
+      "score_components": {
+        "top_k": 0.8383,
+        "cluster": 0.878,
+        "recent": 0.7937
+      },
+      "topics": [
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.33483"
+    },
+    {
+      "title": "ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles",
+      "authors": [
+        "Newsha Javanmardi, Kamyar Barakati, Munireach Nannory, Aidan Swanger, Aditya Raghavan, Surya Prakash Reddy Mandalreddy, Stephen Puplampu, Babita Babita, Catherine C. Bodinger, Christopher D. Lowe, Brandi M. Cossairt, Sergei V. Kalinin"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.32238",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.32238",
+      "pdf_url": "https://arxiv.org/pdf/2612.32238.pdf",
+      "code_url": null,
+      "abstract": "In many microscopy experiments, the geometry of the structure of interest is known before the first image is acquired. We introduce ShapeNets, neural networks that incorporate this knowledge into their first layer through analytical image filters. Training on simulated images teaches the network to combine the filter responses and, where appropriate, adjust the filter geometry within physical bounds. We develop this approach for mapping polar displacements and periodic ordering in atomically resolved images of samarium-doped bismuth ferrite. Filters that span several unit cells distinguish period doubling from four-cell modulations and reveal how the two vary with composition. In graphene, filters built from carbon rings identify candidate atomic defects and measure local orientation and deformation as holes grow under the electron beam. The fitted rings also provide estimates of atomic positions. We further illustrate the approach by measuring stripe geometry and identifying triangular features in piezoresponse force microscopy images of ferroelectric domains, and by determining projected nanoparticle shape, size, and orientation in electron micrographs. We discuss how calibrated descriptors could be used as state variables and inputs to rewards for guiding experiments.",
+      "tldr": "ShapeNets are physically informed neural networks that embed known structural geometry as analytical first-layer image filters and, when trained on simulated images, combine and adjust these filters within physical bounds to extract atomic-scale displacements, periodic ordering, defects, ferroelectric-domain geometry, and nanoparticle shape, size, and orientation from microscopy images.",
+      "affiliations": [],
+      "score": 8.4029,
+      "relevance_percentile": 98.92,
+      "score_components": {
+        "top_k": 0.8354,
+        "cluster": 0.8643,
+        "recent": 0.8165
+      },
+      "topics": [
+        "Microscopy",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.32238"
+    },
+    {
+      "title": "New Generation of Carbon-Based Micro-Supercapacitors with High Specific Capacitance and Energy Densities",
+      "authors": [
+        "Abhivyakti Gautam, Omar Nunez Cuacuas, Kevin Medici, Cedric Herrmann, Thilo Nordemann, Simon Schmidt, Konstantin Daum, Nicholas Theriault, Asfaw Beyene, Sam Kassegne"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.31589",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.31589",
+      "pdf_url": "https://arxiv.org/pdf/2612.31589.pdf",
+      "code_url": null,
+      "abstract": "The demand for compact, high-performance energy-storage systems in microelectronics, mobile technologies, and implantable biomedical devices has accelerated interest in supercapacitors as high-power alternatives or complements to conventional batteries. Their rapid charge/discharge (CD) kinetics, long cycle lifetimes, and compatibility with microscale fabrication make them attractive for next-generation platforms; however, achieving high capacitance while maintaining efficient charge transport in small device footprints remains a critical challenge. In the meantime, carbon-based materials continue to dominate electrochemical double-layer capacitor development due to their high surface area, chemical stability, and favorable surface electrokinetics. In this study, we introduce a novel integrated, flexible carbon micro-supercapacitor technology. Electrochemical characterization demonstrates fast charge/discharge cycling (millisecond - seconds) and stable capacitive behavior. Further, the device exhibited areal power density of 87.5 micro-W/sq.cm and areal energy density of 9.6 micro-Wh/sq.cm for a scan rate of 0.1 V/s, which is greater than the values reported for vertically aligned carbon nanotubes and multilayer reduced graphene oxide. These results establish carbon electrode platforms as a promising electrode material for high-performance supercapacitors, with strong potential for next-generation microelectronic and biomedical applications requiring ultrafast charging, high cycling stability, and long operational lifetimes.",
+      "tldr": "This paper introduces an integrated flexible carbon-based micro-supercapacitor that delivers fast charge/discharge, stable capacitive performance, and high areal energy and power densities, highlighting carbon electrodes as promising for next-generation microelectronic and biomedical energy-storage applications.",
+      "affiliations": [],
+      "score": 8.3958,
+      "relevance_percentile": 98.87,
+      "score_components": {
+        "top_k": 0.8304,
+        "cluster": 0.8631,
+        "recent": 0.8272
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.31589"
+    },
+    {
+      "title": "Macroscopic Surface Plasmonic Fields on ∼5 nm Au Nanoparticle Monolayer Superlattices Enabled by Electronic Coupling and a Visible-Range Epsilon-Near-Zero Response",
+      "authors": [
+        "Haochuan Feng",
+        "Wuwen Yan",
+        "Quan Shui",
+        "Xiuqi Shi",
+        "Shirui Weng",
+        "Liangbao Yang"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c04920",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c04920",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c04920",
+      "code_url": null,
+      "abstract": "Abstract Intense local plasmonic fields in noble-metal nanostructures underpin surface-enhanced Raman scattering (SERS), plasmonic catalysis, and nonlinear optics. However, such hotspots occupy only a tiny fraction of the surface, and large-area surface plasmonic fields remain difficult to realize. Here, we construct macroscopic surface plasmonic-field enhancement using a monolayer superlattice of ultrasmall (∼5 nm) gold nanoparticles with an estimated subnanometer interparticle spacing (∼0.8 nm). Scattering-type scanning near-field optical microscopy and electron energy-loss spectroscopy reveal a spatially extended and relatively uniform plasmonic response, and SERS measurements show strong, spatially reproducible signals from probe molecules adsorbed on the superlattice surface. Electronic-structure and transport measurements support enhanced electronic coupling across the subnanometer interparticle gaps. This collective electronic behavior is correlated with an epsilon-near-zero optical response in the visible range, which contributes to the high-coverage and spatially uniform enhancement observed experimentally. The strategy offers a route to uniform plasmonic enhancement for spectroscopy, sensing, and catalysis.",
+      "tldr": "A monolayer superlattice of ∼5 nm gold nanoparticles with subnanometer interparticle gaps produces macroscopic, spatially uniform surface plasmonic field enhancement through enhanced electronic coupling and a visible-range epsilon-near-zero response, enabling reproducible SERS and broad applications in sensing and catalysis.",
+      "affiliations": [
+        "Chinese Academy of Sciences , , ,",
+        "University of Science and Technology of China , ,",
+        "University of Science and Technology of China , , , ,",
+        "Xiamen University , , ,"
+      ],
+      "score": 8.3891,
+      "relevance_percentile": 98.82,
+      "score_components": {
+        "top_k": 0.8429,
+        "cluster": 0.8348,
+        "recent": 0.835
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acs.nanolett.6c04920"
+    },
+    {
+      "title": "Discovering advanced spin functionalities through large-scale DFT-based effective magnetic models",
+      "authors": [
+        "Yingwei Chen, Liangliang Hong, Hongyu Yu, Xiangang Wan, Hongjun Xiang, Xingao Gong"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.31830",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.31830",
+      "pdf_url": "https://arxiv.org/pdf/2612.31830.pdf",
+      "code_url": null,
+      "abstract": "Magnetic order, symmetry, and thermal stability govern the functionality of magnetic materials. Yet these properties remain poorly characterized for many synthesized compounds. Here we develop a high-throughput workflow that fits symmetry-constrained spin Hamiltonians to first-principles energies and spin forces. Using these models, we perform Monte Carlo searches across magnetic supercells and estimate ordering temperatures for 4462 materials. Magnetic symmetry analysis identifies 458 altermagnetic candidates, including 18 with calculated ordering temperatures at or above room temperature. Further screening in this temperature range yields candidates for ferromagnetic and ferrimagnetic nonmetals and for noncollinear order, as well as 67 magnetic topological candidates identified through spin--orbit-coupled band calculations. Representative predictions include ferromagnetic semiconducting behavior in NaMn$_3$F$_{10}$, nearly coplanar noncollinear order in the kagome metal ScCr$_6$Ge$_6$, and two Weyl points of opposite chirality near the Fermi level in ferromagnetic NiAsS. With calculated ordering temperatures above room temperature, these compounds provide specific targets for experimental tests of magnetic order and electronic structure.",
+      "tldr": "The paper develops a high-throughput DFT-based effective spin-Hamiltonian and Monte Carlo workflow to predict magnetic order, symmetry, and ordering temperatures for 4,462 materials, identifying hundreds of altermagnetic, noncollinear, ferromagnetic/ferrimagnetic nonmetal, and magnetic topological candidates—including room-temperature candidates such as NaMn$_3$F$_{10}$, ScCr$_6$Ge$_6$, and NiAsS—for experimental validation.",
+      "affiliations": [
+        "The Hong Kong Polytechnic University",
+        "Nanjing University",
+        "Fudan University"
+      ],
+      "score": 8.3844,
+      "relevance_percentile": 98.77,
+      "score_components": {
+        "top_k": 0.8546,
+        "cluster": 0.8874,
+        "recent": 0.7246
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.31830"
+    },
+    {
+      "title": "Revealing the Stability and Conductivity of 1D Structures in 2D Semiconducting Lattices",
+      "authors": [
+        "Hangbo Zhou, Viacheslav Sorkin, ZhiGen Yu, Yong-Wei Zhang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.33156",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.33156",
+      "pdf_url": "https://arxiv.org/pdf/2612.33156.pdf",
+      "code_url": null,
+      "abstract": "Recent experiments show that one-dimensional (1D) structures in two-dimensional (2D) semiconducting lattices exhibit either metallic or semiconducting behavior, but the underlying mechanisms are unclear. Our theoretical model predicts that couplings between the 1D structures and the 2D lattices via elastic support and electron transfer play crucial roles. The predicted phase diagram shows that elastic support stabilizes the metallic phase when electron transfer is present. Validated by first-principles calculations on MoS2, we discover two new types of metallic grain boundaries. Our theory provides a robust framework for designing stable 1D metallic structures.",
+      "tldr": "A tight-binding model and first-principles calculations show that elastic support and electron transfer from a 2D semiconducting lattice suppress trimerization and stabilize metallic 1D structures, explaining conducting grain boundaries in MoS₂ and predicting two new types of metallic grain boundaries.",
+      "affiliations": [
+        "Agency for Science, Technology and Research (A*STAR)"
+      ],
+      "score": 8.3771,
+      "relevance_percentile": 98.72,
+      "score_components": {
+        "top_k": 0.8402,
+        "cluster": 0.8654,
+        "recent": 0.7899
+      },
+      "topics": [
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.33156"
+    },
+    {
+      "title": "Photon-energy-programmable subnanometric electron birth-site control",
+      "authors": [
+        "Hirofumi Yanagisawa",
+        "Abhisek Sinha",
+        "Ravi Kumar",
+        "Hiroki Funata",
+        "Pasquale Barbato",
+        "Neill Lambert",
+        "Hirotaka Kitoh-Nishioka"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-80705-3",
+      "arxiv_id": null,
+      "published_at": "2026-12-21",
+      "article_url": "https://doi.org/10.1038/s41467-026-80705-3",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-80705-3.pdf",
+      "code_url": null,
+      "abstract": "Abstract Optical control of electron-generation sites has broadly enabled ultrafast nanoscale imaging, spectroscopy, and functional control. Existing approaches achieve nanoscale site selectivity by shaping localized optical fields around nanostructures, thereby limiting independent site selectivity within the same local-field hotspot. Here, using a single-molecule electron emitter, we show that site selectivity can instead be encoded in the electronic excitation pathway, enabling subnanometric control of electron birth sites within a common local-field hotspot. By tuning the photon energy, we selectively access different groups of molecular states whose combined contributions define emission channels with distinct spatial character, thereby reversibly switching the electron birth site within the same emitter. The switching is read out directly in the far-field emission pattern and occurs upon changing the photon energy, but not upon varying the intensity or polarization. Our results establish optical birth-site selectivity that is not dictated by the local-field distribution, opening a route to electron birth-site control through the electronic excitation pathway.",
+      "tldr": "Using a single-molecule electron emitter, the authors show that tuning photon energy selectively activates different molecular excitation pathways to reversibly switch subnanometric electron birth sites within the same local-field hotspot, with the switching read out in the far-field emission pattern.",
+      "affiliations": [],
+      "score": 8.3683,
+      "relevance_percentile": 98.66,
+      "score_components": {
+        "top_k": 0.8371,
+        "cluster": 0.8562,
+        "recent": 0.8072
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1038/s41467-026-80705-3"
+    },
+    {
+      "title": "Emergence of ultrashort nanoscale spin-wave fronts in antiferromagnets",
+      "authors": [
+        "P. K. Kim, J. Groefsema, M. B. Strugatsky, S. V. Yagupov, B. A. Ivanov, A. V. Kimel, D. Afanasiev"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.31787",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.31787",
+      "pdf_url": "https://arxiv.org/pdf/2612.31787.pdf",
+      "code_url": null,
+      "abstract": "Whether spintronics and magnonics can reach terabit-per-second (Tb/s) data processing rates hinges, in part, on our understanding of how picosecond spin-wave pulses propagate through magnetic media. Antiferromagnets are particularly promising platforms in this regard because their spin-wave dispersion can become nearly linear over a broad frequency range. Consequently, different spectral components of an ultrashort spin-wave pulse can propagate with nearly identical group velocities, preserving the pulse duration and amplitude over macroscopic distances. Yet, how ultrashort broadband spin-wave pulses evolve when propagating over long distances remains largely unexplored. Here, we investigate the propagation of optically generated coherent ultrashort spin pulses in antiferromagnetic FeBO$_3$ over distances exceeding 15 $\\mu$m and show that the wavepacket separates into two distinct contributions: a dispersive progressively broadening low-frequency tail and a nearly nondispersive high-frequency front that propagates with little change in shape. The latter forms a highly localized pulse with a duration of approximately 5 ps and a spatial extent below 100 nm, propagating at about 14 km/s with an estimated peak power exceeding 6 mW. Just as ultrashort optical pulses laid the foundations for nonlinear photonics, picosecond spin pulses could open new frontiers in nonlinear magnonics, paving the way for novel approaches to wave-based computing.",
+      "tldr": "In antiferromagnetic FeBO₃, optically generated ultrashort spin-wave pulses split into a broadening low-frequency tail and a nearly nondispersive high-frequency front that forms a highly localized (~5 ps, <100 nm) spin-wave pulse propagating at ~14 km/s over >15 μm, highlighting potential for nonlinear magnonics and wave-based computing.",
+      "affiliations": [],
+      "score": 8.3555,
+      "relevance_percentile": 98.56,
+      "score_components": {
+        "top_k": 0.8537,
+        "cluster": 0.8576,
+        "recent": 0.7571
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-23",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.31787"
+    }
+  ],
+  "followed_status": {
+    "total": 25,
+    "checked": 16,
+    "new_matches": 2,
+    "shown": 2
+  }
+}
