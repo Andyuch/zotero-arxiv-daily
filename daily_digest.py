@@ -73,7 +73,7 @@ def prepare_empty(folder, day):
     write_state(folder, day, "empty")
 
 
-def prepare_digest(folder, day, papers, observed, html):
+def prepare_digest(folder, day, papers, observed, html, *, followed_status=None):
     folder = Path(folder)
     if (folder / "state.json").exists():
         raise RuntimeError("Refusing to replace existing digest state")
@@ -82,7 +82,7 @@ def prepare_digest(folder, day, papers, observed, html):
     # recipient list, credentials or private Zotero corpus is serialized.
     identities = [{key: getattr(p, key, None) for key in ("doi", "title")}
                   for p in observed]
-    write_json(folder / "archive.json", build_daily_payload(papers, day))
+    write_json(folder / "archive.json", build_daily_payload(papers, day, followed_status=followed_status))
     write_json(folder / "observed.json", identities)
     (folder / "email.html").write_text(html, encoding="utf-8")
     write_state(folder, day, "prepared")

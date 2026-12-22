@@ -244,3 +244,30 @@ for production. No extra email run is required for branch housekeeping.
 - A durable **sending** claim is pushed before SMTP. **accepted** is pushed after SMTP accepts at least one recipient; history and the website archive are then committed together with **sent**. A backup recovers accepted digests without resending. If SMTP outcome is ambiguous (e.g. network loss after DATA), the workflow stops and does not automatically resend. An operator must verify SMTP logs/mail delivery; only then reconcile the state's phase to accepted (known delivered) or prepared (known not delivered), retaining the staged files, and dispatch the production workflow. Do not reset an ambiguous claim merely because a workflow failed.
 - Legacy daily archives count as already processed during migration. Manual production dispatch obeys the same date/time/state checks and is restricted to main. The old separate Test workflow remains an explicitly invoked debug-email workflow; use offline smoke tests for no-email validation.
 - Pages checks the last **actual** successful deployment's site tree, ignoring successful skipped workflows, and deploys only changed content or an unfinished deployment. Artifact metadata is polled before deployment. If deployment fails, the next digest completion or a manual Pages dispatch retries without sending email. A manual Pages dispatch can opt into forcing a deployment.
+
+### Followed researchers
+
+The optional public [followed_authors.json](followed_authors.json) catalog
+tracks 25 researchers in optical/electrochemical imaging and ultrafast
+microscopy. Edit the list to add or remove PIs (use an empty array to disable).
+The workflow checks the configured daily arXiv and journal candidates and, when
+Crossref is enabled, searches all Crossref journal articles in the same
+metadata-deposit window by ORCID (where verified) or full name. These additional
+searches have a short request timeout, a 100-second lookup budget, and a
+100-result cap per PI; incomplete coverage is shown in the digest.
+
+Matching uses exact normalized full names (with explicit aliases). Common names
+require matching ORCID or the **same author's** institutional affiliation, not
+the affiliation of a different coauthor. Incomplete publisher/arXiv metadata
+can cause missed matches. No papers without a named PI are inferred to be from
+their lab. An arXiv preprint outside the configured feed is not independently
+searched, and the Crossref deposit date is not necessarily the publication date.
+
+New matching papers are prioritized before the ordinary recommendations, within
+the existing MAX_PAPER_NUM limit. Scores, duplicate/overlap suppression and
+recommendation history are unchanged; already recommended papers are not
+treated as new. The email includes a per-digest match and search coverage
+summary. The website adds a followed-researcher badge and optional filter,
+with the default newest-first view prioritizing new followed papers within each
+digest day. The archive and email use the same prepared payload; the daily
+schedule, SMTP claim/recovery, and publication mechanism are unchanged.

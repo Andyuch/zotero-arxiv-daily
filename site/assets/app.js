@@ -8,6 +8,7 @@ const state = {
   topic: "All topics",
   sort: "recent",
   readingFilter: "active",
+  followedOnly: false,
   reading: {},
 };
 
@@ -166,6 +167,18 @@ function matchQuery(paper) {
     .every((term) => haystack.includes(term));
 }
 
+function dateRecommendation(paper) {
+  return (state.date && paper.recommendations_by_date?.[state.date]) || paper;
+}
+
+function followedNames(paper) {
+  return dateRecommendation(paper).followed_authors || [];
+}
+
+function newFollowed(paper) {
+  return followedNames(paper).length > 0 && (dateRecommendation(paper).recommendation_status || "new") === "new";
+}
+
 function filteredPapers() {
   const papers = [...(state.data.papers || [])].filter((paper) => {
     if (!matchQuery(paper)) return false;
@@ -173,6 +186,7 @@ function filteredPapers() {
     if (state.date && !(paper.seen_dates || [paper.seen_date]).includes(state.date)) return false;
     if (state.topic !== "All topics" && !(paper.topics || []).includes(state.topic)) return false;
     if (!readingMatchesFilter(paper)) return false;
+    if (state.followedOnly && !followedNames(paper).length) return false;
     return true;
   });
 
@@ -186,7 +200,9 @@ function filteredPapers() {
     if (state.sort === "journal") {
       return String(a.journal || "").localeCompare(String(b.journal || ""));
     }
-    return String(b.last_seen || b.seen_date || "").localeCompare(String(a.last_seen || a.seen_date || ""));
+    const dayOrder = state.date ? 0 : String(b.last_seen || b.seen_date || "").localeCompare(String(a.last_seen || a.seen_date || ""));
+    return dayOrder || Number(newFollowed(b)) - Number(newFollowed(a)) ||
+      Number(b.relevance_percentile || 0) - Number(a.relevance_percentile || 0);
   });
 
   return papers;
@@ -235,7 +251,13 @@ function renderCard(paper) {
   node.querySelector(".paper-authors").textContent = textOr(paper.authors, "Unknown authors");
   node.querySelector(".stars").textContent = relevanceStars(paper.relevance_percentile);
   node.querySelector(".relevance-text").textContent = relevanceLabel(paper);
-  const recommendation = (state.date && paper.recommendations_by_date?.[state.date]) || paper;
+  const recommendation = dateRecommendation(paper);
+  if (followedNames(paper).length) {
+    const badge = document.createElement("span");
+    badge.className = "topic-chip followed-chip";
+    badge.textContent = "Followed · " + followedNames(paper).join(", ");
+    node.querySelector(".topic-list").appendChild(badge);
+  }
   if (["repeat_highlight", "revisit"].includes(recommendation.recommendation_status)) {
     const badge = document.createElement("span");
     badge.className = "topic-chip";
@@ -314,6 +336,15 @@ function render() {
   list.innerHTML = "";
   papers.forEach((paper) => list.appendChild(renderCard(paper)));
   $("result-count").textContent = papers.length;
+  const day = state.date ? state.data.days?.find(d => d.date === state.date) : state.data.days?.[0];
+  const status = day?.followed_status;
+  const summary = $("followed-summary");
+  summary.hidden = !status;
+  if (status) {
+    const coverage = status.checked < status.total ? " Incomplete coverage." : "";
+    const result = status.new_matches ? `${status.new_matches} new matches · ${status.shown} included.` : "No new matching work detected in available sources.";
+    summary.textContent = `${day.date} · Following ${status.total} researchers · Crossref author searches ${status.checked}/${status.total}. ${result}${coverage}`;
+  }
   $("empty-state").hidden = papers.length !== 0;
 }
 
@@ -356,6 +387,10 @@ function wireControls() {
   });
   $("sort-filter").addEventListener("change", (e) => {
     state.sort = e.target.value;
+    render();
+  });
+  $("followed-filter").addEventListener("change", (e) => {
+    state.followedOnly = e.target.checked;
     render();
   });
   $("reading-filter").addEventListener("change", (e) => {

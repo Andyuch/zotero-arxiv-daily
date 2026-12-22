@@ -15,6 +15,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 from paper import JournalPaper
+from followed_authors import annotate_followed
 
 
 CATALOG_PATH = Path(__file__).with_name("journal_sources.json")
@@ -155,6 +156,14 @@ def _paper_from_crossref(item: dict, configured_journal: str) -> JournalPaper | 
         affiliations=affiliations,
         published_at=_date_parts(item),
     )
+    paper.author_identities = [
+        {
+            "name": " ".join(filter(None, (_clean_text(author.get("given")), _clean_text(author.get("family"))))),
+            "orcid": author.get("ORCID"),
+            "affiliations": [_clean_text(aff.get("name")) for aff in author.get("affiliation", []) or []],
+        }
+        for author in item.get("author", []) or []
+    ]
     paper.crossref_created_at = _clean_text(
         (item.get("created") or {}).get("date-time")
     ) or None
@@ -306,6 +315,63 @@ def fetch_crossref_papers(
     return papers
 
 
+def fetch_followed_papers(catalog, mailto=None, *, now=None, budget_seconds=100):
+    """Search the same deposit window across Crossref, independently of journals.
+
+    One bounded request per PI, by ORCID where available, otherwise full name.
+    Failure/truncation is reported as incomplete; regular retrieval still works.
+    """
+    start, end = widened_crossref_window(now)
+    date_filter = (f"from-created-date:{_crossref_timestamp(start)},"
+                   f"until-created-date:{_crossref_timestamp(end)},type:journal-article")
+    papers, checked = [], 0
+    deadline = time.monotonic() + budget_seconds
+    with requests.Session() as session:
+        session.headers.update({
+            "User-Agent": "zotero-arxiv-daily/0.3.5 (https://github.com/Andyuch/zotero-arxiv-daily)"
+        })
+        for spec in catalog:
+            remaining = deadline - time.monotonic()
+            if remaining < 2:
+                break
+            params = {"filter": date_filter, "rows": 100}
+            if spec.get("orcid"):
+                params["filter"] += ",orcid:" + spec["orcid"]
+            else:
+                params["query.author"] = spec.get("search_name", spec["name"])
+            if mailto:
+                params["mailto"] = mailto
+            try:
+                response = session.get(f"{CROSSREF_API}/works", params=params,
+                                       timeout=min(5, remaining / 2))
+                if response.status_code in (429, 503):
+                    logger.warning("Author search throttled/unavailable; stopping optional lookup.")
+                    break
+                response.raise_for_status()
+                message = response.json()["message"]
+                items = message["items"]
+                if not isinstance(items, list):
+                    raise ValueError("Invalid Crossref items")
+                matches = []
+                for item in items:
+                    if item.get("type") != "journal-article":
+                        continue
+                    paper = _paper_from_crossref(item, "")
+                    if paper:
+                        matches.append(paper)
+                annotate_followed(matches, catalog)
+                papers.extend(p for p in matches if spec["name"] in p.followed_authors)
+                if message.get("total-results", len(items)) <= len(items):
+                    checked += 1
+                else:
+                    logger.warning("Author search result cap reached for {}.", spec["name"])
+            except Exception as exc:
+                # Do not log request URLs (which may contain the contact email).
+                logger.warning("Author search failed for {} ({}).", spec["name"], type(exc).__name__)
+            time.sleep(0.2)
+    return papers, checked
+
+
 def _normalized_title(title: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", title.lower())
 
@@ -346,6 +412,11 @@ def deduplicate_papers(papers: list) -> list:
             continue
 
         existing = result[existing_index]
+        hits = sorted(set(getattr(existing, "followed_authors", [])) |
+                      set(getattr(paper, "followed_authors", [])))
+        if hits:
+            existing.followed_authors = hits
+            paper.followed_authors = hits
         if _priority(paper) > _priority(existing):
             old_title = _normalized_title(getattr(existing, "title", ""))
             old_doi = str(getattr(existing, "doi", "") or "").lower().strip()

@@ -7,7 +7,9 @@ from email.utils import getaddresses, parseaddr, formataddr
 import smtplib
 import datetime
 import time
+from urllib.parse import urlsplit
 from loguru import logger
+from followed_authors import new_followed, summary_text
 
 framework = """
 <!DOCTYPE HTML>
@@ -75,6 +77,16 @@ def get_empty_html():
   """
   return block_template
 
+def _safe_http_url(value):
+    if not value:
+        return None
+    try:
+        parsed = urlsplit(value)
+        return value if parsed.scheme in ("https", "http") and parsed.netloc else None
+    except ValueError:
+        return None
+
+
 def get_block_html(
     *,
     title: str,
@@ -92,6 +104,7 @@ def get_block_html(
     published_at: str | None = None,
     recommendation_status: str = "new",
     previous_recommended_at: str | None = None,
+    followed_authors: list[str] | None = None,
 ):
     title = html.escape(title or "")
     authors = html.escape(authors or "Unknown Authors")
@@ -101,6 +114,9 @@ def get_block_html(
     affiliations = html.escape(affiliations or "Unknown Affiliation")
 
     meta_rows = []
+    if followed_authors:
+        names = html.escape(", ".join(followed_authors))
+        meta_rows.append(f'<strong style="color:#9a5800;">Followed researchers:</strong> {names}')
     if recommendation_status in ("repeat_highlight", "revisit"):
         label = "Repeat highlight" if recommendation_status == "repeat_highlight" else "Revisit"
         reason = "; filling a shortfall of unseen candidates" if recommendation_status == "repeat_highlight" else ""
@@ -127,6 +143,7 @@ def get_block_html(
             + "</td></tr>"
         )
 
+    paper_url, pdf_url, code_url = map(_safe_http_url, (paper_url, pdf_url, code_url))
     buttons = []
     if paper_url:
         buttons.append(
@@ -191,12 +208,23 @@ def get_relevance_html(score: float, percentile: float) -> str:
         f"</span>"
     )
 
-def render_email(papers:list):
+def render_email(papers:list, *, followed_status=None):
     parts = []
-    if len(papers) == 0 :
-        return framework.replace('__CONTENT__', get_empty_html())
+    if followed_status is not None:
+        parts.append('<div style="font-family:Arial,sans-serif;border:1px solid #e5c88a;'
+                     'border-radius:8px;padding:12px;background:#fff8e8;">'
+                     '<strong>Followed researchers</strong><p>'
+                     + html.escape(summary_text(followed_status)) + '</p></div>')
+    if len(papers) == 0:
+        return framework.replace('__CONTENT__', ''.join(parts) + get_empty_html())
 
+    previous_section = None
     for p in tqdm(papers,desc='Rendering Email'):
+        if followed_status is not None:
+            section = "New work from followed researchers" if new_followed(p) else "Other recommendations"
+            if section != previous_section:
+                parts.append(f'<h2 style="font-family:Arial,sans-serif;font-size:19px;">{section}</h2>')
+                previous_section = section
         rate = get_relevance_html(
             p.score,
             getattr(p, "relevance_percentile", 0.0),
@@ -233,6 +261,7 @@ def render_email(papers:list):
                 published_at=getattr(p, "published_at", None),
                 recommendation_status=getattr(p, "recommendation_status", "new"),
                 previous_recommended_at=getattr(p, "previous_recommended_at", None),
+                followed_authors=getattr(p, "followed_authors", []),
             )
         )
         time.sleep(10)
