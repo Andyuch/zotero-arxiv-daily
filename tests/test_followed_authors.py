@@ -23,6 +23,15 @@ class FollowedIdentityTests(unittest.TestCase):
     def test_catalog_contains_25_unique_researchers(self):
         self.assertEqual(len(CATALOG), 25)
         self.assertEqual(len({s["name"] for s in CATALOG}), 25)
+        self.assertEqual(len({s["orcid"] for s in CATALOG}), 25)
+        for spec in CATALOG:
+            self.assertTrue(spec["identity_source"].startswith("https://"))
+            self.assertRegex(spec["orcid"], r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
+            digits = spec["orcid"].replace("-", "")
+            n = 0
+            for digit in digits[:-1]:
+                n = (n + int(digit)) * 2
+            self.assertEqual(digits[-1], "0123456789X"[(12 - n % 11) % 11])
 
     def test_verified_id_matches_even_when_name_abbreviated(self):
         self.assertTrue(author_matches({"name": "W. Wang", "orcid":
@@ -124,6 +133,59 @@ class FollowedSourceTests(unittest.TestCase):
             factory.return_value.__enter__.return_value = session
             result = self.sources.fetch_followed_papers(CATALOG)
         self.assertEqual(result, ([], 0))
+        session.get.assert_called_once()
+
+    def test_retry_transient_failures_after_other_researchers(self):
+        session = MagicMock()
+        ok = MagicMock(status_code=200)
+        ok.json.return_value = {"message": {"items": [], "total-results": 0}}
+        temporary = MagicMock(status_code=503, headers={})
+        session.get.side_effect = [TimeoutError(), temporary, ok, ok, ok]
+        specs = CATALOG[:3]
+        with patch.object(self.sources.requests, "Session") as factory, patch.object(self.sources.time, "sleep"):
+            factory.return_value.__enter__.return_value = session
+            self.assertEqual(self.sources.fetch_followed_papers(specs), ([], 3))
+        filters = [c.kwargs["params"]["filter"].split(",orcid:")[1] for c in session.get.call_args_list]
+        self.assertEqual(filters, [s["orcid"] for s in specs + specs[:2]])
+        self.assertEqual(session.get.call_args_list[0].kwargs["timeout"], (3, 8))
+        self.assertEqual(session.get.call_args_list[-1].kwargs["timeout"], (3, 12))
+
+    def test_repeated_failure_is_bounded_and_not_counted(self):
+        session = MagicMock()
+        session.get.side_effect = [ConnectionError(), TimeoutError()]
+        with patch.object(self.sources.requests, "Session") as factory, patch.object(self.sources.time, "sleep"):
+            factory.return_value.__enter__.return_value = session
+            self.assertEqual(self.sources.fetch_followed_papers([DELOR]), ([], 0))
+        self.assertEqual(session.get.call_count, 2)
+
+    def test_permanent_error_is_not_retried(self):
+        session = MagicMock()
+        session.get.return_value.status_code = 400
+        session.get.return_value.raise_for_status.side_effect = ValueError()
+        with patch.object(self.sources.requests, "Session") as factory, patch.object(self.sources.time, "sleep"):
+            factory.return_value.__enter__.return_value = session
+            self.assertEqual(self.sources.fetch_followed_papers([DELOR]), ([], 0))
+        session.get.assert_called_once()
+
+    def test_service_backoff_does_not_retry(self):
+        session = MagicMock()
+        session.get.return_value.status_code = 503
+        session.get.return_value.headers = {"Retry-After": "120"}
+        with patch.object(self.sources.requests, "Session") as factory:
+            factory.return_value.__enter__.return_value = session
+            self.assertEqual(self.sources.fetch_followed_papers(CATALOG), ([], 0))
+        session.get.assert_called_once()
+
+    def test_budget_exhaustion_skips_retry(self):
+        session = MagicMock()
+        clock = [0]
+        def timeout(*args, **kwargs):
+            clock[0] += 8
+            raise TimeoutError()
+        session.get.side_effect = timeout
+        with patch.object(self.sources.requests, "Session") as factory, patch.object(self.sources.time, "sleep"), patch.object(self.sources.time, "monotonic", side_effect=lambda: clock[0]):
+            factory.return_value.__enter__.return_value = session
+            self.assertEqual(self.sources.fetch_followed_papers([DELOR], budget_seconds=8), ([], 0))
         session.get.assert_called_once()
 
     def test_time_budget_and_truncated_result_status(self):

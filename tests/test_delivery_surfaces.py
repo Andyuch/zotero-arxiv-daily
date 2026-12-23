@@ -219,7 +219,8 @@ class SourceWindowTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.sources = load_isolated('sources', {
-            'requests': simple_module('requests', Session=MagicMock()),
+            'requests': simple_module('requests', Session=MagicMock(), exceptions=SimpleNamespace(
+                Timeout=TimeoutError, ConnectionError=ConnectionError)),
             'requests.adapters': simple_module('requests.adapters', HTTPAdapter=MagicMock()),
             'urllib3': simple_module('urllib3'),
             'urllib3.util': simple_module('urllib3.util'),

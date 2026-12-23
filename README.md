@@ -252,9 +252,14 @@ tracks 25 researchers in optical/electrochemical imaging and ultrafast
 microscopy. Edit the list to add or remove PIs (use an empty array to disable).
 The workflow checks the configured daily arXiv and journal candidates and, when
 Crossref is enabled, searches all Crossref journal articles in the same
-metadata-deposit window by ORCID (where verified) or full name. These additional
-searches have a short request timeout, a 100-second lookup budget, and a
-100-result cap per PI; incomplete coverage is shown in the digest.
+metadata-deposit window by ORCID (all 25 current researchers have verified
+IDs with provenance URLs), or full name for future catalog entries without an
+ORCID. The optional lookup shares a 150-second budget between two passes, with
+up to 3 seconds for connection and 8 seconds for the first read (12 for retry).
+Transient connection/read errors and HTTP 500/502/503/504 are retried at most
+once, after the first pass. Rate limits or an explicit service backoff stop
+the optional lookup. Each query is capped at 100 results; incomplete coverage
+is shown in the digest and does not block normal recommendations.
 
 Matching uses exact normalized full names (with explicit aliases). Common names
 require matching ORCID or the **same author's** institutional affiliation, not
