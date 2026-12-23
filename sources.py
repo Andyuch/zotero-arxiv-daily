@@ -315,60 +315,83 @@ def fetch_crossref_papers(
     return papers
 
 
-def fetch_followed_papers(catalog, mailto=None, *, now=None, budget_seconds=100):
+def fetch_followed_papers(catalog, mailto=None, *, now=None, budget_seconds=150):
     """Search the same deposit window across Crossref, independently of journals.
 
-    One bounded request per PI, by ORCID where available, otherwise full name.
-    Failure/truncation is reported as incomplete; regular retrieval still works.
+    Try every PI before retrying transient failures once. Share a single time
+    budget between both passes; leave normal retrieval/delivery independent.
     """
     start, end = widened_crossref_window(now)
     date_filter = (f"from-created-date:{_crossref_timestamp(start)},"
                    f"until-created-date:{_crossref_timestamp(end)},type:journal-article")
     papers, checked = [], 0
     deadline = time.monotonic() + budget_seconds
+    retry_pending = []
     with requests.Session() as session:
         session.headers.update({
             "User-Agent": "zotero-arxiv-daily/0.3.5 (https://github.com/Andyuch/zotero-arxiv-daily)"
         })
-        for spec in catalog:
-            remaining = deadline - time.monotonic()
-            if remaining < 2:
-                break
-            params = {"filter": date_filter, "rows": 100}
-            if spec.get("orcid"):
-                params["filter"] += ",orcid:" + spec["orcid"]
-            else:
-                params["query.author"] = spec.get("search_name", spec["name"])
-            if mailto:
-                params["mailto"] = mailto
-            try:
-                response = session.get(f"{CROSSREF_API}/works", params=params,
-                                       timeout=min(5, remaining / 2))
-                if response.status_code in (429, 503):
-                    logger.warning("Author search throttled/unavailable; stopping optional lookup.")
-                    break
-                response.raise_for_status()
-                message = response.json()["message"]
-                items = message["items"]
-                if not isinstance(items, list):
-                    raise ValueError("Invalid Crossref items")
-                matches = []
-                for item in items:
-                    if item.get("type") != "journal-article":
-                        continue
-                    paper = _paper_from_crossref(item, "")
-                    if paper:
-                        matches.append(paper)
-                annotate_followed(matches, catalog)
-                papers.extend(p for p in matches if spec["name"] in p.followed_authors)
-                if message.get("total-results", len(items)) <= len(items):
-                    checked += 1
+        for attempt in (0, 1):
+            batch = catalog if attempt == 0 else retry_pending
+            if attempt == 1 and batch and deadline - time.monotonic() >= 3:
+                time.sleep(1)
+            for spec in batch:
+                remaining = deadline - time.monotonic()
+                if remaining < 2:
+                    logger.warning("Author search time budget exhausted; continuing with partial coverage.")
+                    return papers, checked
+                # Split the remaining budget between connect and read. A slower
+                # retry is permitted only after the first pass; no adapter retries.
+                connect_timeout = min(3, remaining / 3)
+                read_timeout = min(8 if attempt == 0 else 12, remaining - connect_timeout)
+                params = {"filter": date_filter, "rows": 100}
+                if spec.get("orcid"):
+                    params["filter"] += ",orcid:" + spec["orcid"]
                 else:
-                    logger.warning("Author search result cap reached for {}.", spec["name"])
-            except Exception as exc:
-                # Do not log request URLs (which may contain the contact email).
-                logger.warning("Author search failed for {} ({}).", spec["name"], type(exc).__name__)
-            time.sleep(0.2)
+                    params["query.author"] = spec.get("search_name", spec["name"])
+                if mailto:
+                    params["mailto"] = mailto
+                try:
+                    response = session.get(f"{CROSSREF_API}/works", params=params,
+                                           timeout=(connect_timeout, read_timeout))
+                    if (response.status_code == 429 or
+                            (response.status_code == 503 and response.headers.get("Retry-After"))):
+                        logger.warning("Author search rate limited/unavailable with backoff; stopping optional lookup.")
+                        return papers, checked
+                    if response.status_code in (500, 502, 503, 504):
+                        if attempt == 0:
+                            retry_pending.append(spec)
+                        logger.warning("Author search HTTP {} for {} (attempt {}).",
+                                       response.status_code, spec["name"], attempt + 1)
+                    else:
+                        response.raise_for_status()
+                        message = response.json()["message"]
+                        items = message["items"]
+                        if not isinstance(items, list):
+                            raise ValueError("Invalid Crossref items")
+                        matches = []
+                        for item in items:
+                            if item.get("type") != "journal-article":
+                                continue
+                            paper = _paper_from_crossref(item, "")
+                            if paper:
+                                matches.append(paper)
+                        annotate_followed(matches, catalog)
+                        papers.extend(p for p in matches if spec["name"] in p.followed_authors)
+                        if message.get("total-results", len(items)) <= len(items):
+                            checked += 1
+                        else:
+                            logger.warning("Author search result cap reached for {}.", spec["name"])
+                except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+                    if attempt == 0:
+                        retry_pending.append(spec)
+                    logger.warning("Author search failed for {} ({}, attempt {}).",
+                                   spec["name"], type(exc).__name__, attempt + 1)
+                except Exception as exc:
+                    # Do not log request URLs (which may contain the contact email).
+                    logger.warning("Author search failed for {} ({}).", spec["name"], type(exc).__name__)
+                if deadline - time.monotonic() > 0.2:
+                    time.sleep(0.2)
     return papers, checked
 
 
