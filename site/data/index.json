@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-24T00:00:15.170275+00:00",
-  "paper_count": 2417,
+  "generated_at": "2026-12-25T00:00:15.765674+00:00",
+  "paper_count": 2447,
   "days": [
+    {
+      "date": "2026-12-25",
+      "count": 30,
+      "followed_status": {
+        "total": 25,
+        "checked": 25,
+        "new_matches": 0,
+        "shown": 0
+      }
+    },
     {
       "date": "2026-12-24",
       "count": 30,
@@ -392,6 +402,1680 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "In‐Electrode Electrolyte Wetting Dynamics in Lithium‐Ion Batteries: Insights from Real‐World Electrode Architectures",
+      "authors": [
+        "Dong Hyup Jeon",
+        "Seungsoo Jang",
+        "Woojeong Seon",
+        "Hyuntae Lee",
+        "Yu Jin Jang",
+        "Hongkyung Lee",
+        "Kang Taek Lee"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71995",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1002/aenm.71995",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71995",
+      "code_url": null,
+      "abstract": "ABSTRACT Electrolyte wetting is one of the most time‐consuming and cost‐critical steps in lithium‐ion battery (LiB) manufacturing; however, its governing mechanisms in realistic electrodes remain poorly understood. Here, we integrated 3D X‐ray computed tomography with multiphase lattice Boltzmann simulations to resolve the electrolyte infiltration in electrode architectures. This approach preserves the geometric complexity of practical electrodes and elucidates how pore connectivity, tortuosity, and capillary forces govern the infiltration dynamics and trapped‐air formation. We show that calendering degree strongly modulates the wetting behavior and results in distinct infiltration mechanisms in the cathodes and anodes. Complementary EIS measurements further reveal density‐dependent changes in effective ionic transport within the electrodes during electrolyte uptake. We also demonstrate that faster wetting in the spherical‐particle architecture likely reflects differences in pore geometry and transport pathways rather than sphericity alone, while separator wicking critically governs electrolyte transport within electrodes. Results indicate that manufacturing‐defined microstructure dictates the electrolyte wetting. These findings establish a microstructure‐resolved framework for electrolyte wetting and identify actionable interfacial design parameters to improve electrolyte infiltration and wetting homogeneity in LiBs.",
+      "tldr": "TLDR: Combining 3D X-ray tomography with multiphase lattice Boltzmann simulations, this study shows that manufacturing-defined electrode microstructure—especially calendering degree, pore connectivity/tortuosity, capillary forces, and separator wicking—governs electrolyte infiltration dynamics, trapped-air formation, and effective ionic transport in realistic lithium-ion battery electrodes.",
+      "affiliations": [
+        "Department of Mechanical System Engineering Dongguk University‐WISE Gyeongju Republic of Korea",
+        "KAIST InnoCORE PRISM‐AI Center Korea Advanced Institute of Science and Technology (KAIST) Daejeon Republic of Korea",
+        "Department of Battery Engineering Yonsei University Seoul Republic of Korea",
+        "Department of Materials Science and Engineering Yonsei University Seoul Republic of Korea",
+        "Department of Electronics, Information and Communication Engineering Dongguk University‐WISE Gyeongju Republic of Korea",
+        "Department of Mechanical Engineering KAIST Daejeon Republic of Korea",
+        "KAIST Graduate School of Green Growth &amp; Sustainability Daejeon Republic of Korea"
+      ],
+      "score": 8.7988,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8788,
+        "cluster": 0.8834,
+        "recent": 0.8773
+      },
+      "topics": [
+        "Battery",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.71995",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Li+/Na+ Diffusion Dynamics and Kinetic Bottlenecks in Low-Temperature Cathodes: Mechanistic Insights and Design Strategies",
+      "authors": [
+        "Shufen Ye",
+        "Yu Yao",
+        "Bin Ye",
+        "Weijian Gu",
+        "Jiaqin Liu",
+        "Yu Jiang",
+        "Yan Yu",
+        "Yucheng Wu"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c16714",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsnano.6c16714",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c16714",
+      "code_url": null,
+      "abstract": "Abstract Cathode materials determine the energy density and cycling stability of lithium-ion and sodium-ion batteries (LIBs and SIBs). However, at low temperatures, particularly at −20 °C and below, even down to −70 °C, sluggish charge transfer at the cathode interface and hindered ion diffusion within the crystal lattice lead to severe capacity decay. Although significant advances have been made in low-temperature electrode engineering, a fundamental gap remains in the systematic understanding of the underlying physics and chemistry governing these processes. This review provides a comprehensive analysis of the kinetic bottlenecks inherent in mainstream cathodes of LIBs and SIBs, specifically emphasizing interfacial charge transfer mechanisms and solid-state ion diffusion dynamics across diverse crystal structures. The structural evolution and electronic states of layered transition-metal oxides, polyanionic compounds, and Prussian blue analogues are systematically evaluated. Based on these insights, atomic-level modifications and multiscale architectural designs are proposed to lower migration barriers and suppress structural degradation. Furthermore, the synergistic effects of surface/interface engineering and high-entropy strategies are evaluated to provide a roadmap for the rational design of kinetically robust cathodes. Finally, future perspectives are proposed to bridge fundamental mechanistic understanding and practical applications of batteries operating under extreme-temperature conditions.",
+      "tldr": "This review analyzes the interfacial charge-transfer and solid-state ion-diffusion bottlenecks limiting low-temperature LIB/SIB cathodes across layered oxides, polyanion compounds, and Prussian blue analogues, and outlines atomic-to-multiscale, surface/interface, and high-entropy design strategies to enable kinetically robust extreme-temperature batteries.",
+      "affiliations": [
+        "Hefei Institute of Technology , , , ,",
+        "University of Science and Technology of China , , , ,",
+        "Beijing University of Chemical Technology , , ,"
+      ],
+      "score": 8.7916,
+      "relevance_percentile": 99.9,
+      "score_components": {
+        "top_k": 0.8726,
+        "cluster": 0.8987,
+        "recent": 0.8663
+      },
+      "topics": [
+        "Battery",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c16714",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "From Composition to Structure: Advanced Characterizations Promoting the Understanding of Solid Electrolyte Interphase in Liquid‐Electrolyte Lithium Batteries",
+      "authors": [
+        "Juxin Yue",
+        "Shihui Zou",
+        "Song Rao",
+        "Minghao Zhu",
+        "Jindou Guo",
+        "Xiaojuan Hu",
+        "Yao Wang",
+        "Jianmin Luo",
+        "Jianwei Nai",
+        "Huadong Yuan",
+        "Shaofei Wu",
+        "Ruidie Tang",
+        "Peng Shi",
+        "Xinyong Tao",
+        "Yujing Liu"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71985",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1002/aenm.71985",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71985",
+      "code_url": null,
+      "abstract": "ABSTRACT Lithium batteries are indispensable for advanced energy storage, and their electrochemical performance is primarily determined by the composition and structure of the solid electrolyte interphase (SEI). Conventional characterization techniques fail to precisely analyze the composition and structure of SEI due to insufficient resolution, sample artifacts, and the dynamic evolution of SEI, restricting the in‐depth understanding of SEI mechanisms and the development of regulation strategies. The rapid advancement of cutting‐edge techniques including cryogenic electron microscopy (Cryo‐EM), nanoscale infrared spectroscopy (Nano‐IR), solid‐state nuclear magnetic resonance (ssNMR), and in situ/operando characterization has renovated the traditional understanding of SEI. Novel SEI components such as LiH and LiH x F y have been identified, and diversified ordered layered SEI structures beyond conventional mosaic models have been validated. This review summarizes state‐of‐the‐art advances in SEI compositional and structural recognition driven by cutting‐edge characterizations, analyzes the limitations of current techniques, and prospects future optimization directions. The establishment of standardized sample preparation protocols, optimized characterization methods, and artificial intelligence‐assisted data analysis can help construct precise structure‐performance relationships, thereby promoting the technological upgrading of high‐performance lithium batteries.",
+      "tldr": "This review summarizes how advanced characterization techniques—including Cryo-EM, Nano-IR, ssNMR, and in situ/operando methods—are revising understanding of the solid electrolyte interphase’s composition and structure in liquid-electrolyte lithium batteries, while outlining current limitations and future directions such as standardized protocols and AI-assisted analysis to enable precise structure–performance relationships.",
+      "affiliations": [
+        "College of Materials Science and Engineering State Key Laboratory of Green Chemical Synthesis and Conversion Zhejiang University of Technology Hangzhou China",
+        "ZJUT‐Exeter Joint Institute Zhejiang University of Technology Hangzhou China",
+        "Chilwee Power Group Co., Ltd. Huzhou China",
+        "Science and Education Integration College of Energy and Carbon Neutrality Zhejiang University of Technology Hangzhou China"
+      ],
+      "score": 8.742,
+      "relevance_percentile": 99.8,
+      "score_components": {
+        "top_k": 0.8739,
+        "cluster": 0.8851,
+        "recent": 0.8586
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Microscopy",
+        "Spectroscopy"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.71985",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion‐Transfer Kinetics in Low‐Temperature Solid‐State Li Metal Batteries",
+      "authors": [
+        "Yuting Zheng",
+        "Yuchen Wang",
+        "Jian Wang",
+        "Jing Zhang",
+        "Yongzheng Zhang",
+        "Decai Guo",
+        "Kun Liu",
+        "Hongzhen Lin",
+        "Meinan Liu"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76216",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/adma.76216",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76216",
+      "code_url": null,
+      "abstract": "ABSTRACT Low‐temperature solid‐state lithium metal batteries (LT‐SSLMBs) suffer from sluggish ion‐transfer kinetics across incompatible electrolyte/electrode interphase and within the bulk electrolyte, leading to poor rate capability and performance. In this study, an interfacial phase reconstruction using metal disulfides is proposed to bridge rapid ion‐transfer kinetics for ultralow‐temperature solid‐state electrolyte (SSE) down to −40°C. Specifically, the interfacial lithiated Li x WS 2 between Li metal and SSE stands out superior Li + transport feature from different kinds of metal disulfide catalysts, as confirmed by theoretical simulations and experimental measurements. This optimized SSE exhibits a high ionic conductivity of 1.48 × 10 −3 S cm −1 and a high Li + transference number up to 0.66 due to constrained anion mobility. At −20°C, symmetric cells operate stably over 400 h with a low overpotential of 45 mV at 0.2 mA cm −2 . Impressively, the Li/LiNi 0.8 Co 0.1 Mn 0.1 O 2 cells with this SSE retain 77% of their capacity from room temperature to −40°C, highlighting the potential of interface reconstruction for fast ion transfer in LT‐SSLMBs.",
+      "tldr": "Interfacial phase reconstruction using lithiated LixWS2 from metal disulfides at the Li-metal/solid-electrolyte interface accelerates Li+ transport, enabling high-conductivity solid-state electrolytes and stable solid-state Li-metal batteries down to −40°C.",
+      "affiliations": [
+        "State Key Laboratory of Featured Metal Materials and Life‐cycle Safety for Composite Structures, Guangxi Key Laboratory of Electrochemical Energy Materials, Guangxi Key Laboratory of Processing for Non‐Ferrous Metals and Featured Materials, School of Resources, Environment and Materials Guangxi University Nanning China",
+        "Suzhou Institute of Nano‐Tech and Nano‐Bionics Chinese Academy of Sciences Suzhou China",
+        "Helmholtz Institute Ulm (HIU) Ulm Germany",
+        "Karlsruhe Institute of Technology (KIT) Karlsruhe Germany",
+        "School of Materials Science and Engineering Xi'an University of Technology Xi'an China",
+        "School of Textile and Clothing Nantong University Nantong China",
+        "Dalian Research Institute of Petroleum and Petrochemicals SINOPEC Dalian China"
+      ],
+      "score": 8.7087,
+      "relevance_percentile": 99.7,
+      "score_components": {
+        "top_k": 0.8645,
+        "cluster": 0.8866,
+        "recent": 0.8633
+      },
+      "topics": [
+        "Battery",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76216",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Tuning Nucleation Site Distribution to Regulate Lithium Dendrite Growth",
+      "authors": [
+        "Paula V. Saravia, Muriel Zampieri, Ezequiel P. M. Leiva, Guillermina L. Luque, Andrea Calder\\'on, Fabi\\'an Vaca Ch\\'avez, S. Alexis Paz"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.37852",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.37852",
+      "pdf_url": "https://arxiv.org/pdf/2612.37852.pdf",
+      "code_url": null,
+      "abstract": "Lithium metal is a promising anode material for high-energy batteries, but dendrite formation limits its practical use. We combine Brownian dynamics simulations of potentiostatic Li deposition with graph-based analysis to investigate how nucleation-site distribution governs dendrite growth. We vary nucleation-site density across regular and disordered arrangements. Under mass-transport-limited conditions, these changes alone can shift growth from mossy-like to needle-like. Decomposing each deposit into trees rooted at the nucleation sites reveals a tree-like competition mechanism, analogous to trees competing for sunlight. As neighboring sites get closer, lateral growth is hindered and fewer sites develop independent trees. Dendrites that gain an early advantage intercept more incoming Li$^+$ flux, growing vertically while screening their neighbors. An isolated nucleation site grows extensively while remaining mossy-like. Needle-like dendrites develop deeper connectivity paths, linking their topology to this competition. Nucleation-site distribution also shapes local Li$^+$ concentration gradients. Breaking the spatial symmetry of the active surface selects the dominant dendrite and inclines its growth toward the non-reactive region, suggesting that surface patterning can steer dendrite growth. Calculated $^7$Li NMR spectra provide complementary signatures of both morphologies through spectral skewness and peak shift.",
+      "tldr": "Using Brownian dynamics simulations and graph-based analysis, this study shows that the density and spatial arrangement of lithium nucleation sites regulate dendrite morphology through a tree-like competition for Li⁺ flux, enabling shifts between mossy-like and needle-like growth and providing surface-patterning and ⁷Li NMR signatures for dendrite control.",
+      "affiliations": [
+        "Universidad Nacional de Córdoba",
+        "Consejo Nacional de Investigaciones Científicas y Técnicas (CONICET)"
+      ],
+      "score": 8.7082,
+      "relevance_percentile": 99.6,
+      "score_components": {
+        "top_k": 0.8671,
+        "cluster": 0.8825,
+        "recent": 0.8625
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.37852",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Valley- and layer-coherent excitonic complexes in natural MoTe$_2$ bilayer",
+      "authors": [
+        "I. Krastilevskiy, L. Wang, J. James, C. Joseph, X. Ma, J. Kim, D. -V. Tuan, K. Watanabe, T. Taniguchi, H. Dery, T. Smole\\'nski"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.37866",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.37866",
+      "pdf_url": "https://arxiv.org/pdf/2612.37866.pdf",
+      "code_url": null,
+      "abstract": "Collective excitations of multiflavor quantum systems are of central interest in modern condensed matter physics. Layered materials based on transition metal dichalcogenides provide a fertile platform for their exploration owing to the interplay between spin, valley, and layer degrees of freedom. Here, we exploit this setting to demonstrate novel multi-body optical excitations in a dual-gated natural MoTe$_2$ bilayer that uniquely exhibits a direct bandgap at the $K$ point of the Brillouin zone. Our low-temperature spectroscopy reveals a striking difference between the optical responses in the electron- and hole-doped regimes. While the latter closely resembles that of two individual monolayers, the former response exhibits distinct resonances when itinerant electrons populate both layers. We show that while these electrons retain a well-defined layer index, interlayer hybridization of the photoexcited electron enables the exciton to bind concurrently to two resident electrons in different layers, giving rise to valley- and layer-coherent hexciton resonances with no monolayer analogs. By tuning the displacement and magnetic fields, we control which layer and spin flavors participate in these complexes and show how a single optical excitation can correlate electrons in different layers, paving the way for engineering light-mediated many-body interactions.",
+      "tldr": "This paper demonstrates valley- and layer-coherent hexciton resonances in a dual-gated natural MoTe$_2$ bilayer, where interlayer hybridization allows one photoexcited exciton to bind two resident electrons in different layers, enabling field-controlled light-mediated many-body correlations.",
+      "affiliations": [
+        "National Institute for Materials Science",
+        "University of Rochester",
+        "University of Basel"
+      ],
+      "score": 8.6967,
+      "relevance_percentile": 99.5,
+      "score_components": {
+        "top_k": 0.8836,
+        "cluster": 0.9078,
+        "recent": 0.7776
+      },
+      "topics": [
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.37866",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Electrical Control of Ultrafast Trion Dynamics in Single-Layer Transition Metal Dichalcogenide Transistors",
+      "authors": [
+        "Irantzu Landa, Charles J. Sayers, Francesco Gucci, Armando Genco, Nikil Paithankar, Luca Anzi, Roman Sordan, James A. Kerfoot, Alisson R. Cadore, Barbara L. T. Rosa, Evgeny M. Alexeev, K. Watanabe, T. Taniguchi, S. Tongay, Andrea C. Ferrari, Christoph Gadermaier, Giulio Cerullo, Stefano Dal Conte"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.37862",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.37862",
+      "pdf_url": "https://arxiv.org/pdf/2612.37862.pdf",
+      "code_url": null,
+      "abstract": "In two-dimensional semiconducting transition metal dichalcogenides (TMDs), strong quantum confinement and reduced dielectric screening lead to tightly bound excitons and robust many-body physics including excitonic complexes, such as trions. Understanding the temporal evolution of such complexes following optical excitation and their response to external stimuli is essential for realizing their potential in optoelectronic applications. Here, we use broadband femtosecond transient absorption microscopy to investigate the influence of electrostatic doping via the field-effect on the ultrafast dynamics of trions in single-layer WS$_2$ and WSe$_2$. Near charge neutrality, we observe the transient all-optical formation of trions which manifests as a photoinduced absorption that builds up on a femtosecond timescale. For increasing electron doping densities however, we demonstrate a continuously tunable rise time of the trion signal from the picosecond to the femtosecond regime as a result of the competition between the photoinduced trion formation and increased bleaching of the trion ground-state absorption. Our findings elucidate the processes that govern the out-of-equilibrium optical response of excitons and trions in TMDs, providing insights into the fundamental properties of these materials on ultrafast timescales.",
+      "tldr": "This paper demonstrates that electrostatic doping in single-layer WS₂ and WSe₂ transistors continuously tunes the apparent rise time of the trion transient absorption signal from femtoseconds to picoseconds by balancing photoinduced trion formation against ground-state trion bleaching.",
+      "affiliations": [],
+      "score": 8.6767,
+      "relevance_percentile": 99.4,
+      "score_components": {
+        "top_k": 0.8775,
+        "cluster": 0.9047,
+        "recent": 0.7875
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.37862",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Molecular Electronic Structure Regulates Carrier–Lattice Interactions and Long-Range Transport",
+      "authors": [
+        "Zhilu Xu",
+        "Hailong Ma",
+        "Bo Zhou",
+        "Ben Fan",
+        "Qi Wang",
+        "Lin Song",
+        "Rongfeng Yuan",
+        "Xiaopeng Xu",
+        "Yihui Wu",
+        "Qiang Peng"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20779",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/jacs.6c20779",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.6c20779",
+      "code_url": null,
+      "abstract": "Abstract Lattice-driven potential fluctuations and phonon-mediated energy dissipation constrain carrier localization and long-range transport in halide perovskites. Here, we show that heteroatom-tuned molecular electronic structures reshape interfacial polarization and dielectric response while stabilizing lattice dynamics. Suppressed lattice fluctuations weaken carrier–phonon coupling and reduce carrier-to-lattice energy transfer, mitigating fluctuating local potentials, backscattering, and energetic relaxation. Direct visualization by time-resolved stroboscopic scattering microscopy reveals more delocalized carrier transport and a nearly 3-fold increase in the carrier diffusion coefficient. This cross-scale regulation enables perovskite solar cells with a champion efficiency of 27.51% (certified 27.00%) and enhanced operational stability, revealing a molecular route to control energy dissipation and long-range carrier transport.",
+      "tldr": "Heteroatom-tuned molecular electronic structures stabilize perovskite lattice dynamics and suppress carrier–phonon coupling, enabling more delocalized long-range carrier transport with a nearly 3-fold higher diffusion coefficient and yielding perovskite solar cells with 27.51% champion efficiency (27.00% certified) and improved operational stability.",
+      "affiliations": [
+        "Sichuan University , , ,",
+        "The Hong Kong University of Science and Technology (Guangzhou) , , ,",
+        "Jimei University , , ,",
+        "Northwestern Polytechnical University , , ,"
+      ],
+      "score": 8.6459,
+      "relevance_percentile": 99.3,
+      "score_components": {
+        "top_k": 0.8725,
+        "cluster": 0.8681,
+        "recent": 0.8394
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c20779",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Calling for a Paradigm Shift in Electrolyte Developments for Metal Anode Batteries",
+      "authors": [
+        "Jian Pan",
+        "Chan Shu",
+        "Oscar Tutusaus",
+        "Rana Mohtadi"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.72003",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/aenm.72003",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.72003",
+      "code_url": null,
+      "abstract": "ABSTRACT Metal anodes offer a route to higher battery energy densities, yet their practical realization remains constrained by poor durability and premature failure. A central challenge lies in the electrolyte, whose intrinsic properties and dynamic interactions with the metal impact reversibility and stability. Here, we argue that transformative progress requires a reappraisal of conventional electrolyte design principles. Viewing Li and Mg electrolyte‐metal interactions through a dynamic framework reveals features obscured by static descriptions, including the possibility that interphases may exist not only as solids, but also as liquid‐like and gaseous states with distinct consequences for performance and failure. Taking this angle also exposes overlooked limitations, including non‐intuitive phenomena such as Salt‐SEI incompatibility, a concept we introduce, while highlighting opportunities for interfacial control. We further argue that the metrics most commonly used to benchmark electrolyte performance, particularly coulombic efficiency and critical current density, do not capture the complexities of electrolyte‐metal compatibility. We therefore propose multidimensional representations of these metrics that explicitly incorporate factors shaping their values and links to failure, which cannot be resolved through simple standardization alone. Such descriptors can enable more meaningful comparison across electrolyte systems and are valuable for artificial intelligence and machine learning models.",
+      "tldr": "This paper calls for rethinking electrolyte design for metal anode batteries by viewing electrolyte–metal interactions dynamically—revealing solid, liquid-like, and gaseous interphases and phenomena such as salt–SEI incompatibility—and by replacing simple coulombic-efficiency and critical-current-density benchmarks with multidimensional descriptors that better capture electrolyte–metal compatibility and failure.",
+      "affiliations": [
+        "Toyota Research Institute of North America (TRINA) Ann Arbor Michigan USA",
+        "Advanced Institute for Materials Research (AIMR) Tohoku University Sendai Japan"
+      ],
+      "score": 8.6417,
+      "relevance_percentile": 99.2,
+      "score_components": {
+        "top_k": 0.8567,
+        "cluster": 0.8835,
+        "recent": 0.8538
+      },
+      "topics": [
+        "Battery",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.72003",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Heating‐Rate‐Modulated Ion‐Exchange Homogeneity for Durable O2‐LiCoO 2 Cathodes",
+      "authors": [
+        "Hongkai Yang",
+        "Xuansi Jiang",
+        "Tianxiang Wei",
+        "Ruixuan Lv",
+        "Pincheng Lin",
+        "Hao Zhang",
+        "Qinghao Lai",
+        "Nian Zhang",
+        "Feng Pan",
+        "Jiajie Liu"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76199",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/adma.76199",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76199",
+      "code_url": null,
+      "abstract": "ABSTRACT Owing to its distinctive crystal configuration, metastable O2‐type LiCoO 2 exhibits rapid Li‐ion transport and a relatively stable high‐voltage framework. However, in molten‐salt ion‐exchange synthesis, the reaction is generally considered to occur predominantly after salt melting, leaving the role of premelting exchange in reaction uniformity and defect formation largely unexplored. Here, we reveal that substantial Li + /Na + exchange occurs before complete salt melting through localized solid–solid contacts, resulting in spatially heterogeneous structural evolution and defect formation. Based on this insight, we propose a simple heating‐rate strategy to shorten the premelting reaction window and shift the exchange toward a more uniform liquid‐mediated regime. The resulting homogeneous ion‐exchange process preserves bulk and interfacial structural integrity, enabling excellent cycling stability and rate capability at 4.65 V. These findings demonstrate a simple kinetic route to minimize synthesis‐induced defects and improve the durability of metastable layered cathodes.",
+      "tldr": "A faster heating rate shortens the premelting Li⁺/Na⁺ exchange window during molten-salt synthesis, promoting homogeneous ion exchange and fewer defects in O2-type LiCoO₂ cathodes, which improves structural integrity and high-voltage cycling durability.",
+      "affiliations": [
+        "School of Advanced Materials Peking University Shenzhen Graduate School Peking University Shenzhen China",
+        "Department of Chemistry City University of Hong Kong Hong Kong China",
+        "Shanghai Synchrotron Radiation Facility, Shanghai Advanced Research Institute Chinese Academy of Sciences Shanghai China"
+      ],
+      "score": 8.5197,
+      "relevance_percentile": 99.09,
+      "score_components": {
+        "top_k": 0.8492,
+        "cluster": 0.8619,
+        "recent": 0.8439
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76199",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Long Spin-Polarized Lifetime at Practical Carrier Density in Sn-Based 2D Layered Perovskites: Lattice Topological Engineering",
+      "authors": [
+        "Qinghua Zhou",
+        "Qianglong Fang",
+        "Han Qi",
+        "Yulin Sha",
+        "Mengjiao Jia",
+        "Wensheng Yang",
+        "Ming-Gang Ju",
+        "Xiaonan Ma"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c17207",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsnano.6c17207",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c17207",
+      "code_url": null,
+      "abstract": "Abstract Two-dimensional hybrid organic–inorganic perovskites (2D-HOIPs) hold great promise for spintronics, yet their spin lifetimes (τs) generally collapse at the high carrier densities (Nc) required for practical devices. Here, we demonstrate lattice topological engineering as a robust strategy to overcome the τs–Nc dilemma in 2D-HOIPs. The proof-of-concept system (PPA)2SnI4 with a corner-sharing/face-sharing (CS/FS) mixed lattice exhibits a slow spin lifetime of τs2 = 8.42 ps, more than 20 times longer than the τs2 ≈ 400 fs observed in the purely CS analogue (PEA)2SnI4, and nearly independent of Nc up to 2 × 1019 cm–3. Temperature- and fluence-dependent measurements further confirm that slow τs2 originates from carrier spin relaxation, while an additional fast component (τs1 ≈ 100 fs) is attributed to exciton spin dephasing; the observed Nc threshold is consistent with a Mott transition of (PPA)2SnI4. Compared with (PEA)2SnI4, (PPA)2SnI4 exhibits strongly enhanced polaronic effects (deformation potential increased ∼3.5-fold; phonon coupling intensity &amp;gt;4-fold) and Rashba splitting (αR ≈ 0.67 eV·Å). We propose a polaron–Rashba synergistic spin protection mechanism: the polaron-associated strong scattering environment drives the Rashba system to the deep motional-narrowing regime of the D’yakonov–Perel’ channel, while the Rashba effect provides the energy and momentum constraints against the Elliott–Yafet (low Nc) and Bir–Aronov–Pikus (high Nc) channels. This synergy enables robust spin protection of 2D-HOIPs at practical Nc and establishes lattice topological engineering, which might be useful for spin-optoelectronic applications.",
+      "tldr": "Lattice topological engineering of a mixed corner-/face-sharing Sn-based 2D perovskite, (PPA)₂SnI₄, yields an ~8.42 ps spin lifetime that remains nearly independent of carrier density up to 2×10¹⁹ cm⁻³ via a proposed polaron–Rashba synergistic spin-protection mechanism.",
+      "affiliations": [
+        "Tianjin University , , ,",
+        "Southeast University , , ,",
+        "Henan University , , ,"
+      ],
+      "score": 8.4897,
+      "relevance_percentile": 98.99,
+      "score_components": {
+        "top_k": 0.8542,
+        "cluster": 0.8785,
+        "recent": 0.7916
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c17207",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Ultrastrong Coupling of Two-Dimensional Plasmons to Charge-Density-Wave Excitations in Monolayer TaSe$_2$ and NbSe$_2$",
+      "authors": [
+        "Zahra Torbatian, Dino Novko"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.38647",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.38647",
+      "pdf_url": "https://arxiv.org/pdf/2612.38647.pdf",
+      "code_url": null,
+      "abstract": "Charge-density-wave (CDW) order reconstructs the low-energy electronic structure of metallic monolayers and creates interband transitions in the mid-infrared, where two-dimensional (2D) plasmons reside. Using first-principles current--current linear response calculations, we show that in monolayer 1H-TaSe$_2$ and 1H-NbSe$_2$ these CDW-induced transitions hybridize with the intrinsic 2D plasmon into spectrally resolved polariton branches. The normalized coupling reaches $\\eta\\approx0.4$, deep in the ultrastrong-coupling regime, without any cavity or resonator. The Rabi splittings of 250 and 175 meV exceed the mean polariton linewidths, and $\\eta$ stays far above the ultrastrong threshold for all tested representations of the CDW response. As the CDW distortion is reduced, the polariton gap closes and the CDW-induced damping is suppressed, so that the coupling is controlled by the CDW order. CDW reconstruction thus provides an intrinsic route to ultrastrong plasmon coupling in atomically thin metals, with opportunities for tunable mid-infrared nanophotonics.",
+      "tldr": "First-principles calculations show that CDW-induced interband transitions in monolayer 1H-TaSe₂ and 1H-NbSe₂ hybridize with intrinsic 2D plasmons to achieve cavity-free ultrastrong plasmon–CDW coupling, with the coupling controlled by the CDW order.",
+      "affiliations": [],
+      "score": 8.416,
+      "relevance_percentile": 98.89,
+      "score_components": {
+        "top_k": 0.8399,
+        "cluster": 0.8822,
+        "recent": 0.7849
+      },
+      "topics": [
+        "Spectroscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.38647",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Asymmetric Electrolyte Design for Lithium Metal Batteries: From Molecular/Ionic Asymmetry to Topological Asymmetry",
+      "authors": [
+        "Qi Zhang",
+        "Tengfei Bian",
+        "Yabo He",
+        "Xiaoying Hu",
+        "Wei Wei",
+        "Yong Zhao"
+      ],
+      "journal": "Energy &amp; Environmental Science",
+      "source": "Crossref",
+      "doi": "10.1039/d6ee06799a",
+      "arxiv_id": null,
+      "published_at": "2027-01-01",
+      "article_url": "https://doi.org/10.1039/d6ee06799a",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Lithium metal batteries (LMBs) leveraging the ultrahigh theoretical specific capacity and lowest redox potential of lithium metal anodes, are critical for breaking through the energy density ceiling of conventional lithium-ion...",
+      "tldr": "This paper presents an asymmetric electrolyte design strategy for lithium metal batteries, progressing from molecular/ionic asymmetry to topological asymmetry to improve battery performance.",
+      "affiliations": [],
+      "score": 8.4121,
+      "relevance_percentile": 98.79,
+      "score_components": {
+        "top_k": 0.8281,
+        "cluster": 0.8711,
+        "recent": 0.8291
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1039/d6ee06799a",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Alkali-Metal-Assisted Physical Vapor Deposition of Large-Domain Monolayer Multinary Transition-Metal Dichalcogenides",
+      "authors": [
+        "Jipeng Chen",
+        "Wenbo Zhao",
+        "Xinbo Gao",
+        "Rongjia Du",
+        "Evgeny I. Vovk",
+        "Yulin Xian",
+        "Zhengyu Sun",
+        "Yong Yang",
+        "Xiangye Liu"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c04987",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c04987",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c04987",
+      "code_url": null,
+      "abstract": "Abstract Compositional engineering of two-dimensional (2D) transition-metal dichalcogenides (TMDs) remains challenging because multisource precursors generate compositional fluctuations from mismatched vapor pressures and asynchronous reaction kinetics. We report alkali-metal-assisted physical vapor deposition using compositionally homogeneous, potassium-intercalated layered TMD single-source precursors. Upon thermal activation, alkali deintercalation and element-dependent compositional changes are consistent with a compositionally coupled supply of growth species supporting lateral crystal growth. This strategy yields structurally and compositionally uniform monolayer multinary TMD single crystals up to 2.3 mm. Compositional space spans single-element substitution, multielement alloying, and a five-metal medium-entropy TMD (ME-TMD). Controlled Nb incorporation drives evolution in carrier transport from n-type to p-type behavior, with weak gate dependence at high Nb concentrations. In the ME-TMD, multielement occupation generates metallic-like electronic states and chemically diverse basal-plane adsorption environments, enhancing hydrogen evolution activity. This work bridges atomic-scale compositional homogeneity and millimeter-scale single-crystal growth, establishing a route to composition-property engineering in multinary 2D TMDs.",
+      "tldr": "Alkali-metal-assisted physical vapor deposition using potassium-intercalated single-source precursors enables millimeter-scale, compositionally homogeneous monolayer multinary transition-metal dichalcogenide single crystals for controlled electronic doping and enhanced catalytic activity.",
+      "affiliations": [
+        "Northwestern Polytechnical University , , ,",
+        "ShanghaiTech University , , ,"
+      ],
+      "score": 8.4121,
+      "relevance_percentile": 98.69,
+      "score_components": {
+        "top_k": 0.8593,
+        "cluster": 0.8619,
+        "recent": 0.7649
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acs.nanolett.6c04987",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Electronic-Structure Reconfiguration Suppresses Jahn–Teller Distortion in Voltage-Stable Sodium-Ion Battery Cathodes",
+      "authors": [
+        "Jiaqi Wang",
+        "Weiqi Song",
+        "Junhua Zhou",
+        "Qitao Shi",
+        "Luwen Li",
+        "Mansoor Majid",
+        "Zhipeng Wang",
+        "Cheng Zhang",
+        "Zhaokun Wang",
+        "Rui Fang",
+        "Feng Zhang",
+        "Alicja Bachmatiuk",
+        "Peichao Zou",
+        "Jin-Ho Choi",
+        "Ruizhi Yang",
+        "Mark H. Rümmeli"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c17961",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsnano.6c17961",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c17961",
+      "code_url": null,
+      "abstract": "Abstract Mn-based layered oxides are candidate cathode materials for sodium-ion batteries, but their practical energy output remains limited by voltage decay associated with Jahn–Teller-active Mn3+. The resulting asymmetric Mn–O electron localization distorts the MnO6 octahedra, destabilizing lattice oxygen and promoting Mn dissolution during cycling. Herein, we demonstrate that this degradation can be effectively suppressed by reconfiguring the Mn–O electronic structure. We developed a P2/O3 biphase Na0.66Mg0.1Cu0.1Ni0.3Mn0.5O2 cathode from P2–Na0.66Ni0.33Mn0.67O2, wherein the O3 domains establish a delocalized Mn–O network. Electronic-structure calculations, structural refinements, and bond-length analyses confirm that this network suppresses asymmetric charge localization and stabilizes symmetric MnO6 coordination. In situ Raman and X-ray absorption spectroscopies further validate that the symmetric Mn–O bonding environment remains robust during cycling, thereby enabling reversible oxygen and manganese redox reactions. Consequently, the cathode retained 98.4% of its capacity and 99.4% of its average discharge voltage after 100 cycles at 100 mA g–1. These findings reveal the relationship between Mn–O electronic-structure reconfiguration, Jahn–Teller distortion, and voltage stability in Mn-based sodium-ion cathodes.",
+      "tldr": "Reconfiguring the Mn–O electronic structure in a P2/O3 biphase Na-ion cathode suppresses Jahn–Teller distortion and Mn dissolution, enabling highly stable capacity and discharge voltage during cycling.",
+      "affiliations": [
+        "Soochow University , , ,",
+        "The Hong Kong Polytechnic University , , ,",
+        "PolyU-Daya Bay Technology and Innovation Research Institute , ,",
+        "Soochow University , , , ,",
+        "Wroclaw University of Science and Technology , , Wybrzeze Wyspiarskiego 27 , ,",
+        "VSB─Technical University of Ostrava , , 17 Listopadu 15 , ,",
+        "Anhui Normal University , , ,"
+      ],
+      "score": 8.4104,
+      "relevance_percentile": 98.59,
+      "score_components": {
+        "top_k": 0.8308,
+        "cluster": 0.863,
+        "recent": 0.8336
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c17961",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Room-temperature strong-coupling lasing of self-trapped Dirac exciton–polaritons in a WS₂ monolayer",
+      "authors": [
+        "Bruno Miranda",
+        "Silvia Romano",
+        "Scott Duhey",
+        "Aidar Kemelbay",
+        "Arian Gashi",
+        "Vito Mocella",
+        "Ivo Rendina",
+        "Adam M. Schwartzberg",
+        "Gianluigi Zito"
+      ],
+      "journal": "Nature Communications",
+      "source": "Crossref",
+      "doi": "10.1038/s41467-026-79661-9",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1038/s41467-026-79661-9",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "",
+      "tldr": "Abstract unavailable from publisher metadata; open the article for details.",
+      "affiliations": [],
+      "score": 8.3785,
+      "relevance_percentile": 98.49,
+      "score_components": {
+        "top_k": 0.8521,
+        "cluster": 0.8688,
+        "recent": 0.7559
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1038/s41467-026-79661-9",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "A Polarity‐Decoupled Janus Shield for Zn(101) Epitaxy in Ultradurable Zinc–Iodine Batteries",
+      "authors": [
+        "Taifeng Ding",
+        "Botao Zhang",
+        "Yongxin Huang",
+        "Qianqian Meng",
+        "Shihao Zhang",
+        "Zewei Zou",
+        "Xin Hu",
+        "Cun Wang",
+        "Shengyu Gao",
+        "Ning Zhang",
+        "Yadong Li",
+        "Li Li",
+        "Renjie Chen"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76201",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/adma.76201",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76201",
+      "code_url": null,
+      "abstract": "ABSTRACT Aqueous zinc‐iodine batteries suffer from dendritic Zn growth, hydrogen evolution, and polyiodide shuttling. Conventional Zn (002)‐oriented deposition strategies become unstable at high areal capacities, causing irregular deposition, lattice distortion, degraded rate capability, and reduced Coulombic efficiency. Here, a Janus interfacial shield based on molecular polarity decoupling, constructed by anserine (Ans) identified through large language model (LLM)‐guided screening, that provides bidirectional protection at the Zn/electrolyte interface. On its inner face, Ans selectively adsorbs on Zn (002) and Zn (100) planes, elevating their nucleation barriers, suppressing their growth and redirecting Zn 2+ flux toward compact Zn (101)‐oriented epitaxial growth. On its outer face, the steric‐electrostatic barrier repels active H 2 O to suppress the hydrogen evolution reaction (HER) and impedes polyiodide (I 3 − and I 5 − ) crossover. Consequently, Zn||Zn symmetric cells operate stably for 7190 h at 1 mA cm − 2 /1 mAh cm − 2 and 2,500 h at 5 mA cm − 2 /5 mAh cm − 2 . Zn||I 2 full cells sustain 10 000 cycles at 0.5 A g − 1 and deliver 55 000 cycles even at 5 A g − 1 with an ultralow capacity decay of 0.0000448% per cycle. This Janus molecular design integrates crystallographic regulation with bidirectional interfacial protection in high‐rate and ultradurable zinc–iodine batteries.",
+      "tldr": "An anserine-based polarity-decoupled Janus interfacial shield redirects Zn deposition to compact Zn(101) epitaxy while suppressing hydrogen evolution and polyiodide shuttling, enabling ultradurable, high-rate aqueous zinc–iodine batteries.",
+      "affiliations": [
+        "Beijing Key Laboratory of Environmental Science and Engineering School of Materials Science and Engineering Beijing Institute of Technology Beijing China",
+        "Innovative Research Team in High‐Safety Energy Storage System and Smart Microgrids of Guangdong Province Beijing Institute of Technology (Zhuhai) Zhuhai China",
+        "Shandong Key Laboratory of Advanced Chemical Energy Storage and Intelligent Safety Advanced Technology Research Institute Beijing Institute of Technology Jinan China"
+      ],
+      "score": 8.3767,
+      "relevance_percentile": 98.39,
+      "score_components": {
+        "top_k": 0.8231,
+        "cluster": 0.8648,
+        "recent": 0.8334
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76201",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Regulating film-formation history for scalable semitransparent and tandem perovskite photovoltaics",
+      "authors": [
+        "Pengjie Zhang",
+        "Shifeng Deng",
+        "Mingyue Wang",
+        "Runbo Zhao",
+        "Mengfan Ma",
+        "Lei Shi",
+        "Wenzhen An",
+        "Xiaoyang Qin",
+        "Guilin Liu",
+        "Yang Li",
+        "Lina Shen",
+        "Mengyuan Li",
+        "Xinhui Lu",
+        "Shiang Li",
+        "Limin Pang",
+        "Jiaqi Pan",
+        "Zijia Li",
+        "Xiaojing Hao",
+        "Jun Lv",
+        "Yufei Zhong"
+      ],
+      "journal": "Energy &amp; Environmental Science",
+      "source": "Crossref",
+      "doi": "10.1039/d6ee07328j",
+      "arxiv_id": null,
+      "published_at": "2027-01-01",
+      "article_url": "https://doi.org/10.1039/d6ee07328j",
+      "pdf_url": null,
+      "code_url": null,
+      "abstract": "Coupling precursor association with grain–boundary evolution regulates the crystallization history of ultrathin mixed-halide perovskites, enabling mechanically and ionically stable films across semi-transparent modules and tandem photovoltaics.",
+      "tldr": "Coupling precursor association with grain-boundary evolution to regulate the crystallization history of ultrathin mixed-halide perovskites enables mechanically and ionically stable films for scalable semitransparent modules and tandem photovoltaics.",
+      "affiliations": [
+        "State Key Laboratory of Clean Energy Utilization, Zhejiang University, Hangzhou 310027, P. R. China",
+        "Zhejiang Engineering Research Center for Fabrication and Application of Advanced Photovoltaic Materials, School of Materials Science and Engineering, NingboTech University, Ningbo, 315100, P. R. China",
+        "Zhejiang Key Laboratory of Quantum State Control and Optical Field Manipulation, Department of Physics, Zhejiang Sci-Tech University, Hangzhou 310018, P. R. China",
+        "Zhejiang Engineering Research Center for Fabrication and Application of Advanced Photovoltaic Materials, Institute for Carbon Neutrality, Ningbo Global Innovation Center, Zhejiang University, Ningbo, 315100, P. R. China",
+        "Hangzhou Zhongneng Photoelectricity Technology Co., Ltd, Hangzhou, 310018, P. R. China",
+        "Chint New Energy R&D Center, Frontier Technology Department, Haining, 314400, P. R. China",
+        "School of Science, Jiangnan University, Wuxi, 214122, P. R. China",
+        "Huaqiao University, Xiamen, Fujian, 361021, P. R. China",
+        "Jingling (Ningbo) Solar Energy Technology Co., Ltd., Building 31, Binjiang Industry Park, 198 Pushun Road, Beilun District, Ningbo, Zhejiang, P. R. China",
+        "Department of Physics, The Chinese University of Hong Kong, New Territories, Hong Kong, 999077, P. R. China",
+        "Ningbo Dalong Agricultural Technology Co., Ltd., Ningbo, P. R. China",
+        "Australian Centre for Advanced Photovoltaics (ACAP), School of Photovoltaic and Renewable Energy Engineering, University of New South Wales, Sydney, NSW 2052, Australia"
+      ],
+      "score": 8.3723,
+      "relevance_percentile": 98.29,
+      "score_components": {
+        "top_k": 0.847,
+        "cluster": 0.8382,
+        "recent": 0.8112
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1039/d6ee07328j",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "BN-Mediated Regulation of Anion and Solvent Environments for Dual-Interphase Stabilization in High-Voltage Solid-State Lithium-Metal Batteries",
+      "authors": [
+        "Min Gao",
+        "Chuxin Cui",
+        "Zeyuan Xu",
+        "Weihang Feng",
+        "Xiaozhong Huang",
+        "Weicheng Liu",
+        "Xiong Xiong Liu",
+        "Yuqiao Zeng",
+        "Long Pan",
+        "ZhengMing Sun"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c20245",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsami.6c20245",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c20245",
+      "code_url": null,
+      "abstract": "Abstract Functional fillers play important roles in regulating ion transport and electrode interphase chemistry in solid polymer electrolytes. Here, hexagonal boron nitride (BN) is introduced into a poly(vinylidene fluoride-co-hexafluoropropylene)/LiTFSI electrolyte (PVH) as a structurally stable, non-Li+-conducting filler capable of regulating the local states of TFSI− anions and residual N,N-dimethylformamide (DMF). The Lewis-acidic boron sites of BN interact preferentially with TFSI− and DMF, thereby weakening Li+−TFSI− association while redistributing residual DMF from relatively free toward more strongly bound states. Such regulation simultaneously facilitates bulk Li+ transport and alters the population and reactivity of species available for interphase formation. Consequently, the resulting PVH/BN electrolyte (PVHB) exhibits an ionic conductivity of 0.52 mS cm−1 (20 °C), a Li+ transference number of 0.62, and a critical current density of 2.30 mA cm−2. More importantly, cycling induces inorganic-rich interphases at both the Li-metal anode and the NCM622 cathode, characterized by enhanced LiF, Li3N, Li2S, and B-containing signatures. These chemically regulated SEI and CEI layers promote more uniform Li deposition while mitigating surface and structural degradation of NCM622, enabling NCM622|PVHB|Li cells to retain 88% of their capacity after 1670 cycles at 0.5 C and room temperature. This BN-mediated regulation of interphase-forming components extends the role of functional fillers beyond bulk transport modification to coordinated SEI/CEI control in high-voltage solid-state lithium-metal batteries.",
+      "tldr": "Incorporating Lewis-acidic hexagonal BN into a PVH/LiTFSI solid polymer electrolyte regulates TFSI⁻ and residual DMF interactions, enhancing Li⁺ transport and forming inorganic-rich SEI/CEI layers that enable high-voltage NCM622|Li solid-state batteries with long cycling stability.",
+      "affiliations": [
+        "Southeast University , , ,"
+      ],
+      "score": 8.3632,
+      "relevance_percentile": 98.19,
+      "score_components": {
+        "top_k": 0.8268,
+        "cluster": 0.862,
+        "recent": 0.8217
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c20245",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Nanosecond Field-Free Spin–Orbit Torques Magnetization Switching Using Chromium Orbital Polarization",
+      "authors": [
+        "Rodrigo Torrão Victor",
+        "Guojun Lan",
+        "Pambiang Abel Dainone",
+        "Armando Pezo",
+        "Yaohan Xu",
+        "Sophie Collin",
+        "Florian Godel",
+        "Xavier Devaux",
+        "Yuan Lu",
+        "Nicolas Reyren",
+        "Henri Jaffrès",
+        "Jean-Marie George"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c20360",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsnano.6c20360",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c20360",
+      "code_url": null,
+      "abstract": "Abstract Low-current magnetization control is essential for the advancement and development of spintronic and optospintronic devices. In this work, we demonstrate that the insertion of a thin chromium (Cr) layer acts as a powerful orbital torque source, complementing the spin-driven torques from heavy metals such as Pt and W. Second-harmonic Hall measurements reveal a more than 8-fold enhancement in damping-like spin–orbit torque efficiency upon the introduction of Cr. This leads to a 50% reduction in the critical switching current density for MgO/CoFeB/W/Cr systems characterized by a perpendicular magnetic anisotropy, while simultaneously reducing Joule heating by a factor of 5. Cr insertion enables deterministic, nanosecond, and field-free magnetization switching. The direct correspondence between the spin–orbit torque efficiency and the magnetization switching threshold confirms the central role of Cr orbital polarization. These results establish chromium as an effective orbital-torque material for low-power, high-speed, and field-free SOT magnetization control.",
+      "tldr": "Inserting a thin Cr layer boosts damping-like spin–orbit torque efficiency more than 8-fold, halving the critical switching current and enabling deterministic nanosecond field-free magnetization switching with 5× lower Joule heating.",
+      "affiliations": [
+        "Université Paris-Saclay , , ,",
+        "Institut Polytechnique de Paris , , ,",
+        "Université de Lorraine, CNRS , , UMR 7198 , ,"
+      ],
+      "score": 8.3604,
+      "relevance_percentile": 98.09,
+      "score_components": {
+        "top_k": 0.8572,
+        "cluster": 0.8729,
+        "recent": 0.7279
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c20360",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Spatially Decoupled Anion−Cation Synergy for Self‐Assembled Monolayer and Perovskite Crystallization in High‐Performance Inverted Perovskite Solar Cells",
+      "authors": [
+        "Hui Chen",
+        "Zhenhuang Su",
+        "Xilai He",
+        "Zihao Zhou",
+        "Bing Wang",
+        "Junkang Hou",
+        "Xingyan Wang",
+        "Guangpeng Feng",
+        "Ranhao Yin",
+        "Chenghao Wen",
+        "Yong Li",
+        "Zhike Liu",
+        "Cong Chen",
+        "Xuanhua Li"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76232",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1002/adma.76232",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76232",
+      "code_url": null,
+      "abstract": "ABSTRACT Inverted perovskite solar cells employing self‐assembled monolayers (SAMs) as hole transport layer have achieved remarkable power conversion efficiencies, yet SAMs aggregation and limited crystallization regulation restrict progress. Although ionic additives have been explored, most strategies rely primarily on cations, while anions remain largely underutilized as inert counterions. Here, we propose an anion–cation synergistic regulation strategy based on spatial decoupling by incorporating phosphoenolpyruvic acid tris(cyclohexylammonium) salt (P‐3C) into the SAMs. The cation and anion of P‐3C synergistically suppress SAMs aggregation via electrostatic interactions in solution. Then, the anion anchors onto NiO x substrate to enhance SAMs coverage, while the cation enriches at the surface to selectively adsorb onto the perovskite (100) facet, inducing preferential crystallization and relieving residual stress. This coordinated regulation substantially reduces interfacial defects, prolongs carrier lifetime, and enhances hole extraction to suppress non‐radiative recombination. Thus, the co‐regulated device achieves an efficiency of 27.01% (certified steady‐state efficiency is 26.49%), while encapsulated devices retain 92.8% of initial efficiency after 1500 h of continuous maximum power point tracking at 85°C. This work highlights the untapped potential of anionic functionality in ionic additives and provides a spatially decoupled strategy to simultaneously optimize SAMs assembly and perovskite crystallization for high‐performance inverted devices.",
+      "tldr": "Incorporating phosphoenolpyruvic acid tris(cyclohexylammonium) salt into self-assembled monolayers enables spatially decoupled anion–cation synergy that suppresses SAM aggregation, improves substrate coverage, and guides perovskite crystallization, yielding an inverted perovskite solar cell with 27.01% efficiency (26.49% certified) and 92.8% efficiency retention after 1500 h of maximum power point tracking at 85°C.",
+      "affiliations": [
+        "State Key Laboratory of Solidification Processing Center for Nano Energy Materials School of Materials Science and Engineering Northwestern Polytechnical University Xi'an China",
+        "Shanghai Synchrotron Radiation Facility (SSRF) Shanghai Advanced Research Institute Chinese Academy of Sciences Shanghai China",
+        "Shaanxi Key Laboratory of Liquid Crystal Polymer Intelligent Display Technological Institute of Materials &amp; Energy Science (TIMES) Xijing University Xi'an China",
+        "Shaanxi Engineering Lab for Advanced Energy Technology School of Materials Science and Engineering Shaanxi Normal University Xi'an China",
+        "State Key Laboratory of Smart Power Distribution Equipment and System School of Materials Science and Engineering Hebei University of Technology Tianjin China"
+      ],
+      "score": 8.352,
+      "relevance_percentile": 97.99,
+      "score_components": {
+        "top_k": 0.8365,
+        "cluster": 0.8438,
+        "recent": 0.819
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76232",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Ultrafast holographic photoelectron spectroscopy for molecular tunneling ionization",
+      "authors": [
+        "Miao Yu, Yang Li, Liding Li, Mingrui He, Jia Tan, Qingbin Zhang, Min Li, Peixiang Lu, Yueming Zhou"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.38450",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.38450",
+      "pdf_url": "https://arxiv.org/pdf/2612.38450.pdf",
+      "code_url": null,
+      "abstract": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules. A comprehensive characterization of the tunneling wavepackets is essential for understanding electron dynamics across a wide range of ultrafast processes. Conventional photoelectron spectroscopies predominantly measure intensity profiles and generally do not access their phase. Here, we demonstrate an ultrafast holographic photoelectron spectroscopy technique to characterize the phase distributions. We identify a transverse offset in the wavepacket launch position for aligned nitrogen molecules with picometer precision, providing unprecedented insight into tunneling dynamics. Our advanced multichannel theoretical calculations reproduce the previous experimental data and, importantly, reveal that this transverse offset serves as a sensitive probe of multi-orbital contributions. Our work provides new insight into multi-orbital effects in strong-field molecular tunneling ionization and offers a general framework to reconstruct the phase of the tunneling electron wavepacket, which is applicable to more complex molecules.",
+      "tldr": "This paper demonstrates ultrafast holographic photoelectron spectroscopy that reconstructs tunneling electron wavepacket phase distributions, revealing a picometer-precise transverse launch offset in aligned nitrogen molecules as a sensitive probe of multi-orbital tunneling dynamics.",
+      "affiliations": [],
+      "score": 8.3419,
+      "relevance_percentile": 97.89,
+      "score_components": {
+        "top_k": 0.8372,
+        "cluster": 0.8558,
+        "recent": 0.7944
+      },
+      "topics": [
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.38450",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Spin-wave-driven skyrmions in $d$-wave altermagnets",
+      "authors": [
+        "Minghao Cong, Nicolai Timon Bechler, Jilei Chen, Haiming Yu, Sai Li, Jan Masell, Weisheng Zhao"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.38471",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.38471",
+      "pdf_url": "https://arxiv.org/pdf/2612.38471.pdf",
+      "code_url": null,
+      "abstract": "Altermagnets offer a promising platform for spintronics by combining a net compensated magnetization while showing features of net-magnetization magnets in particular crystallographic directions. Here, we investigate the dynamics of spin-wave-driven skyrmions in a $d$-wave altermagnet. We show that the anisotropic magnetic stiffness leads to distinct magnons on the two magnetic sublattices with distinct scattering cross sections and distinct decay lengths. The resulting imbalance of magnonic linear momentum transfer generates a transverse skyrmion motion, which otherwise cancels in standard antiferromagnets. The deflection angle depends linearly on the distance to the magnon source and can reverse sign at a compensation point. We show that the skyrmion's velocity depends on the direction of the magnon current, with the deflection angle changing sign between perpendicular directions while the compensation point remains unaffected. Our work provides the quantitative foundation for future low-power spintronic devices based on the positional information of altermagnetic skyrmions.",
+      "tldr": "This work shows that in a $d$-wave altermagnet, anisotropic magnetic stiffness produces sublattice-distinct magnons whose imbalanced momentum transfer drives a transverse skyrmion motion with a distance-dependent deflection angle that can reverse sign at a compensation point and depends on the magnon-current direction.",
+      "affiliations": [
+        "Karlsruhe Institute of Technology",
+        "International Quantum Academy",
+        "Beihang University"
+      ],
+      "score": 8.3372,
+      "relevance_percentile": 97.79,
+      "score_components": {
+        "top_k": 0.8517,
+        "cluster": 0.8858,
+        "recent": 0.7108
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.38471",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Atomic Layer Deposited SnO2/ZnO Bilayers for Prolonged Stability of Inverted Perovskite Solar Cells",
+      "authors": [
+        "Fernando Solorio",
+        "Žan Ajdič",
+        "Miha Kikelj",
+        "Janvit Teržan",
+        "Andraž Mavrič",
+        "Matej Huš",
+        "Goran Dražić",
+        "Milan Kovačič",
+        "Blaž Likozar",
+        "Matjaž Valant",
+        "Marko Topič",
+        "Marko Jošt"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c18890",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acsami.6c18890",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c18890",
+      "code_url": null,
+      "abstract": "Abstract Perovskite solar cells (PSCs) offer a promising route toward next-generation photovoltaics, yet their limited operational stability remains a major bottleneck to commercialization. Here, we demonstrate that replacing the conventional SnO2 electron transport layer with atomic layer deposited (ALD) ZnO markedly improves the operational stability of inverted p-i-n PSCs. Although this substitution reduces power conversion efficiency (PCE), employing SnO2/ZnO bilayers preserves high PCE while simultaneously enhancing stability. Based on spatial photoluminescence, density functional theory simulations, and X-ray photoelectron spectroscopy (XPS) depth profiling, the improvement is ascribed to the superior iodide-ion blocking capability of the ZnO layer. The bilayer devices retain at least 80% of their initial PCE for more than twice as long as the reference devices across a wide range of perovskite bandgaps, demonstrating the broad applicability of this approach.",
+      "tldr": "Using an atomic-layer-deposited SnO₂/ZnO bilayer as the electron transport layer in inverted perovskite solar cells preserves high power conversion efficiency while more than doubling operational stability by blocking iodide-ion migration.",
+      "affiliations": [
+        "University of Ljubljana , , Tržaška cesta 25 , ,",
+        "National Institute of Chemistry , Hajdrihova ulica 19 , ,",
+        "University of Nova Gorica , Vipavska 13 , ,",
+        "Association for Technical Culture of Slovenia (ZOTKS) , Zaloška 65 , ,",
+        "Institute for the Protection of Cultural Heritage of Slovenia (ZVKDS) , Poljanska 40 , ,"
+      ],
+      "score": 8.3256,
+      "relevance_percentile": 97.69,
+      "score_components": {
+        "top_k": 0.8353,
+        "cluster": 0.842,
+        "recent": 0.8116
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c18890",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Interphase‐Generating Separators Enable Interface‐Controlled Sodium Metal Growth via Spontaneous Na 2 S/W Formation",
+      "authors": [
+        "Jinyeong Yu",
+        "Seongwoo Jeong",
+        "Seongeun Oh",
+        "Jee Ho Ha",
+        "Jeongmi Joo",
+        "Beomkyu Shin",
+        "Hamin Seo",
+        "Young‐Jun Yu",
+        "Pil Sung Jo",
+        "Se Hun Joo",
+        "Seok Ju Kang"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.71998",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/aenm.71998",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.71998",
+      "code_url": null,
+      "abstract": "ABSTRACT The practical use of sodium metal as an anode is limited by nonuniform Na‐ion transport and unstable interfacial deposition, which promote dendrite formation and premature cell failure. In this study, an interphase‐generating separator is developed to regulate Na deposition through spontaneous chemical conversion at the separator–metal interface. A WS 2 layer is blade cast onto a polypropylene separator and spontaneously converts upon contact with Na metal, forming a Na 2 S/W composite interlayer at the separator‐anode interface. This interphase promotes favorable Na deposition behavior, as supported by theoretical calculations, indicating favorable Na‐surface interactions, facile Na migration, and mechanically robust interfacial phases. Operando optical microscopy shows that the interphase transforms diffusion‐limited dendritic growth into compact, spatially homogeneous Na deposition. The resulting interfacial transport reduces charge‐transfer resistance and enables reversible Na plating/stripping in Na‖Na symmetric cells for over 1000 h at 2 mA cm −2 with an overpotential of ∼20 mV. These benefits extend to practical cells, improving rate capability and cycling stability in Na‖Na 3 V 2 (PO 4 ) 3 full cells and extending seawater battery lifetime from ∼180 h to ∼1000 h. Enabled by a simple, scalable blade‐coating process, this separator‐mediated interphase‐generation strategy offers a practical route toward durable Na‐based energy‐storage systems.",
+      "tldr": "A WS₂-coated polypropylene separator spontaneously forms a Na₂S/W interphase at the Na-metal interface, enabling uniform dendrite-free Na deposition and significantly improved cycling stability in symmetric, full, and seawater batteries.",
+      "affiliations": [
+        "Department of Energy Engineering School of Energy and Chemical Engineering Ulsan National Institute of Science and Technology (UNIST) Ulsan Republic of Korea",
+        "UNIST InnoCORE AI‐Space Solar Initiative Ulsan National Institute of Science and Technology (UNIST) Ulsan Republic of Korea",
+        "Department of Chemical and Biological Engineering Sookmyung Women's University Seoul Republic of Korea",
+        "Department of Physics Chungnam National University Daejeon Republic of Korea",
+        "AX Labs Korea Institute of Machinery and Materials Daejeon Republic of Korea",
+        "Institute of Advanced Materials and Systems Sookmyung Women's University Seoul Republic of Korea"
+      ],
+      "score": 8.3213,
+      "relevance_percentile": 97.59,
+      "score_components": {
+        "top_k": 0.8188,
+        "cluster": 0.8647,
+        "recent": 0.8166
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.71998",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Atomic-Resolution Mapping of Noncollinear Spin Textures by Electron Magnetic Chiral Dichroism: A Simulation Study",
+      "authors": [
+        "Xiao Tan",
+        "Binghui Ge",
+        "Haifeng Du",
+        "Dongsheng Song"
+      ],
+      "journal": "Nano Letters",
+      "source": "Crossref",
+      "doi": "10.1021/acs.nanolett.6c04913",
+      "arxiv_id": null,
+      "published_at": "2026-12-23",
+      "article_url": "https://doi.org/10.1021/acs.nanolett.6c04913",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.6c04913",
+      "code_url": null,
+      "abstract": "Abstract Direct determination of noncollinear spin order at the atomic scale remains challenging because existing magnetic imaging methods generally lack either vector sensitivity, elemental specificity, or atomic resolution. In this theoretical study, we show that atomic-resolution electron magnetic chiral dichroism (EMCD) with three-dimensional (3D) magnetic moment sensitivity provides a local vector probe of noncollinear magnetism. Using the monoaxial helimagnet Cr1/3NbS2, we demonstrate that the orthogonal dichroic signals track the local spin projections and resolve the spin modulation of the chiral helix. The simulations provide a feasible experimental window in specimen thickness and probe convergence semiangle compatible with magnetic-field-free transmission electron microscopy (TEM). Our results establish atomic-resolution vector EMCD as an effective route to probe noncollinear spin textures.",
+      "tldr": "This simulation study shows that atomic-resolution electron magnetic chiral dichroism with three-dimensional magnetic sensitivity can locally resolve vector spin projections and map noncollinear chiral spin textures, as demonstrated for Cr₁/₃NbS₂ under experimentally feasible magnetic-field-free TEM conditions.",
+      "affiliations": [
+        "Anhui University , , ,",
+        "Chinese Academy of Sciences , , ,"
+      ],
+      "score": 8.3206,
+      "relevance_percentile": 97.48,
+      "score_components": {
+        "top_k": 0.8471,
+        "cluster": 0.8685,
+        "recent": 0.7398
+      },
+      "topics": [
+        "Microscopy",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acs.nanolett.6c04913",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Twisted superlattices beyond homobilayers: Classification, energetic and geometric band flattening, and candidate materials",
+      "authors": [
+        "Henrie L. K\\\"uppers, Bernhard Putzer, Mathias S. Scheurer"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.39666",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.39666",
+      "pdf_url": "https://arxiv.org/pdf/2612.39666.pdf",
+      "code_url": null,
+      "abstract": "Engineering flat bands by hybridizing electronic pockets through the stacking and twisting of two-dimensional materials has seen remarkable progress in recent years. Thus far, the main focus has been on small twist angles and stacks of either identical materials or materials with the same symmetries and very similar band structures, most notably twisted multi-layer graphene or twisted transition metal dichalcogenides. Driven by the remarkably large space of possibilities, we here systematically study the opportunities provided by moir\\'e superlattices of two different materials, with in general different band structures, symmetry groups, and lattice constants, also allowing for twist angles of arbitrary size. We start with a general classification of regions in parameter space with an asymptotically crystalline band structure description and show that they all fall into a finite number of classes based on the structure of the underlying continuum model. We distinguish two different mechanisms of band flattening -- energetic and geometric. The latter is universally determined by the geometry of the lattice and the high-symmetry momentum points with active bands. In contrast, the former is less universal as it depends on energetic details and can be reached by tuning a gate voltage or twist angle to \"magic\" values. We demonstrate that the geometric band flattening is reproduced in tight-binding models, even when lattice relaxation is included, and prove that it can be accompanied by non-trivial quantum geometry and topology. Finally, we identify multiple candidate material combinations, using systematic database screenings and large-scale first principles calculations. We hope that our work will set the stage for future experiments exploring the rich physics of these exotic flat-band moir\\'e systems.",
+      "tldr": "This paper systematically classifies moiré superlattices formed from two different 2D materials with arbitrary twist angles and lattice mismatch, distinguishes geometric from energetic band flattening, shows that geometrically flattened bands can retain nontrivial quantum geometry and topology even with lattice relaxation, and identifies candidate material combinations through database screening and first-principles calculations.",
+      "affiliations": [
+        "University of Stuttgart",
+        "Max Planck Institute for Solid State Research"
+      ],
+      "score": 8.3153,
+      "relevance_percentile": 97.38,
+      "score_components": {
+        "top_k": 0.84,
+        "cluster": 0.8731,
+        "recent": 0.748
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.39666",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Self-consistent measurement of nanoscale interaction forces",
+      "authors": [
+        "Omur E. Dagdeviren, Nuray Basaran, Bugrahan Guner"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.39427",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.39427",
+      "pdf_url": "https://arxiv.org/pdf/2612.39427.pdf",
+      "code_url": null,
+      "abstract": "Frequency-modulation atomic force microscopy aims to measure forces with piconewton resolution, but the formulas that convert frequency shifts into forces are approximate. Used as correctors in an iteration closed by a virtual microscope, the Sader-Jarvis, hybrid, and matrix inversions converge to one force that reproduces the data to the noise level. Across emulated published work, experiments, and models, self-consistency improves by orders of magnitude, advancing quantitative force measurements from chemistry to condensed matter physics.",
+      "tldr": "By iteratively correcting approximate frequency-shift-to-force conversions with a virtual microscope, the paper achieves a single self-consistent nanoscale force reconstruction that matches data to the noise level and improves quantitative FM-AFM force measurements by orders of magnitude.",
+      "affiliations": [],
+      "score": 8.3152,
+      "relevance_percentile": 97.28,
+      "score_components": {
+        "top_k": 0.8251,
+        "cluster": 0.8609,
+        "recent": 0.8034
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.39427",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Dual‐Interface Stabilization by Molecular‐Clamp Crosslinker Empowering Poly‐DOL Electrolyte for High‐Voltage Quasi‐Solid‐State Lithium Metal Batteries",
+      "authors": [
+        "Yipo Peng",
+        "Xuanyi Zhou",
+        "Yongle Zhu",
+        "Shuhao Zou",
+        "Conghui Zhang",
+        "Kai Wang",
+        "Sizheng Cheng",
+        "Jujun Yuan",
+        "Zhen Yang",
+        "Renzong Hu",
+        "Min Zhu",
+        "Jun Liu"
+      ],
+      "journal": "Advanced Energy Materials",
+      "source": "Crossref",
+      "doi": "10.1002/aenm.72010",
+      "arxiv_id": null,
+      "published_at": "2026-12-22",
+      "article_url": "https://doi.org/10.1002/aenm.72010",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/aenm.72010",
+      "code_url": null,
+      "abstract": "ABSTRACT In situ polymerized poly(1,3‐dioxolane) (PDOL)‐based electrolytes have attracted considerable attention for quasi‐solid‐state lithium metal batteries due to their enhanced ionic conductivity and excellent interfacial contact. However, the practical application of this electrolyte is limited by interfacial reactivity, lithium dendrite growth, and stability. To address these issues, this work proposes a novel in situ polymerized ester‐based crosslinked polyether electrolyte (DGEDC‐PDOL). The addition of cross‐linking agent makes the linear chain‐like PDOL into a 3D network electrolyte, and its unique clamp‐like ester functional group modulates the local ionic coordination and association environment, favoring a higher Li + transference number and more uniform lithium deposition to form a stable SEI. At the same time, DGEDC‐PDOL also shows excellent performance at high voltage, achieving compatibility with a variety of high‐voltage cathode materials. This dual‐interface regulation strategy enables long‐term stable Li + plating/stripping for over 2000 h, and the Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cell utilizing DGEDC‐PDOL achieves 92% capacity retention after 300 cycles at 0.5 C and 81% after 600 cycles at 1 C at cut‐off voltage of 4.5 V. Stable cycling with LCO at elevated voltages is also demonstrated. This work provides a new strategy for designing electrolytes that can operate stably at high voltages over long‐term cycling.",
+      "tldr": "A molecular-clamp crosslinked ester-based PDOL electrolyte forms a 3D network that stabilizes both lithium and high-voltage cathode interfaces, enabling long-term Li plating/stripping and high-voltage quasi-solid-state lithium metal batteries with improved cycling stability.",
+      "affiliations": [
+        "Guangdong Provincial Key Laboratory of Advanced Energy Storage Mater. School of Materials Science and Engineering South China University of Technology Guangzhou China",
+        "Jiangxi Education Department Key Laboratory of Solid‐State Energy Conversion and Storage School of Intelligent Manufacturing and Future Energy Gannan Normal University Ganzhou Jiangxi China"
+      ],
+      "score": 8.309,
+      "relevance_percentile": 97.18,
+      "score_components": {
+        "top_k": 0.8232,
+        "cluster": 0.8527,
+        "recent": 0.8174
+      },
+      "topics": [
+        "Battery",
+        "Materials"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/aenm.72010",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+      "authors": [
+        "Jack Yang"
+      ],
+      "journal": "arXiv",
+      "source": "arXiv",
+      "doi": null,
+      "arxiv_id": "2612.38193",
+      "published_at": null,
+      "article_url": "https://arxiv.org/abs/2612.38193",
+      "pdf_url": "https://arxiv.org/pdf/2612.38193.pdf",
+      "code_url": null,
+      "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+      "tldr": "This paper introduces a curated *ab initio* molecular dynamics database of water–oxide interfaces spanning diverse oxide chemistries, acidic/neutral/alkaline environments, and GGA/meta-GGA functionals, and combines it with unsupervised machine learning to reveal how surface chemistry, pH, and density functional choice jointly govern interfacial water structure.",
+      "affiliations": [
+        "University of New South Wales"
+      ],
+      "score": 8.3026,
+      "relevance_percentile": 97.08,
+      "score_components": {
+        "top_k": 0.8334,
+        "cluster": 0.8461,
+        "recent": 0.7986
+      },
+      "topics": [
+        "Electrochemistry",
+        "Semiconductors",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-25",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "arxiv:2612.38193",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "seen_dates": [
+        "2026-12-25"
+      ],
+      "recommendations_by_date": {
+        "2026-12-25": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
     {
       "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
       "authors": [
