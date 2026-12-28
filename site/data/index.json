@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-27T00:00:14.250906+00:00",
-  "paper_count": 2507,
+  "generated_at": "2026-12-28T00:00:14.764041+00:00",
+  "paper_count": 2537,
   "days": [
+    {
+      "date": "2026-12-28",
+      "count": 30,
+      "followed_status": {
+        "total": 25,
+        "checked": 25,
+        "new_matches": 0,
+        "shown": 0
+      }
+    },
     {
       "date": "2026-12-27",
       "count": 30,
@@ -422,6 +432,1714 @@
     "Spectroscopy"
   ],
   "papers": [
+    {
+      "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+      "authors": [
+        "Zihao Xu",
+        "Zhaohui Li",
+        "Haoyang Wang",
+        "Yu Chen",
+        "Bin He",
+        "Mingjin Cui",
+        "Chunmei Zhang",
+        "Shuijian He",
+        "Hao Wu"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75979",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1002/adma.75979",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75979",
+      "code_url": null,
+      "abstract": "ABSTRACT Confinement engineering offers powerful control over species migration, electronic states, and reaction microenvironments, yet its contributions are often conflated with size, surface, and interfacial effects. Existing reviews often focus on specific architectures or applications, leaving cross‐system relationships among confined species, governing processes, and performance unclear. This Review establishes a mechanism‐oriented framework connecting confined species, restricting boundaries, affected degrees of freedom, mechanistic evidence, and transport penalties. Geometric confinement, electronic‐structure regulation, and microenvironment modulation are examined as coupled but distinguishable processes, while 0D–3D architectures are classified by locally accessible space and host‐network topology. Across thermocatalysis, photocatalysis, and electrocatalysis, the framework compares active‐site stability, reaction‐pathway control, and transport requirements; in supercapacitors and batteries, it connects charge‐carrier chemistry with ion solvation, reversible phase evolution, and interfacial stability. A photocatalytic confinement‐gain spectrum, a Na‐storage‐state map, and evidence matrices distinguish experimentally established effects from theoretical interpretations and alternative explanations. Rather than advocating stronger confinement, this Review identifies species–boundary matching and the balance between stabilization and transport as central design principles. Challenges in operando validation, quantitative attribution, scalable synthesis, and device‐level translation are highlighted, providing transferable guidance for energy‐conversion and storage materials.",
+      "tldr": "This review presents a mechanism-oriented framework that distinguishes geometric, electronic, and microenvironment confinement effects across energy-conversion and storage systems, highlighting species–boundary matching and the balance between stabilization and transport as key design principles.",
+      "affiliations": [
+        "Co‐Innovation Center of Efficient Processing and Utilization of Forest Resources International Innovation Center For Forest Chemicals and Materials College of Materials Science and Engineering Nanjing Forestry University Nanjing China",
+        "Department of New Energy and Materials Huzhou Normal University Huzhou China",
+        "Institute of Energy Materials Science University of Shanghai for Science and Technology Shanghai China",
+        "Institute of Materials Science and Devices School of Materials Science and Engineering Suzhou University of Science and Technology Suzhou China",
+        "National Laboratory of Solid State Microstructures College of Engineering and Applied Sciences Nanjing University Nanjing China"
+      ],
+      "score": 8.4811,
+      "relevance_percentile": 100.0,
+      "score_components": {
+        "top_k": 0.8339,
+        "cluster": 0.8847,
+        "recent": 0.8288
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.75979",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
+      "authors": [
+        "Jiaqi Yu",
+        "Junxiang Chen",
+        "Junheng Huang",
+        "Mengyao Tu",
+        "Ao Chen",
+        "Ziting Chen",
+        "Mujtaba Aminu Muhammad",
+        "Ahmed Abdel‐Aziz",
+        "Xiang Hu",
+        "Hongbing Zhan",
+        "Zhenhai Wen"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76254",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.76254",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76254",
+      "code_url": null,
+      "abstract": "ABSTRACT Aqueous sodium‐ion hybrid capacitors (SIHCs) offer a promising route toward safe, sustainable, and resource‐abundant energy storage beyond lithium‐ion batteries, yet their development is constrained by the difficulty of reconciling cathode redox activity, ion‐transport kinetics, and structural stability. Here, we introduce configurational entropy as a design parameter to regulate local coordination chemistry in high‐entropy Prussian blue analogues (HE‐PBAs), enabling simultaneous framework stabilization and redox activation. Operando spectroscopy and machine‐learning‐assisted atomistic simulations reveal chemically differentiated metal coordination environments that couple multi‐metal redox processes with lattice‐strain regulation. The redox‐active Mn, Fe, Co, and Cu centers provide complementary charge‐compensation pathways, while Ni‐containing coordination environments contribute to accommodating local distortions. The coordination and electronic interactions facilitate Na + transport kinetics while suppressing structural deformation, yielding a quasi‐zero‐strain reaction with only 1.71% unit‐cell volume variation during cycling. Leveraging entropy‐regulated coordination–structure coupling, the resulting aqueous SIHCs achieves high‐energy/power density of 113.2 Wh kg −1 /20640 W kg −1 and ultralong cycling life over 30 000 cycles. A quasi‐solid‐state flexible pouch cell further retains 92.2% of its initial energy density under bending, demonstrating mechanical resilience. This work uncovers configurational entropy as a chemical variable for programming coordination chemistry and structure–reactivity coupling in multicomponent open‐framework electrodes for next‐generation sodium‐based energy storage.",
+      "tldr": "Configurational entropy is used to tune local coordination chemistry in high-entropy Prussian blue analogue cathodes, coupling multimetals’ redox activity with strain-suppressing framework stabilization to enable aqueous sodium-ion hybrid capacitors with ultralong cycling life (>30,000 cycles) and high energy/power density.",
+      "affiliations": [
+        "College of Materials Science and Engineering Fuzhou University Fuzhou China",
+        "State Key Laboratory of Structural Chemistry and Fujian Provincial Key Laboratory of Materials and Techniques toward Hydrogen Energy Fujian Institute of Research on the Structure of Matter Chinese Academy of Sciences Fuzhou Fujian China"
+      ],
+      "score": 8.4793,
+      "relevance_percentile": 96.88,
+      "score_components": {
+        "top_k": 0.8376,
+        "cluster": 0.8788,
+        "recent": 0.8275
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Spectroscopy",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76254",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "authors": [
+        "Qin Wang",
+        "Weibo Hua",
+        "Xinyue Zhai",
+        "Huajiang Wei",
+        "Jingyi Li",
+        "Wenzeng Tian",
+        "Wen Wen",
+        "Xibang Chen",
+        "Leidang Zhou",
+        "Xiao Ouyang",
+        "Xiaojing Song",
+        "Dezhong Liu",
+        "Gang Zhu",
+        "Jingyi Qiu",
+        "Xiaodong Guo",
+        "Xiaoping Ouyang"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20046",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c20046",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c20046/69635784/jacs.6c20046.pdf",
+      "code_url": null,
+      "abstract": "Abstract Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium–metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg–1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.",
+      "tldr": "O2-type oxygen stacking in LiCoO₂ delays spinel reconstruction and oxygen release during heating, giving significantly higher thermal stability and thermal-runaway onset temperatures than O3-type LiCoO₂ while retaining good electrochemical performance.",
+      "affiliations": [
+        "Xi’an Jiaotong University , , ,",
+        "Sichuan University , , ,",
+        "Wuhan Institute of Marine Electric Propulsion , ,",
+        "Chinese Academy of Sciences , , ,",
+        "Chemical Defense Institute , ,",
+        "Beijing Normal University , , ,",
+        "Northwest Institute of Nuclear Technology , , ,"
+      ],
+      "score": 8.4096,
+      "relevance_percentile": 93.75,
+      "score_components": {
+        "top_k": 0.8381,
+        "cluster": 0.8496,
+        "recent": 0.8351
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c20046",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+      "authors": [
+        "Shuyang Li",
+        "Yufan Chen",
+        "Nanyu Chen",
+        "Jiafeng Ruan",
+        "Fang Fang",
+        "Dalin Sun",
+        "Yun Song"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.202508165",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.202508165",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.202508165",
+      "code_url": null,
+      "abstract": "ABSTRACT The hydrogen element is ubiquitous in lithium batteries, most commonly appearing as a proton or as hydrogen gas, a harmful by‐product generated during charge‐discharge cycles. Another form of hydrogen, H − , typically exists in metal hydrides. The potential applications of metal hydrides in lithium batteries are far greater than could have been previously envisaged, yet this fact has been overlooked for a long time. More recently, an all‐solid‐state battery system provides a renaissance to hydrides for the simple process and excellent compatibility between hydride electrolyte and Li metal. Meanwhile, the potential of hydrides in prelithiation and solid electrolyte interphases (SEI) has been continuously revealed, showing the versatility of hydrides in battery chemistry. Herein, we provide a systematic overview of hydrides in electrolyte, SEI, prelithiation, and anode, with a special focus on what researchers have done, are doing, and could do to ensure the bright future of hydride‐based batteries.",
+      "tldr": "This perspective reviews the overlooked but rapidly reviving role of metal hydrides in lithium batteries—especially as solid-state electrolytes and in SEI formation, prelithiation, and anodes—while highlighting recent advances, challenges, and future opportunities.",
+      "affiliations": [
+        "College of Smart Materials and Future Energy Fudan University Shanghai People's Republic of China"
+      ],
+      "score": 8.4027,
+      "relevance_percentile": 90.62,
+      "score_components": {
+        "top_k": 0.8313,
+        "cluster": 0.8623,
+        "recent": 0.8298
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.202508165",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Coordination-engineered Non-bonding States for Stable Lattice Oxygen Oxidation in Water Electrolysis",
+      "authors": [
+        "Pengcheng Zhao",
+        "Kaixin Li",
+        "Ying Li",
+        "Yuxuan Wu",
+        "Jichun Jiang",
+        "Meihui Ren",
+        "Liu Yang",
+        "Zhongwei Chen"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c19176",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c19176",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c19176/69635181/jacs.6c19176.pdf",
+      "code_url": null,
+      "abstract": "Abstract The lattice oxygen oxidation mechanism (LOM) can circumvent the activity ceiling imposed by the conventional adsorbate evolution mechanism in oxygen evolution reaction (OER), yet this advantage is compromised by the structural degradation inherent to lattice oxygen participation. Herein, we resolve this activity–stability conundrum by incorporating square-pyramidal (sq-py) Fe sites into the octahedral (Oh) Ni oxyhydroxide matrix through coordination engineering. The ensuing symmetry reduction lifts the d-orbital degeneracy, stabilizes the dz2 orbital and weakens its overlap with the oxygen ligands, thereby localizing bridging O lone-pairs into nonbonding oxygen (ONB) states near the Fermi level. These states permit electron withdrawal during OER while maintaining M–O bond order, thus ensuring LOM stability. The proposed mechanism is corroborated by in situ spectroscopy/mass spectrometry and theory calculations, which collectively reveal enhanced Ni–O covalency that facilitates O–O coupling with a reduced barrier. When implemented as the anode in an anion exchange membrane water electrolyzer, it delivers 1 A cm–2 at 1.8 V and maintains stable operation for over 590 h under sequential current densities of 0.5 and 1.0 A cm–2. This work establishes a novel design rationale for reconciling the LOM activity–stability trade-off, advancing durable electrocatalysts toward sustainable hydrogen production.",
+      "tldr": "By incorporating square-pyramidal Fe sites into octahedral Ni oxyhydroxide, coordination engineering creates nonbonding oxygen states near the Fermi level that enable lattice oxygen oxidation with preserved M–O bonds, yielding durable and active OER catalysts that sustain 1 A cm⁻² at 1.8 V for over 590 h in an anion exchange membrane electrolyzer.",
+      "affiliations": [
+        "Dalian Institute of Chemical Physics, Chinese Academy of Sciences , , ,",
+        "Harbin Institute of Technology , , , ,"
+      ],
+      "score": 8.3899,
+      "relevance_percentile": 87.5,
+      "score_components": {
+        "top_k": 0.8319,
+        "cluster": 0.8553,
+        "recent": 0.8322
+      },
+      "topics": [
+        "Battery",
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c19176",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+      "authors": [
+        "Jian-Wen Zhao",
+        "Jia-Lan Chen",
+        "Jinze Zhu",
+        "Xue-Chun Jiang",
+        "Wei-Xue Li",
+        "Jin-Xun Liu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c17511",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c17511",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c17511/69635152/jacs.6c17511.pdf",
+      "code_url": null,
+      "abstract": "Abstract Electrode potential is conventionally understood to control electrocatalysis by modulating reaction energetics on a predefined active structure. For fluxional catalysts, however, whether applied bias also selects the catalyst states populated under operating conditions remains unresolved, limiting rational catalyst design. Here, we use a multiscale theoretical framework to uncover this mode of potential control for electrochemical nitrogen reduction on MoS2-supported Co8 clusters. Cathodic polarization stabilizes NHx-rich states and redistributes the cluster ensemble among configurations with distinct adsorbate compositions, geometries, metal–support coordination environments, and electronic structures. This potential-driven change in catalytic identity reshapes reaction barriers and kinetically controlling steps to an extent comparable to the direct electrochemical effect on a fixed structure. An increasing cathodic bias therefore has a competitive influence: it accelerates proton–electron transfer while progressively selecting NHx-rich states that impede productive N2 activation and favor hydrogen evolution. Their interplay produces a nonmonotonic response across the sampled potentials, with an intermediate potential selecting an ensemble that optimally balances statistical accessibility, intrinsic activity, and selectivity. Analogous potential-dependent ensemble redistribution in Fe8/MoS2 and Co8/C3N4 suggests that catalytic identity selection extends beyond a single metal–support combination. These results establish the electrode potential as both a reaction driving force and a selector of catalytic identity, shifting electrocatalyst design from optimizing a prescribed active structure toward controlling the distribution of states accessible under operating conditions.",
+      "tldr": "For fluxional MoS₂-supported Co₈ cluster electrocatalysts, electrode potential not only drives the reaction but also selects the populated catalyst ensemble—cathodic bias enriches NHₓ-rich states that hinder N₂ activation and promote hydrogen evolution—so an intermediate potential optimally balances activity and selectivity, shifting catalyst design toward controlling accessible state distributions.",
+      "affiliations": [
+        "University of Science and Technology of China , , , ,",
+        "University of Science and Technology of China , , ,"
+      ],
+      "score": 8.3402,
+      "relevance_percentile": 84.38,
+      "score_components": {
+        "top_k": 0.8294,
+        "cluster": 0.8476,
+        "recent": 0.8253
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c17511",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing",
+      "authors": [
+        "Runhua Li",
+        "Zhihuang Ruan",
+        "Wencong Zhang",
+        "Jianbo Wu"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.75932",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.75932",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.75932",
+      "code_url": null,
+      "abstract": "ABSTRACT Alkaline water electrolysis enables green hydrogen production using earth‐abundant catalysts. Self‐supported catalytic electrodes (SSCEs), which integrate active species with conductive porous scaffolds, provide a platform for coordinating catalyst chemistry, electrode transport, and mechanical integrity. However, the development of SSCEs remains limited by a persistent mismatch between laboratory performance and industrial requirements. This review presents a multiscale framework for the rational design of SSCEs. We first summarize alkaline hydrogen evolution reaction (HER) and oxygen evolution reaction (OER) mechanisms, and examine the origins of the lab‐to‐industry gap. Cross‐scale metrics and descriptors related to activity, stability, transport, and scalability are then discussed to reinterpret electrocatalyst evaluation for integrated electrode systems. On this basis, recent advances are subsequently organized across nanoscale regulation of active sites, microscale engineering of electrode structures, and macroscale development of manufacturable fabrication routes. Finally, this review identifies the methodological and technological advances needed to move SSCE research from isolated performance optimization toward integrated, large‐area electrode platforms for industrial alkaline water electrolysis.",
+      "tldr": "This review presents a multiscale framework for rationally designing self-supported catalytic electrodes that bridges laboratory performance and industrial requirements in alkaline water electrolysis, spanning active-site regulation, electrode structure engineering, and scalable manufacturing.",
+      "affiliations": [
+        "Center of Hydrogen Science &amp; State Key Laboratory of Metal Matrix Composites School of Materials Science and Engineering Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "Future Material Innovation Center Zhangjiang Institute for Advanced Study Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "Department of Electrical Engineering Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "Global Institute of Future Technology Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "Materials Genome Initiative Center Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "School of Frontier Energy Shanghai Jiao Tong University Shanghai People's Republic of China",
+        "Shanghai Jiao Tong University Baotou Institute of Material Research Baotou People's Republic of China"
+      ],
+      "score": 8.2616,
+      "relevance_percentile": 81.25,
+      "score_components": {
+        "top_k": 0.8195,
+        "cluster": 0.8436,
+        "recent": 0.8166
+      },
+      "topics": [
+        "Battery",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.75932",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Plasmon-Assisted Whispering-Gallery Radiation Relocates and Brightens Indirect Emission in Multilayer WS2 Microdisks",
+      "authors": [
+        "Hae-Seok Jeong",
+        "Soon-Jae Lee",
+        "Jong Sung. Moon",
+        "Seung-Woon Cho",
+        "Yumin Sim",
+        "Jae-Pil So",
+        "Young-Ho Ko",
+        "Q-Han Park"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c01718",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c01718",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c01718",
+      "code_url": null,
+      "abstract": "Abstract Multilayer transition-metal dichalcogenides emit weakly because their indirect band gap makes radiative recombination phonon-assisted and inefficient. We show that this dim emission can be spatially relocated and brightened in WS2 microdisks on an Al2O3-spaced gold substrate. The disk on gold emits its indirect photoluminescence not from the pumped center but as a bright ring at the rim, indicating guided emission generated inside the disk and released at its boundary. A metal-coupled, TE-parent whispering-gallery mode acquires an out-of-plane plasmonic near-field component that enables plasmon-assisted rim outcoupling of the guided emission. The peak indirect photoluminescence is enhanced up to 34.6-fold relative to a flake on SiO2. The emitter stays bright under center pumping, its integrated emission scales linearly with pump power, and the resonance peak blue-shifts at nearly constant linewidth. Relocating guided indirect emission into rim-coupled far-field light is a general route to active metal-backed van der Waals nanophotonics.",
+      "tldr": "Placing multilayer WS₂ microdisks on an Al₂O₃-spaced gold substrate enables plasmon-assisted whispering-gallery-mode outcoupling that relocates weak indirect emission from the pumped center to a bright rim ring and enhances peak photoluminescence up to 34.6-fold versus SiO₂.",
+      "affiliations": [
+        "Korea University , , ,",
+        "Sejong University , , ,",
+        "Quantum Technology Research Division, Electronics and Telecommunications Research Institute (ETRI) , ,",
+        "Soongsil University , , ,"
+      ],
+      "score": 8.246,
+      "relevance_percentile": 78.12,
+      "score_components": {
+        "top_k": 0.8311,
+        "cluster": 0.8567,
+        "recent": 0.7601
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c01718",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Dual-Polymer Coordination Modulated Fe/C Anode for Balancing Active-Site Accessibility and Structural Integrity toward Long-Lifespan Iron-Air Batteries",
+      "authors": [
+        "Zirui Zhao",
+        "Zunhao Fan",
+        "Xin Yu",
+        "Shirui Xu",
+        "Fang Lian"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c22448",
+      "arxiv_id": null,
+      "published_at": "2026-12-28",
+      "article_url": "https://doi.org/10.1021/acsami.6c22448",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c22448",
+      "code_url": null,
+      "abstract": "Abstract Iron-air batteries (IABs) are an ideal candidate for long-duration stationary energy storage with the advantage of low cost, environmental friendliness, and high theoretical capacity. However, the progressive particle aggregation, interfacial passivation, and sluggish redox kinetics of iron anodes lead to a low practical capacity and short cycle life within one reaction chamber. In this work, we report a dual-polymer coordination strategy to engineer the Fe/C interface from the molecular level. Herein, we report a dual-polymer precursor strategy to regulate the Fe/C interface through the complementary chemical characteristics of poly(acrylic acid) (PAA) and polyvinylpyrrolidone (PVP). The carboxylate groups of PAA and carbonyl groups of PVP may interact with Fe species, influencing their coordination environments and subsequent structural evolution during pyrolysis. PAA may contribute to the formation of a defective carbon matrix, whereas PVP-derived carbon may provide structural confinement for Fe-containing particles. The coexistence of these two polymers results in a favorable combination of Fe accessibility, carbon confinement, and structural stability, accompanied by a porous carbon framework and relatively small Fe particle size. Consequently, the optimized Fe/C-PAA/PVP anode delivers a discharge capacity of approximately 577 mAh g−1Fe at a charge cutoff capacity of 1000 mAh g−1Fe and exhibits excellent long-term cycling stability, retaining approximately 82% of its capacity after 500 cycles at a charge cutoff capacity of 200 mAh g−1Fe. This work highlights dual-polymer precursor engineering as a promising strategy for regulating metal-carbon interfaces and balancing active-site accessibility with structural stability in iron-based electrodes.",
+      "tldr": "A dual-polymer coordination strategy using PAA and PVP tunes the Fe/C interface to balance Fe active-site accessibility with carbon structural confinement, enabling an Fe/C anode with high capacity and long cycling stability for iron-air batteries.",
+      "affiliations": [
+        "University of Science and Technology Beijing , , ,"
+      ],
+      "score": 8.1579,
+      "relevance_percentile": 75.0,
+      "score_components": {
+        "top_k": 0.8063,
+        "cluster": 0.8376,
+        "recent": 0.8069
+      },
+      "topics": [
+        "Battery",
+        "Electrochemistry",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c22448",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation",
+      "authors": [
+        "Yaohui Zhao",
+        "Yanan Li",
+        "Huihui Song",
+        "Anyu Feng",
+        "Yixuan Li",
+        "Junhao Lu",
+        "Ruiyun Guo",
+        "Mingshang Jin"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c19084",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c19084",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c19084/69635558/jacs.6c19084.pdf",
+      "code_url": null,
+      "abstract": "Abstract Pt-based intermetallics such as PtCo are among the most promising fuel-cell catalysts, yet the development of effective strategies to enhance their performance remains a critical challenge. Here, we introduce an internal interface engineering strategy by embedding a MoC heterocore into PtCo intermetallic (i-PtCo) nanoparticles, thereby creating internal phase interfaces that serve as electron reservoirs. This architecture significantly modifies the surface electronic structure of i-PtCo, thereby enhancing catalytic activity while simultaneously establishing a dynamic interfacial confinement that suppresses Co leaching under anodic polarization. As a result, the i-PtCo/MoC catalysts achieve an extraordinary mass activity of 15.42 A mgPt–1 toward the methanol oxidation reaction (MOR), surpassing commercial Pt/C and pristine i-PtCo by factors of 19.77 and 4.79, respectively. More importantly, the i-PtCo/MoC catalysts exhibits negligible degradation over 200 h of continuous operation, which is a durability unprecedented for Pt-based MOR catalysis. In situ FTIR and DFT collectively reveal that MoC-induced interfacial electron transfer reconfigures the adsorption energetics of key intermediates and switches the reaction pathway from the conventional CO-mediated route to a CO-poisoning-free direct dehydrogenation mechanism. This work highlights internal interface engineering as an effective strategy to develop Pt-based intermetallic catalysts with enhanced durability beyond that of conventional noble-metal systems.",
+      "tldr": "Embedding MoC heterocores into PtCo intermetallic nanoparticles creates internal interfaces that modulate surface electronics and suppress Co leaching, yielding a 15.42 A mgPt–1 methanol oxidation mass activity with 200 h stability by shifting the reaction from a CO-poisoning pathway to direct dehydrogenation.",
+      "affiliations": [
+        "Xi’an Jiaotong University , , , ,",
+        "Xi’an University of Science and Technology , , , ,"
+      ],
+      "score": 7.9881,
+      "relevance_percentile": 71.88,
+      "score_components": {
+        "top_k": 0.7898,
+        "cluster": 0.8166,
+        "recent": 0.7947
+      },
+      "topics": [
+        "Other"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c19084",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies",
+      "authors": [
+        "Wanhui Li",
+        "Shaolin Du",
+        "Shiyue Sun",
+        "Ji-Kun Li",
+        "Hao-Han Lv",
+        "Guankui Long",
+        "Shuaishuai Ding",
+        "Xiao-Ye Wang"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c21133",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c21133",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c21133/69635576/jacs.6c21133.pdf",
+      "code_url": null,
+      "abstract": "Abstract The chirality-induced spin selectivity (CISS) effect has attracted increasing attention for its unique ability to generate spin-polarized currents without magnetic components, with promising applications in spintronics, optoelectronics, and electrocatalysis. Although a wide range of chiral materials have been demonstrated to exhibit the CISS effect, most reported systems are based on amorphous films, self-assembled monolayers, or supramolecular assemblies, where structural disorder and aggregative traps compromise reliable evaluation of the CISS effect and obscure the structure–property relationship. Here, we overcome these limitations by constructing high-quality single crystals of a chiral organic semiconductor that feature a BN-embedded double helicene backbone and ordered molecular packing. Using magnetic conductive atomic force microscopy, we show that the single-crystal semiconductor platform yields significantly improved current uniformity and measurement reproducibility compared to spin-coated thin films. Taking advantage of this enhanced reliability, we systematically investigated spin-selective transport in single crystals with thicknesses ranging from 18 to 330 nm. The spin polarization initially increases rapidly with the crystal thickness, reaches a broad maximum, and remains pronounced over transport distances of up to 330 nm. This thickness-dependent behavior provides direct evidence for the accumulation of spin polarization along the charge transport pathway, thereby distinguishing intrinsic bulk spin polarization from interfacial contributions. Our results thus establish chiral organic semiconductor single crystals as a robust platform for investigating the CISS effect and unveiling clear structure–property correlations.",
+      "tldr": "High-quality single crystals of a chiral organic semiconductor enable reliable, reproducible CISS measurements and reveal thickness-dependent spin polarization up to 330 nm, distinguishing intrinsic bulk spin polarization from interfacial effects.",
+      "affiliations": [
+        "Nankai University , , ,",
+        "Tianjin University , , ,",
+        "National Institute for Advanced Materials, Nankai University , , ,"
+      ],
+      "score": 7.9796,
+      "relevance_percentile": 68.75,
+      "score_components": {
+        "top_k": 0.8102,
+        "cluster": 0.8177,
+        "recent": 0.7378
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c21133",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Spatially Resolved Spin Excitation of an Adsorbed Spin Crossover Complex",
+      "authors": [
+        "Behzad Mortezapour",
+        "Lydia Adam",
+        "Eike Frederik Kuhlemann",
+        "Alexander Weismann",
+        "Luca M. Carrella",
+        "Cyrille Barreteau",
+        "Felix Tuczek",
+        "Richard Berndt"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c17320",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsnano.6c17320",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c17320/69635440/acsnano.6c17320.pdf",
+      "code_url": null,
+      "abstract": "Abstract The spin crossover complex Fe(II)-hydrotris(3-methylpyrazolyl)borate adsorbed on Ag(111) and Cu(111) surfaces was investigated with low-temperature scanning tunneling microscopy and density functional theory calculations. The complex assumes a high-spin (HS) state in ordered arrays on the substrate. It adsorbs with the B–Fe–B axis parallel to the surface with two in-plane and four out-of-plane pyrazoles and may be reversibly converted to a low-spin (LS) state by the tunneling current. A spin-flip excitation of the HS state is resolved at an energy of 1.5 meV, and its excitation probability varies on a submolecular scale. It is most efficient when the STM tip is placed above in-plane pyrazole subunits even though the out-of-plane pyrazoles are much closer to the STM tip and also contribute more to the tunneling current. Using density functional theory modeling, the effect is interpreted in terms of the spin-dependent occupations of the Fe d levels and their hybridizations with the three-dimensional ligand array. This results in the elastic and inelastic tunneling channels being spatially separated. The results indicate that it may be feasible to spatially separate spin state writing and reading processes within a single molecule by suitable ligand and orbital design.",
+      "tldr": "Low-temperature STM and DFT reveal that an adsorbed Fe(II) spin-crossover complex is high-spin, can be reversibly switched, and exhibits a 1.5 meV spin-flip excitation whose probability is spatially resolved and highest over in-plane pyrazoles, suggesting that spin-state writing and reading can be spatially separated within a single molecule.",
+      "affiliations": [
+        "Christian-Albrechts-Universität zu Kiel , , ,",
+        "Christian-Albrechts-Universität , , ,",
+        "Johannes-Gutenberg-Universität Mainz , , ,",
+        "Université Paris-Saclay, CEA, CNRS, SPEC , ,"
+      ],
+      "score": 7.9759,
+      "relevance_percentile": 65.62,
+      "score_components": {
+        "top_k": 0.8013,
+        "cluster": 0.8223,
+        "recent": 0.7513
+      },
+      "topics": [
+        "Microscopy",
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c17320",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+      "authors": [
+        "Tannu Kaushik",
+        "Santanu Ghorai",
+        "Abhinandan Saha",
+        "Priya Bhandari",
+        "Niteen Kadam",
+        "Aryan Gupta",
+        "Arnab Dutta"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c17087",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c17087",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c17087/69635149/jacs.6c17087.pdf",
+      "code_url": null,
+      "abstract": "Abstract Photocatalytic nitroarene reduction involves a multielectron, multiproton reaction network in which the respective contributions of electron transfer (ET) and proton-dependent chemistry to reaction kinetics and chemoselectivity remain challenging to distinguish. Here, we investigate nitrogen-doped graphitic carbon quantum dots (g-NCDs) as metal-free photocatalysts for the selective reduction of nitroarenes under simulated solar irradiation. Femtosecond transient absorption spectroscopy (fs-TAS) reveals a nitrobenzene-dependent subpicosecond excited-state process consistent with photoinduced electron transfer, while complementary irradiation-dependent UV–vis and EPR measurements support the formation of nitrobenzene-derived radical species. Hammett analysis reveals the sensitivity of the observed reaction kinetics to the substrate’s electronic properties, whereas near-unity apparent kinetic isotope effects indicate limited isotope sensitivity under the conditions investigated. Systematic modulation of acetic acid concentration, combined with time-dependent 1H NMR analysis, demonstrates a pronounced influence of the reaction environment on intermediate conversion and product selectivity. Under optimized conditions, g-NCDs afford approximately 95% nitrobenzene conversion and 92% aniline yield within 1 h, with broad functional-group compatibility. These findings establish functional differentiation between the observed kinetic and selectivity responses, highlighting the distinct contributions of electron-transfer-related processes and proton-dependent reaction chemistry to photocatalytic performance. This mechanistic framework provides opportunities to rationally modulate reaction kinetics and product selectivity through complementary control of charge-transfer processes and the proton environment, while accommodating the potential involvement of concerted PCET in individual elementary transformations.",
+      "tldr": "This study uses nitrogen-doped graphitic carbon quantum dots as metal-free photocatalysts for nitroarene reduction and shows that electron-transfer-related processes and proton-dependent chemistry are functionally decoupled, enabling separate control of reaction kinetics and product selectivity while achieving ~95% nitrobenzene conversion and 92% aniline yield within 1 h.",
+      "affiliations": [
+        "Indian Institute of Technology Bombay , , Powai, ,"
+      ],
+      "score": 7.9448,
+      "relevance_percentile": 62.5,
+      "score_components": {
+        "top_k": 0.7903,
+        "cluster": 0.8056,
+        "recent": 0.7883
+      },
+      "topics": [
+        "Spectroscopy",
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c17087",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Magnetic Chiral Light",
+      "authors": [
+        "Zaid Haddadin",
+        "Lukas Novotny",
+        "Lisa V. Poulikakos"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.5c02167",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsphotonics.5c02167",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.5c02167",
+      "code_url": null,
+      "abstract": "Abstract We present a result derived from the optical chirality continuity equation that shows the existence of a source term describing optical chirality generation through the interactions of the magnetic induction field with a source current, without contributions from the electric field. This framework is validated through single silicon nanospheres and a metasurface-based methodology. Using a lossless, all-dielectric nanoparticle array, we engineer an in-plane circulating electric field that generates out-of-plane optical magnetism. This array exhibits a far-field circular dichroism of 0.47 and a high-quality factor on the order of 103. The presented findings demonstrate the feasibility of inducing chiral optical responses from a magnetic source. This work establishes a paradigm for structured photonic media, offering insights into nanophotonic devices that exploit optical magnetism for chiral light–matter interactions.",
+      "tldr": "The paper shows that optical chirality can be generated by magnetic induction–source-current interactions without electric-field contributions, and demonstrates this using an all-dielectric silicon nanoparticle metasurface with far-field circular dichroism of 0.47 and a quality factor of ~10³.",
+      "affiliations": [
+        "UC San Diego , , , ,",
+        "ETH Zürich , , ,"
+      ],
+      "score": 7.9219,
+      "relevance_percentile": 59.38,
+      "score_components": {
+        "top_k": 0.793,
+        "cluster": 0.811,
+        "recent": 0.762
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.5c02167",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Distance-Engineered Magnetothermal−Luminescent Nanoplatforms with Thermometric Readout: Balancing Competing Functionalities",
+      "authors": [
+        "Ander Barón",
+        "Karam Nader",
+        "Virginia Martínez-Martínez",
+        "Jon Mentxaka-Salgado",
+        "Henar Rojas-Márquez",
+        "Izaskun Gil de Muro",
+        "Iñaki Orue",
+        "Ainara Castellanos-Rubio",
+        "Maite Insausti",
+        "Idoia Castellanos-Rubio"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c15638",
+      "arxiv_id": null,
+      "published_at": "2026-12-28",
+      "article_url": "https://doi.org/10.1021/acsami.6c15638",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c15638",
+      "code_url": null,
+      "abstract": "Abstract Integrating imaging, sensing, and therapeutic functionalities within a single nanoplatform remains a major challenge due to competing design requirements. Here, we report three types of distance-engineered luminescent nanoheaters based on rhodamine and Fe3O4 nanoparticles, where fluorophore−core separation is tuned through distinct surface coatings. Systematic variation of fluorophore loading enables identification of optimal systems in terms of fluorescence output. The largest separation is achieved by incorporating rhodamine within antibodies anchored to the outer polymer layer, allowing control over biomolecule content per nanoparticle. Fluorescence brightness is mainly governed by dye−dye interactions, while thermometric sensitivity increases with fluorophore−core distance, consistent with reduced core-induced quenching. The combined analysis of fluorescence intensity and excited-state lifetime reveals that lifetime measurements provide higher sensitivities, reaching up to 1.7% °C−1. In vitro experiments confirm efficient magnetic accumulation of all nanoarchitectures and their visualization by confocal microscopy. Magnetothermal performance is strongly influenced by the colloidal state, with all systems exhibiting high heating efficiencies under clinically relevant conditions (SAR up to 822 W g−1 at 47 mT, 135 kHz). These results establish structure−function relationships and design guidelines for balancing fluorescence emission, temperature sensing, magnetic guidance, and magnetic heating, elucidating the trade-offs inherent to multifunctional nanosystems.",
+      "tldr": "This study develops distance-engineered rhodamine–Fe₃O₄ nanoplatforms in which surface-coating-controlled fluorophore–core separation balances fluorescence brightness, lifetime-based thermometric sensitivity (up to 1.7% °C⁻¹), magnetic guidance, and magnetothermal heating (SAR up to 822 W g⁻¹), establishing design guidelines and trade-offs for multifunctional nanoheaters.",
+      "affiliations": [
+        "UPV/EHU , , Barrio Sarriena s/n , ,",
+        "Universidad San Jorge , , ,",
+        "BC Materials, Basque Center for Materials, Applications and Nanostructures , Barrio Sarriena s/n , ,",
+        "UPV/EHU , , ,",
+        "Biocruces Bizkaia Health Research Institute , ,"
+      ],
+      "score": 7.9159,
+      "relevance_percentile": 56.25,
+      "score_components": {
+        "top_k": 0.7921,
+        "cluster": 0.7984,
+        "recent": 0.7801
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c15638",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Integrated Optical Coupling and Photon Management for Perovskite Radio-Photovoltaic Cells",
+      "authors": [
+        "Wenlong Yao",
+        "Chen Wang",
+        "Tongxin Jiang",
+        "Sijie Li",
+        "Xin Li",
+        "Haisheng San"
+      ],
+      "journal": "ACS Photonics",
+      "source": "Crossref",
+      "doi": "10.1021/acsphotonics.6c02973",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsphotonics.6c02973",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.6c02973",
+      "code_url": null,
+      "abstract": "Abstract Scintillator-coupled radio-photovoltaic cells (RPVCs) offer a potential route for harvesting energy from ionizing radiation, yet weak radioluminescence (RL) and optical losses limit their electrical output. Here, we investigate integrated optical coupling and photon management in perovskite RPVCs incorporating Ce-doped Gd3Al2Ga3O12 (GAGG/Ce) scintillators by comparing a separated architecture (SA) with an integrated architecture (IA), in which the photovoltaic stack is fabricated directly on the scintillator. The perovskite receiver achieved power conversion efficiencies of 15.07–17.91% under weak illumination of 2–20 lux. Introducing BaSO4 side reflectors increased the measured RL output by 2.63–3.29 times, while Geant4 simulations showed that the RL photon collection fraction increased from 14.73% for SA to 18.58% for IA. Electrical measurements under X-ray, electron-beam, and 60Co γ-ray irradiation consistently demonstrated higher power output from the integrated devices. Under X-ray excitation at 50 kV and 1.0 mA, IA achieved a maximum power density of 10.85 μW/cm2, compared with 5.03 μW/cm2 for SA, corresponding to radiation-to-electricity conversion efficiencies of 1.04% and 0.48%, respectively. Under electron-beam irradiation, IA exhibited a 1.97-fold power enhancement at 5.7 keV and 4 μA, while reaching 1.14 mW/cm2 at 60 keV and 150 μA. At a 60Co γ-ray dose rate of 1000 Gy/h, IA delivered 0.35 μW/cm2, compared with 0.22 μW/cm2 for SA, with deposited-energy conversion efficiencies of 0.0314% and 0.0193%, respectively. These findings suggest that combining weak-light perovskite photovoltaic conversion with integrated scintillator optical coupling provides a promising strategy for improving radio-photovoltaic energy harvesting under different ionizing-radiation conditions.",
+      "tldr": "Fabricating perovskite radio-photovoltaic cells directly on GAGG/Ce scintillators with BaSO₄ reflectors improves radioluminescence collection and roughly doubles electrical output compared with separated architectures across X-ray, electron-beam, and gamma-ray irradiation.",
+      "affiliations": [
+        "Xiamen University , , ,",
+        "Chongqing Polytechnic University of Electronic Technology , , ,",
+        "China Institute of Atomic Energy , ,"
+      ],
+      "score": 7.8657,
+      "relevance_percentile": 53.12,
+      "score_components": {
+        "top_k": 0.7945,
+        "cluster": 0.7835,
+        "recent": 0.7713
+      },
+      "topics": [
+        "Semiconductors",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsphotonics.6c02973",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation",
+      "authors": [
+        "Mingjun Xiao",
+        "Xiaokun Huang",
+        "Donghao Hu",
+        "Yuqing Song",
+        "Jingjing Wei",
+        "Juan Feng",
+        "Liwen Zhang",
+        "Guoyue Shi",
+        "Wenmao Huang",
+        "Fuyou Li",
+        "Xinghua Xia",
+        "Yi Shi"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c23255",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c23255",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c23255/69635645/jacs.6c23255.pdf",
+      "code_url": null,
+      "abstract": "Abstract Spatiotemporally controlled immunomodulation is essential for inflammatory diseases, requiring therapeutic intensity to dynamically adapt to disease progression. Carbon monoxide (CO) is a potent immunomodulator, yet its exogenous delivery lacks the spatiotemporal precision required for safe and effective therapy. While electrocatalytic CO2 reduction enables on-demand CO generation, the activity–selectivity–stability trade-off at CO2-to-CO interfaces still limits programmable delivery under physiological conditions. Here, we engineer a π-extended cobalt(II)–porphyrin interface via thiophene-unit electropolymerization, delivering near-100% CO Faradaic efficiency across a broad potential window with &amp;gt;50 h operational stability. Mechanistic studies identify π-electron delocalization as a key activity descriptor to stabilize key intermediates and lower the CO2 adsorption barrier to promote electron transfer. Integrating an electropolymerized interface with flexible graphene electrodes allows on-demand, precisely programmable CO-mediated immunomodulation in vitro and in vivo, with deterministic spatiotemporal delivery through independently tuned voltage and duration, supported by simulations and biological validation. This work establishes a versatile electroimmunomodulation platform via rational catalytic interface design, enabling dynamically controllable CO-mediated therapy with great promise for treating a broad range of inflammatory diseases.",
+      "tldr": "By engineering a thiophene-electropolymerized π-extended cobalt(II)–porphyrin interface, the authors achieve near-100% CO₂-to-CO Faradaic efficiency with >50 h stability and integrate it with flexible graphene electrodes for spatiotemporally programmable, on-demand CO-mediated immunomodulation of inflammation in vitro and in vivo.",
+      "affiliations": [
+        "East China Normal University , , ,",
+        "Jingdezhen Ceramic University , , ,",
+        "Shanghai Jiao Tong University , , ,",
+        "Nanjing University , , ,",
+        "Chongqing Institute of East China Normal University , , ,"
+      ],
+      "score": 7.8469,
+      "relevance_percentile": 50.0,
+      "score_components": {
+        "top_k": 0.7738,
+        "cluster": 0.8145,
+        "recent": 0.7671
+      },
+      "topics": [
+        "Battery",
+        "Materials",
+        "AI & Computation"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c23255",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
+      "authors": [
+        "Wenqiang Gao",
+        "Zixuan Chen",
+        "Xiaoer Xie",
+        "Bowen Wu",
+        "Xilin Jia",
+        "Biao Wen",
+        "Zhiling Yu",
+        "Anding Xu",
+        "Weipeng Xian",
+        "Xiang Zhou",
+        "Hao Wang",
+        "Zewen You",
+        "Ningning Wu",
+        "Jianyi Chen",
+        "Zhehao Huang",
+        "Yunlong Guo",
+        "Yunqi Liu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20867",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c20867",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c20867/69635657/jacs.6c20867.pdf",
+      "code_url": null,
+      "abstract": "Abstract Growing single crystals of two-dimensional covalent organic frameworks (2D COFs) remains challenging because the strong growth anisotropy between in-plane covalent polymerization and out-of-plane noncovalent interlayer assembly makes their relative rates difficult to balance. Achieving this balance typically requires laborious empirical screening of solvents, catalysts, modulators, and temperature, with limited mechanistic guidance. Here, we develop flexible oligo(ethylene glycol) (OEG) side chains of systematically varied length to modulate interlayer interactions in the prototypical 2D COF derived from 1,3,5-tris(4-aminophenyl)benzene (TAPB) and 2,5-dimethoxyterephthalaldehyde (DMPDA). The resulting homologous series, COF-0OEG through COF-3OEG, exhibits distinct interlayer packing characteristics, with generally larger characteristic interlayer spacings for COF-2OEG and COF-3OEG than for COF-0OEG and COF-1OEG. Most notably, COF-3OEG forms laterally extended, smooth, high-aspect-ratio single-crystalline hexagonal platelets, reaching approximately 10 μm in lateral dimension with a root-mean-square surface roughness of 5.0 nm and a lateral-dimension-to-thickness ratio of 32.3. Powder X-ray diffraction (PXRD) shows that both COF-0OEG and COF-3OEG retain eclipsed stacking, while the latter exhibits substantially enlarged interlayer separations. Consistent with these stacking changes, hexagonal-prism morphology is markedly suppressed in COF-3OEG, further supporting OEG-mediated attenuation of interlayer coupling and its role in directing anisotropic growth. Applying this OEG-mediated strategy for attenuating interlayer coupling to COF-172 affords approximately 15 μm single-crystal plates, providing a rare example of a kagome (kgm)-topology 2D COF single crystal. These findings establish flexible OEG side chains as a molecular handle for controlling the growth anisotropy of 2D COF single crystals, thereby reducing reliance on trial-and-error optimization of external reaction conditions.",
+      "tldr": "Engineering flexible oligo(ethylene glycol) side chains of varying length attenuates interlayer coupling in 2D COFs, balancing in-plane and out-of-plane growth to yield large, smooth single-crystalline platelets (~10 μm for COF-3OEG and ~15 μm for kagome-topology COF-172) without exhaustive external-condition screening.",
+      "affiliations": [
+        "South China University of Technology , , ,",
+        "Institute of Chemistry, Chinese Academy of Sciences , , ,",
+        "University of Chinese Academy of Sciences , ,"
+      ],
+      "score": 7.7773,
+      "relevance_percentile": 46.88,
+      "score_components": {
+        "top_k": 0.7803,
+        "cluster": 0.7807,
+        "recent": 0.7668
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c20867",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+      "authors": [
+        "Zhongxuan Wang",
+        "Qikun Feng",
+        "Yuhao Liu",
+        "Yang Geng",
+        "Hanyu Liu",
+        "Chong Yang",
+        "Yutong Wu",
+        "Prathiba Thamizhavel",
+        "Nicholas Meuse",
+        "Chen Zhang",
+        "Taylor J. Woehl",
+        "Liangbing Hu",
+        "Ling Li",
+        "Lin Cheng",
+        "Shenqiang Ren"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c22089",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c22089",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c22089/69636027/jacs.6c22089.pdf",
+      "code_url": null,
+      "abstract": "Abstract Preceramic precursors provide versatile chemical pathways for ceramic synthesis and consolidation, yet controlling precursor-derived phase evolution and interfacial organization during rapid thermal processing remains challenging. Here, we demonstrate an ultrafast reactive processing strategy for fabricating boron carbide (B4C)-matrix ceramics using a tailored polymeric preceramic precursor. A transient eutectic-like state directs phase partitioning and interfacial organization within seconds, as revealed by high-temperature in situ infrared and electron microscopy. Kinetic arrest of this state produces a self-assembled B4C–ZrB2–SiC architecture comprising nanoscale ZrB2–SiC lamellae that uniformly wet B4C grain boundaries, linking molecular-scale chemical programming to nanoscale interfacial structure. This intergranular architecture exhibits a nanoindentation hardness of ∼46 GPa and an elastic modulus of ∼330 GPa, together with oxidation resistance at temperatures above 1700 °C. At elevated temperatures, the chemically programmed interfaces evolve into an adherent glassy surface scale that limits oxygen ingress and preserves structural integrity. These findings establish a route for encoding functional interfaces through precursor chemistry and kinetically stabilizing them in bulk ceramics, revealing how nonequilibrium organization across length scales can couple mechanical hardness and stiffness with environmental resilience under extreme conditions.",
+      "tldr": "A tailored polymeric preceramic precursor processed by ultra-fast heating forms a transient eutectic-like state that is kinetically arrested into a self-assembled B4C–ZrB2–SiC ceramic with nanoscale intergranular ZrB2–SiC lamellae, achieving ~46 GPa hardness, ~330 GPa elastic modulus, and oxidation resistance above 1700 °C.",
+      "affiliations": [
+        "University of Maryland , , , ,",
+        "University of Pennsylvania , , , ,",
+        "Yale University , , , ,"
+      ],
+      "score": 7.7186,
+      "relevance_percentile": 43.75,
+      "score_components": {
+        "top_k": 0.7603,
+        "cluster": 0.8052,
+        "recent": 0.7509
+      },
+      "topics": [
+        "Microscopy",
+        "Spectroscopy",
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c22089",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Reversibly Delocalized Single-Atom Catalysts",
+      "authors": [
+        "Liping Zheng",
+        "Shouchao Zhong",
+        "Hongxi Liu",
+        "Fengqing Liu",
+        "Yong Zheng",
+        "Anmin Zheng",
+        "Fujian Liu",
+        "Lilong Jiang"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20799",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c20799",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c20799/69635561/jacs.6c20799.pdf",
+      "code_url": null,
+      "abstract": "Abstract Single-atom catalysts (SACs) feature outstanding atomic utilization efficiency. Modulation of the frontier orbitals at single-atom sites is critical for enhancing catalytic performance, and dynamic coordination reorganization represents an appealing strategy to achieve such orbital tuning. Herein, we report the construction of silver (Ag–N4) SACs featuring proposed reversible delocalization, immobilized on an o-phenanthroline-functionalized one-dimensional covalent organic framework (1DCOF-ETBP) with a permanently expanded interlayer structure. The rationally engineered COF host weakens Ag–N coordination bonds, potentially enabling substrate-coordination-driven subangstrom reversible displacement of Ag atoms during the cyclization of CO2/COS with propargylic alcohols, which allows reversible interconversion between fully coordinated Ag–N4 and undercoordinated C–Ag–N1 species. The concomitant dynamic coordination reorganization tunes frontier-orbital energetics and facilitates reactant activation. Consequently, the as-fabricated Ag1@1DCOF-ETBP manifests superior catalytic activity and long-term cycling stability, outperforming benchmark homogeneous and heterogeneous catalysts. This distinctive support-engineering paradigm offers a general blueprint for constructing SACs with comparable coordination flexibility (e.g., Zn, Co) toward challenging catalytic transformations.",
+      "tldr": "Ag–N4 single-atom catalysts immobilized on a permanently expanded o-phenanthroline-functionalized 1D covalent organic framework undergo reversible substrate-driven Ag displacement between Ag–N4 and C–Ag–N1 coordination states, dynamically tuning frontier orbitals to boost CO2/COS cyclization with propargylic alcohols.",
+      "affiliations": [
+        "Fuzhou University , , ,",
+        "Fudan University , , ,",
+        "Wuhan University of Science and Technology , , , ,"
+      ],
+      "score": 7.7095,
+      "relevance_percentile": 40.62,
+      "score_components": {
+        "top_k": 0.768,
+        "cluster": 0.7813,
+        "recent": 0.7629
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c20799",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Thermally Programmed Nanoscale Hetero‐Assembly Enables Ultralow‐Friction, Wear‐Resistant Nanocomposite Coatings",
+      "authors": [
+        "Yongkun Mu",
+        "Zhibin Wu",
+        "Zhen Hu",
+        "Yuefei Jia",
+        "Haoran Jiang",
+        "Kang Sun",
+        "Xing Tong",
+        "Peter K. Liaw",
+        "Gang Wang",
+        "Yandong Jia"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76276",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.76276",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76276",
+      "code_url": null,
+      "abstract": "ABSTRACT Scalable fabrication of nanostructured wear‐resistant coatings is hindered by the trade‐off between high‐throughput deposition and precise nanoscale control. In this study, atmospheric plasma spraying (APS) combined with isothermal treatment at 620°C converts a chemically heterogeneous, nonequilibrium high‐entropy alloy coating into a hierarchically ordered nanocomposite. Thermal treatment promotes phase separation, chemical partitioning, ordering, and partial oxide crystallization while preserving heterogeneous structural features inherited from rapid solidification. The resulting architecture consists of an interpenetrating B2/L1 2 nano‐eutectoid network and an amorphous‐crystalline multicomponent oxide skeleton. Micropillars from the nano‐eutectoid region exhibit ∼3 GPa yield strength, &gt;5.4 GPa peak compressive stress and &gt;30% uniform strain, with the peak stress ∼17 times that of the as‐sprayed coating. At the coating scale, hardness increases to ∼600 HV 0.5 , the steady friction coefficient decreases to ∼0.24, and the wear rate drops from 8.80 × 10 −4 to 5.61 × 10 −5 mm 3 N −1 m −1 . Strengthening arises from dislocations in B2, stacking faults, twinning and transformation‐assisted deformation in L1 2 , together with a ∼40 nm amorphous oxide‐rich tribolayer. These complementary mechanisms provide load bearing, distributed plasticity and interfacial protection. This work establishes a thermally programmable manufacturing strategy that converts deposition‐encoded heterogeneity into strong, damage‐tolerant and wear‐resistant nanoscale architectures.",
+      "tldr": "Isothermal treatment at 620°C transforms an atmospherically plasma-sprayed chemically heterogeneous high-entropy alloy coating into a hierarchically ordered B2/L1₂ nano-eutectoid plus amorphous–crystalline oxide nanocomposite, achieving ~600 HV hardness, ~0.24 friction coefficient, and a ~16-fold reduction in wear rate through combined dislocation, stacking-fault, twinning/transformation, and oxide tribolayer mechanisms.",
+      "affiliations": [
+        "State Key Laboratory of Materials for Advanced Nuclear Energy Shanghai University Shanghai China",
+        "Dongguan Institute of Materials Science and Technology Chinese Academy of Sciences Dongguan China",
+        "Department of Materials Science and Engineering The University of Tennessee Knoxville TN USA"
+      ],
+      "score": 7.6974,
+      "relevance_percentile": 37.5,
+      "score_components": {
+        "top_k": 0.7608,
+        "cluster": 0.7939,
+        "recent": 0.7558
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76276",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Biodegradable PLA Nano-Electrospun Membrane with ZIF-8-Induced Rough Architectures for Sustainable Flexible Piezoresistive Sensors",
+      "authors": [
+        "Jiahui Zhou",
+        "Yuze Xie",
+        "Shengjie Dai",
+        "Muhammad Ali",
+        "Cheng Tong",
+        "Ying Li",
+        "Munir Hussain",
+        "Furong Liu",
+        "Bin Yu",
+        "Hui Sun"
+      ],
+      "journal": "ACS Applied Materials &amp; Interfaces",
+      "source": "Crossref",
+      "doi": "10.1021/acsami.6c17155",
+      "arxiv_id": null,
+      "published_at": "2026-12-28",
+      "article_url": "https://doi.org/10.1021/acsami.6c17155",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6c17155",
+      "code_url": null,
+      "abstract": "Abstract The flexible pressure sensors are indispensable components of wearable electronics. Achieving high sensing performance, multifunctionality, and sustainability simultaneously within a single device remains a significant challenge. Herein, we report a sustainable flexible piezoresistive sensor based on polylactic acid (PLA) nano-electrospun membranes for sustainable and high-performance wearable applications. Zeolitic imidazolate framework-8 (ZIF-8) nanocrystals were first synthesized at room temperature, and subsequently incorporated into biodegradable PLA nano-electrospun membranes to obtain composite ZIF-8/PLA nano-electrospun membranes with a rough architecture. Subsequently, multiwalled carbon nanotubes (MWCNTs) were anchored onto the surface of ZIF-8/PLA composite nano-electrospun membrane to form an interconnected conductive network, yielding the MWCNTs@ZIF-8/PLA flexible piezoresistive sensor. When the mass ratio of ZIF-8 was 50 wt % and the concentration of MWCNTs was 3 mg/mL, the resulting MWCNTs3@ZIF-850/PLA flexible sensor exhibited sensitivities of 18.64 kPa–1 within 0–10 kPa and 9.15 kPa–1 within 10–110 kPa, a sensing range of 0–110 kPa, response/recovery times of 116/54 ms, and stable sensing performance over 5000 loading–unloading cycles. Moreover, the MWCNTs3@ZIF-850/PLA flexible sensor demonstrated remarkable mechanical flexibility, controllable electrothermal performance (26.5–59.8 °C under 3–8 V). In particular, the MWCNTs3@ZIF-850/PLA composite nano-electrospun membrane exhibited environment-dependent degradation under enzymatic, neutral, acidic, and alkaline conditions. Furthermore, the MWCNTs3@ZIF-850/PLA flexible sensor was successfully applied to monitor large-scale human motions, subtle facial expressions, vocal cord vibrations, respiratory activities, and wireless robotic hand control via Bluetooth communication. This work provides a feasible strategy for designing sustainable flexible sensors for wearable electronics and intelligent human–machine interfaces.",
+      "tldr": "This paper reports a biodegradable ZIF-8/PLA nano-electrospun membrane with MWCNT conductive networks that enables a flexible piezoresistive sensor with high sensitivity, wide pressure range, fast response, electrothermal performance, environmental degradability, and wearable/robotic human–machine interface applications.",
+      "affiliations": [
+        "Zhejiang Sci-Tech University , , 928 Second Avenue, Xiasha Higher Education Zone , ,",
+        "Zhejiang Provincial Innovation Center of Advanced Textile Technology , ,",
+        "Zhejiang Sci-Tech University , , ,"
+      ],
+      "score": 7.6737,
+      "relevance_percentile": 34.38,
+      "score_components": {
+        "top_k": 0.7602,
+        "cluster": 0.7916,
+        "recent": 0.7489
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsami.6c17155",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Selective Surface Passivation Enables Stable Yet Adaptive Covalent Network Polymers",
+      "authors": [
+        "Zepeng Lei",
+        "Yunfeng Zhou",
+        "Zihao Yue",
+        "Shaofeng Huang",
+        "Hongxuan Chen",
+        "Lacey J. Wayment",
+        "Yinghua Jin",
+        "Wei Zhang"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76185",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.76185",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76185",
+      "code_url": null,
+      "abstract": "ABSTRACT Covalent adaptable networks (CANs), enabled by dynamic covalent chemistry (DCvC), have shown great promise in bridging the gap between the mechanical robustness of thermosets and the facile recyclability of thermoplastics. While polyimine CANs are distinguished by their ready accessibility, rapid bond exchange and excellent processability, their broader application is limited by the inherent hydrolytic vulnerability of imine bonds, which makes them lack high resistance to moisture and acid. Here, we demonstrate an efficient room‑temperature surface passivation method that overcomes this dilemma. By exposing the polymer to a solution of sodium chlorite‐based oxidant for as little as five minutes at room temperature, we selectively convert surface imines into stable amide linkages, creating a protective layer at the nano to micro scale. This thin barrier renders the bulk material resistant to 2 N HCl while preserving its structural integrity, mechanical performance and recyclability. By spatially decoupling surface stability from bulk adaptability, this approach addresses the durability–adaptability trade‐off in polyimines and suggests a design principle for other CANs, provided that suitable surface stabilization reactions can be implemented while preserving network connectivity and bulk dynamic functionality.",
+      "tldr": "A 5-minute room-temperature sodium chlorite surface passivation converts surface imines in polyimine covalent adaptable networks into stable amides, creating a protective nanoscale-to-microscale barrier that resists 2 N HCl while preserving bulk structural integrity, mechanical performance, and recyclability.",
+      "affiliations": [
+        "State Key Laboratory of Advanced Papermaking and Paper‐based Materials South China University of Technology Guangzhou China",
+        "Department of Chemistry University of Colorado Boulder Boulder Colorado USA",
+        "School of Physical Sciences Great Bay University Dongguan China",
+        "Department of Chemistry Kyung Hee University Seoul Republic of Korea"
+      ],
+      "score": 7.6451,
+      "relevance_percentile": 31.25,
+      "score_components": {
+        "top_k": 0.7587,
+        "cluster": 0.7889,
+        "recent": 0.7426
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76185",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Spatially Controlled Two-Dimensional Living Inorganic Films via DNA-Directed Microbial Mineralization",
+      "authors": [
+        "Yoo Kyung Go",
+        "Tali Dotan",
+        "Chao-Chi Kuo",
+        "Melanie Gut",
+        "Ariel L. Furst"
+      ],
+      "journal": "Chemistry of Materials",
+      "source": "Crossref",
+      "doi": "10.1021/acs.chemmater.6c01281",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acs.chemmater.6c01281",
+      "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemmater.6c01281",
+      "code_url": null,
+      "abstract": "Abstract Engineered living materials (ELMs) offer a promising route toward sustainable and adaptive material production by harnessing the capabilities of living organisms. Of particular interest is the formation of two-dimensional (2D) inorganic coatings, which are widely used in applications ranging from optical coatings to protective barriers and bioelectronic interfaces. However, conventional abiotic approaches often yield static films with limited programmability and spatial control on inert substrates. Here, we present a platform to generate spatially controlled 2D living inorganic films by combining DNA-directed microbial immobilization with microbially induced carbonate precipitation (MICP). By tethering microbes to abiotic substrates using DNA as “Velcro,” we form a single-cell-thick microbial monolayer at the interface, enabling controlled mineral deposition. The resulting calcium carbonate films exhibit distinct morphological characteristics compared to those formed in the bulk solution, highlighting the critical role of interfacial organization. This DNA-based approach provides a generalizable strategy to generate microbial monolayers on abiotic substrates, enabling the study and control of biologically driven mineralization under relevant conditions. As a proof-of-concept, we demonstrate this platform with R. rubrum and calcium carbonate on glass. More broadly, this platform establishes a route toward spatially programmable, living inorganic coatings, with implications for sustainable materials manufacturing and decarbonization technologies.",
+      "tldr": "This paper introduces a DNA-directed microbial immobilization strategy that tethers microbes as a single-cell monolayer on abiotic substrates to guide microbially induced carbonate precipitation, enabling spatially controlled 2D living inorganic films for sustainable coatings and decarbonization applications.",
+      "affiliations": [
+        "Massachusetts Institute of Technology , , , ,"
+      ],
+      "score": 7.643,
+      "relevance_percentile": 28.12,
+      "score_components": {
+        "top_k": 0.7515,
+        "cluster": 0.7953,
+        "recent": 0.7497
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acs.chemmater.6c01281",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+      "authors": [
+        "Long Zou",
+        "Xinyue Zheng",
+        "Xuezheng Yi",
+        "Yuchun Zhang",
+        "Qingquan Lu"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c22224",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c22224",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c22224/69635579/jacs.6c22224.pdf",
+      "code_url": null,
+      "abstract": "Abstract Asymmetric electrosynthesis has recently become an important means of constructing chiral molecular architectures, although asymmetric paired electrocatalysis based on the integration of two distinct catalysts at both electrodes remains a formidable challenge. Herein, we report a novel paired cobalt–nickel electrocatalytic system allowing dynamic anion-modulated potential regulation of the cobalt center that mitigates the long-standing short-circuit issue associated with electrolysis. Leveraging this system, an unprecedent approach to the highly enantioselective anti-Michael-type hydroarylation of α,β-unsaturated olefins based on a distinct radical pathway was developed. A broad array of aryl and azaheteroaryl halides (X = Cl, Br, I) was shown to readily react under remarkably mild conditions, furnishing a diverse set of α-arylated products, including esters, phosphonates, alkynes, arenes, and silanes, with high to excellent yields and enantioselectivities. The synthetic utility of this protocol was further demonstrated by the efficient preparation of numerous pharmaceuticals and biologically active molecules.",
+      "tldr": "This paper reports a paired cobalt–nickel electrocatalytic system that enables highly enantioselective anti-Michael-type hydroarylation of α,β-unsaturated olefins with aryl and azaheteroaryl halides under mild conditions, producing diverse α-arylated chiral products in high yields and enantioselectivities.",
+      "affiliations": [
+        "Wuhan University , , ,",
+        "Wuhan University Suzhou Research Institute , ,",
+        "Beijing National Laboratory for Molecular Sciences , ,",
+        "Anhui Normal University , , ,"
+      ],
+      "score": 7.4914,
+      "relevance_percentile": 25.0,
+      "score_components": {
+        "top_k": 0.7423,
+        "cluster": 0.7674,
+        "recent": 0.7389
+      },
+      "topics": [
+        "Battery"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c22224",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Molecular Precision of Polyoxyl 35 Castor Oil Improves Paclitaxel Tumor Delivery and Therapeutic Efficacy",
+      "authors": [
+        "Chengying You",
+        "Wenli Wang",
+        "Jie Cen",
+        "Runjie Li",
+        "Qunfu Liu",
+        "Bingzhong Huang",
+        "Lin Zhang",
+        "Bing Shao",
+        "Minglong Chen",
+        "Jiajia Tan",
+        "Jinming Hu",
+        "Shiyong Liu"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c19811",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsnano.6c19811",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c19811/69636024/acsnano.6c19811.pdf",
+      "code_url": null,
+      "abstract": "Abstract Paclitaxel (PTX) remains a cornerstone chemotherapeutic, yet its clinical formulation Taxol relies on polyoxyl 35 castor oil, commercially known as Cremophor EL (CreEL), a compositionally heterogeneous surfactant mixture. How this molecular heterogeneity influences formulation behavior, nano–bio interactions, and in vivo drug disposition remains poorly understood. Here, we molecularly reconstructed CreEL through the design of a structurally defined three-arm oligo(ethylene glycol) (OEG)–ricinoleate amphiphile, G-3armsOEG12-RA, termed precision Cremophor EL (pCreEL). Replacing commercial CreEL with pCreEL yielded PTX-loaded micelles (PTX@pCreEL) with a lower critical micelle concentration, narrower particle-size and single-particle fluorescence distributions, improved storage stability, and enhanced PTX retention. These properties were accompanied by increased tumor-cell uptake and stronger apoptotic responses in vitro. In vivo, HPLC analysis demonstrated increased systemic and tumor PTX exposure, while DiR tracing revealed higher tumor-associated and lower liver-associated fluorescence. PTX@pCreEL also improved antitumor efficacy following intravenous and intraperitoneal administration. Serum-corona profiling revealed reduced representation of complement-, immunoglobulin-, and apolipoprotein-associated proteins, together with increased albumin association, indicating a distinct serum-acquired biological identity. Collectively, these findings suggest that the molecular definition of pharmaceutical excipients can influence micellar properties, protein-corona composition, and in vivo drug disposition. This work establishes molecularly defined excipients as a strategy for engineering nano–bio interactions and improving the biological performance of nanomedicines.",
+      "tldr": "Replacing heterogeneous Cremophor EL with a molecularly defined analog, pCreEL, yields more stable paclitaxel micelles with improved tumor delivery, altered serum protein corona, and enhanced antitumor efficacy.",
+      "affiliations": [
+        "University of Science and Technology of China , , ,"
+      ],
+      "score": 7.2384,
+      "relevance_percentile": 21.88,
+      "score_components": {
+        "top_k": 0.7206,
+        "cluster": 0.742,
+        "recent": 0.7048
+      },
+      "topics": [
+        "Microscopy"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c19811",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Biodegradable Rod-like Nanocarriers with Superior Rainfastness for Sustainable Agrochemical Delivery",
+      "authors": [
+        "Suna Azhdari",
+        "Deniz Coban",
+        "Bernd Walkenfort",
+        "Yuqing Zhang",
+        "Cansin Buldum",
+        "Philipp Effnert",
+        "Hubert Gojzewski",
+        "Sara T. R. Velasquez",
+        "Xiangyu Zhu",
+        "André H. Gröschel",
+        "Frederik R. Wurm"
+      ],
+      "journal": "ACS Nano",
+      "source": "Crossref",
+      "doi": "10.1021/acsnano.6c19047",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/acsnano.6c19047",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c19047/69635437/acsnano.6c19047.pdf",
+      "code_url": null,
+      "abstract": "Abstract Sustainable agrochemical formulations require carrier materials that combine effective crop protection with reduced environmental persistence. While degradable polymeric carriers can address the latter, efficient retention on plant surfaces remains essential to prevent rain-induced wash-off and loss of active ingredients. Here, we investigate particle morphology as a design parameter to improve foliar adhesion of biodegradable agrochemical carriers. Using poly(ethyl ethylene phosphate)-block-poly(lactide) (PEEP-b-PLA), we generate rod-like particles with a core diameter of approximately 50 nm and aspect ratios exceeding 10 and exploit the combined effects of fungicide-induced swelling of the hydrophobic block and ionic surfactant-mediated expansion of the hydrophilic interface. Rods and spherical particles were compared in terms of fungicide loading, release, foliar adhesion, rainfastness, and antifungal performance. The rod-like carriers accommodated up to 20 wt % fungicide and formed an interconnected structure within the microtopography of tomato leaves. After two simulated rainfall events, rods retained 47 ± 2% surface coverage, compared with approximately 33 ± 2% for spherical particles, demonstrating substantially improved rainfastness. The rod-like particles also showed improved antifungal activity in vitro and effectively suppressed powdery mildew without observable phytotoxicity in leaf-based assays. Finally, soil biodegradation experiments showed oxygen consumption for PEEP-containing materials, with PEEP-b-PLA exhibiting intermediate biodegradation behavior between PEEP and rac-PLA. These results demonstrate that morphology control can complement polymer degradability as a design strategy for agrochemical carriers, linking particle architecture to foliar retention and environmental fate.",
+      "tldr": "Rod-like biodegradable PEEP-b-PLA nanocarriers improve foliar adhesion and rainfastness, retaining more surface coverage and antifungal efficacy than spherical particles while maintaining soil biodegradability.",
+      "affiliations": [
+        "University of Twente , , P.O. Box 217, ,",
+        "University of Münster , , Corrensstraße 28-30 , ,",
+        "University Hospital Essen, University Duisburg-Essen , , Hufelandstraße 55 , ,",
+        "MESA+ Institute, University of Twente , , P.O. Box 217, ,",
+        "University of Bayreuth , , Weiherstraße 26 , ,",
+        "University of Bayreuth , , Universitätsstr. 30 , ,"
+      ],
+      "score": 7.1503,
+      "relevance_percentile": 18.75,
+      "score_components": {
+        "top_k": 0.7083,
+        "cluster": 0.7361,
+        "recent": 0.7001
+      },
+      "topics": [
+        "Semiconductors",
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/acsnano.6c19047",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Unexpected [4 + 2] Selectivity in Gold-Mediated Dearomative Pyrrole–Alkene Cycloaddition to Access 7-Azanorbornenes",
+      "authors": [
+        "Junying Wang",
+        "Nestor Bracho Pozsoni",
+        "Sayan Dutta",
+        "Sultan Al Saud",
+        "Yuan Zhao",
+        "Kristof Van Hecke",
+        "Bholanath Maity",
+        "Luigi Cavallo",
+        "Steven P. Nolan",
+        "Catherine S. J. Cazin"
+      ],
+      "journal": "Journal of the American Chemical Society",
+      "source": "Crossref",
+      "doi": "10.1021/jacs.6c20437",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1021/jacs.6c20437",
+      "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c20437/69635184/jacs.6c20437.pdf",
+      "code_url": null,
+      "abstract": "Abstract Direct intermolecular dearomative cycloadditions of pyrroles with alkenes would provide concise access to 7-azanorbornene architectures, but this reactivity remains challenging because pyrrole dearomatization must occur with control over regio- and stereochemical outcome. Herein, we report a gold-mediated energy transfer dearomative cycloaddition of protected pyrrole-derived substrates with alkenes that proceeds with unanticipated [4 + 2] selectivity. The transformation converts planar pyrrole derivatives and a range of unactivated, functionalized, cyclic, and structurally complex alkenes into highly functionalized azabicyclo[2.2.1] frameworks under mild photochemical conditions. Millimole-scale synthesis and representative hydrolysis and hydrogenation reactions demonstrate the synthetic utility of the resulting 7-azanorbornenes. Mechanistic studies and DFT calculations support triplet energy transfer and account for the observed [4 + 2] selectivity over the competing [2 + 2] pathway.",
+      "tldr": "A gold-mediated energy-transfer dearomative cycloaddition of protected pyrroles with diverse alkenes unexpectedly proceeds with [4 + 2] selectivity under mild photochemical conditions, providing concise access to highly functionalized 7-azanorbornenes.",
+      "affiliations": [
+        "Ghent University , , ,",
+        "King Abdullah University of Science and Technology (KAUST) , , ,"
+      ],
+      "score": 7.1281,
+      "relevance_percentile": 15.62,
+      "score_components": {
+        "top_k": 0.7176,
+        "cluster": 0.7113,
+        "recent": 0.7031
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1021/jacs.6c20437",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Template‐Defined Aβ 42 Recognition and Amyloid Pathology Modulation by Nanoparticle Receptors",
+      "authors": [
+        "Yafei Wang",
+        "Yibo Zhao",
+        "Ying Luo",
+        "Xinyuan Bu",
+        "Zhuo Zhao",
+        "Yan Zhang",
+        "Ying Guan",
+        "Yongjun Zhang"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76243",
+      "arxiv_id": null,
+      "published_at": "2026-12-25",
+      "article_url": "https://doi.org/10.1002/adma.76243",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76243",
+      "code_url": null,
+      "abstract": "ABSTRACT Selective recognition of amyloid‐β (Aβ) in protein‐rich biological environments remains a major challenge for nanotherapeutic intervention against Alzheimer's disease (AD). Although numerous Aβ‐targeting nanomaterials have been developed to increase binding affinity, their ability to recognize Aβ selectively under protein‐competitive conditions has received considerably less attention. Here, we report dopamine‐derived molecularly imprinted polymer (MIP) nanoparticles that encode shape‐ and site‐complementary binding cavities for Aβ 42 , enabling highly selective, high‐capacity recognition under protein‐competitive conditions. The MIPs preferentially sequester soluble Aβ 42 monomers, thereby suppressing pathological aggregation and promoting the gradual remodeling of preexisting fibrils. Leveraging the intrinsic antioxidant activity of the polydopamine matrix, the nanoplatform further mitigates Aβ‐associated oxidative stress and enhances microglial uptake of Aβ‐associated species. In cellular models, the MIPs inhibit Aβ 42 aggregation, reduce intracellular reactive oxygen species, and improve neuronal viability. Following intranasal administration, MIP nanoparticles alleviate amyloid pathology, reduce oxidative damage, and improve cognitive performance in an AD mouse model. This study establishes molecular imprinting as a strategy for engineering synthetic receptors capable of selectively recognizing and functionally regulating pathological proteins in complex biological systems.",
+      "tldr": "Dopamine-derived molecularly imprinted polymer nanoparticles with template-defined Aβ42 binding cavities selectively sequester Aβ42 monomers, suppress aggregation and remodel fibrils, reduce oxidative stress, and improve amyloid pathology and cognition after intranasal administration in an Alzheimer’s mouse model.",
+      "affiliations": [
+        "State Key Laboratory of Separation Membranes and Membrane Processes School of Pharmaceutical Sciences Tiangong University Tianjin China",
+        "Cangzhou Institute of Tiangong University Cangzhou China",
+        "School of Materials Science and Engineering Tiangong University Tianjin China",
+        "Tianjin Key Laboratory of Extracorporeal Life Support for Critical Diseases Tianjin Institute of Hepatobiliary Disease Tianjin Third Center Hospital/ Central Hospital Tianjin University Tianjin China",
+        "State Key Laboratory of Separation Membranes and Membrane Processes School of Chemistry Tiangong University Tianjin China",
+        "Key Laboratory of Functional Polymer Materials Institute of Polymer Chemistry College of Chemistry Nankai University Tianjin China"
+      ],
+      "score": 7.0647,
+      "relevance_percentile": 12.5,
+      "score_components": {
+        "top_k": 0.7097,
+        "cluster": 0.7076,
+        "recent": 0.6967
+      },
+      "topics": [
+        "Materials"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76243",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
+    {
+      "title": "Programming Living Microrobots: Synthetic Gene Circuits and Modular Assembly for Intelligent Biomedical Microsystems",
+      "authors": [
+        "Hanchi Wang",
+        "Jian Feng",
+        "Zhenbo Yu",
+        "Weiyuan Dou",
+        "Yanmin Zhou"
+      ],
+      "journal": "Advanced Materials",
+      "source": "Crossref",
+      "doi": "10.1002/adma.76255",
+      "arxiv_id": null,
+      "published_at": "2026-12-26",
+      "article_url": "https://doi.org/10.1002/adma.76255",
+      "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adma.76255",
+      "code_url": null,
+      "abstract": "ABSTRACT The field of microrobots is pursuing an emerging direction that moves beyond simple externally driven systems toward platforms augmented by embedded biological intelligence. Traditional microrobots face fundamental limitations in dynamic adaptation, autonomous decision‐making, and precise therapy within complex biological organisms. This review systematically outlines an emerging direction in pursuit of a new paradigm—synthetic gene‐mediated modular programming living microrobots—that integrates synthetic biology with micro/nanoengineering. By employing programmable synthetic gene circuits as “biological processors,” this approach controls standardized biological modules for on‐demand assembly and coordination, toward microsystems capable of sensing, decision‐making, and executing complex tasks. This paper thoroughly analyzes the technical core of these systems and their potential for system‐level integration, and highlights their prospective revolutionary promise for addressing core challenges across medical fields. Finally, we critically evaluate key challenges in clinical translation through a risk‐stratified comparison across different biological chassis and delivery routes, and outline future directions toward autonomous functionality, theranostic integration, modular standardization, and personalized therapeutics. This review provides a comprehensive roadmap for designing and developing next‐generation autonomous targeted therapy platforms.",
+      "tldr": "This review outlines a new paradigm for living microrobots that uses programmable synthetic gene circuits as biological processors to coordinate modular biological components for autonomous sensing, decision-making, and targeted therapy, while assessing clinical translation challenges and future directions.",
+      "affiliations": [
+        "Department of Oral Implantology，School and Hospital of Stomatology Jilin University Changchun China",
+        "Jilin Provincial Key Laboratory of Oral and Craniofacial Diseases &amp; Tissue Reconstruction Changchun China",
+        "State Key Laboratory of Supramolecular Structure and Materials College of Chemistry Jilin University Changchun China"
+      ],
+      "score": 6.9836,
+      "relevance_percentile": 9.38,
+      "score_components": {
+        "top_k": 0.7007,
+        "cluster": 0.7045,
+        "recent": 0.6833
+      },
+      "topics": [
+        "Semiconductors"
+      ],
+      "seen_date": "2026-12-28",
+      "recommendation_status": "new",
+      "previous_recommended_at": null,
+      "followed_authors": [],
+      "key": "doi:10.1002/adma.76255",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "seen_dates": [
+        "2026-12-28"
+      ],
+      "recommendations_by_date": {
+        "2026-12-28": {
+          "recommendation_status": "new",
+          "previous_recommended_at": null,
+          "followed_authors": []
+        }
+      }
+    },
     {
       "title": "Molecular Interface Engineering Reveals Discrete Excitonic Emission in Twisted WSe2 Homobilayers",
       "authors": [
